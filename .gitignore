@@ -1,0 +1,40 @@
+﻿# ===========================
+# MIOS .gitignore
+# ===========================
+
+# Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Go build cache
+bin/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+
+# Cache
+*.cache
+
+# Temporary
+tmp/
+temp/
