@@ -1,7 +1,7 @@
-﻿package main
+package main
 
 import "fmt"
 
 func main() {
-fmt.Println("MIOS platform bootstrap")
+	fmt.Println("MIOS platform bootstrap")
 }

@@ -1,11 +1,11 @@
-﻿package main
+package main
 
 import "testing"
 
 func TestBootstrap(t *testing.T) {
-expected := true
+	expected := true
 
-if !expected {
-t.Fatal("bootstrap failed")
-}
+	if !expected {
+		t.Fatal("bootstrap failed")
+	}
 }
