@@ -114,9 +114,19 @@ func (g *Gateway) call(ctx context.Context, method string, params []any, out any
 }
 
 func (g *Gateway) Health(ctx context.Context) (Health, error) {
+	// Solana getHealth string "ok" veya {"status":"ok"} olarak donebilir.
+	var raw string
+	if err := g.call(ctx, "getHealth", nil, &raw); err != nil {
+		return Health{}, err
+	}
+	if raw == "ok" {
+		return Health{Status: "ok"}, nil
+	}
 	var result Health
-	err := g.call(ctx, "getHealth", nil, &result)
-	return result, err
+	if err := json.Unmarshal([]byte(raw), &result); err != nil {
+		return Health{Status: raw}, nil
+	}
+	return result, nil
 }
 
 func (g *Gateway) Slot(ctx context.Context) (uint64, error) {

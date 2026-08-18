@@ -1,10 +1,13 @@
 package wallet
 
 import (
+	"context"
 	"os"
 	"path/filepath"
 	"strings"
 	"testing"
+
+	"github.com/mios-platform/mios/internal/blockchain/solana"
 )
 
 func TestLoadAllSourceSeparation(t *testing.T) {
@@ -45,5 +48,43 @@ func TestLoadAllSourceSeparation(t *testing.T) {
 				t.Fatalf("%s: mainnet wallet %s must not be verified", key, w.Name)
 			}
 		}
+	}
+}
+
+func TestVerifyMainnetBlocked(t *testing.T) {
+	_ = os.Setenv("MIOS_ALLOW_MAINNET", "0")
+	w := Wallet{Address: "0x123", Name: "test"}
+	Verify(context.Background(), nil, &w, "ethereum", "mainnet")
+	if w.Verified {
+		t.Fatal("ethereum mainnet wallet must not be verified when MIOS_ALLOW_MAINNET=0")
+	}
+	if w.VerificationStatus != "MAINNET_BLOCKED" {
+		t.Fatalf("expected MAINNET_BLOCKED, got %s", w.VerificationStatus)
+	}
+}
+
+func TestVerifyUnverifiedWithoutRPC(t *testing.T) {
+	_ = os.Setenv("MIOS_ALLOW_MAINNET", "0")
+	w := Wallet{Address: "EAACX7cN3PUWtsYPiRAMM1itr54v2pdvj3ADni2vJceu", Name: "devnet"}
+	Verify(context.Background(), nil, &w, "solana", "solana-devnet")
+	if w.Verified {
+		t.Fatal("wallet must not be verified with nil gateway")
+	}
+	if !strings.Contains(w.VerificationStatus, "INSUFFICIENT_DATA") {
+		t.Fatalf("expected INSUFFICIENT_DATA, got %s", w.VerificationStatus)
+	}
+}
+
+func TestVerifyAccountNotFound(t *testing.T) {
+	_ = os.Setenv("MIOS_ALLOW_MAINNET", "0")
+	// Gecersiz RPC uzerinde account sorgusu hata vermeli; wallet UNVERIFIED kalmali.
+	gw := solana.New("http://localhost:0")
+	w := Wallet{Address: "EAACX7cN3PUWtsYPiRAMM1itr54v2pdvj3ADni2vJceu", Name: "devnet"}
+	Verify(context.Background(), gw, &w, "solana", "solana-devnet")
+	if w.Verified {
+		t.Fatal("wallet must not be verified with unreachable RPC")
+	}
+	if !strings.Contains(w.VerificationStatus, "RPC_ERROR") {
+		t.Fatalf("expected RPC_ERROR, got %s", w.VerificationStatus)
 	}
 }

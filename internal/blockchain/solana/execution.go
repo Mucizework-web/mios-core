@@ -453,3 +453,50 @@ func SendSOLTransfer(
 
 	return signature.String(), nil
 }
+
+// SimulateSOLTransferUnsigned, imza gerektirmeden gercek RPC uzerinde
+// transaction simulasyonu yapar. Para gondermez, yalnizca okuma/simulasyon kaniti uretir.
+// Bu fonksiyon production signer gerektirmez; E34-07 dry-run evidence icin kullanilir.
+func SimulateSOLTransferUnsigned(
+	ctx context.Context,
+	rpcURL string,
+	plan TransferPlan,
+) (SimulationResult, error) {
+	if rpcURL == "" {
+		return SimulationResult{}, fmt.Errorf("rpc URL is required")
+	}
+
+	built, err := BuildSOLTransfer(plan)
+	if err != nil {
+		return SimulationResult{}, fmt.Errorf("build transfer: %w", err)
+	}
+
+	client := rpc.New(rpcURL)
+	result, err := client.SimulateTransactionWithOpts(ctx, built.Transaction, &rpc.SimulateTransactionOpts{
+		SigVerify:              false,
+		Commitment:             rpc.CommitmentFinalized,
+		ReplaceRecentBlockhash: true,
+	})
+	if err != nil {
+		return SimulationResult{}, fmt.Errorf("simulate transaction: %w", err)
+	}
+
+	if result == nil || result.Value == nil {
+		return SimulationResult{}, fmt.Errorf("simulation returned no result")
+	}
+
+	out := SimulationResult{
+		Logs: result.Value.Logs,
+	}
+
+	if result.Value.UnitsConsumed != nil {
+		out.Units = *result.Value.UnitsConsumed
+	}
+
+	if result.Value.Err != nil {
+		out.Err = fmt.Errorf("simulation transaction error: %v", result.Value.Err)
+		return out, out.Err
+	}
+
+	return out, nil
+}
