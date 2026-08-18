@@ -14,6 +14,7 @@ type Record struct {
 	Truth      string `json:"truth"`
 	RecordHash string `json:"recordHash"`
 	Locked     bool   `json:"locked"`
+	Slot       uint64 `json:"slot"`
 }
 
 func (r Record) Validate() error {
@@ -53,5 +54,6 @@ func FromEvidence(e verification.Evidence) (Record, error) {
 		Truth:      e.Reference,
 		RecordHash: hex.EncodeToString(sum[:]),
 		Locked:     true,
+		Slot:       e.Slot,
 	}, nil
 }

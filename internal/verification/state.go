@@ -21,6 +21,7 @@ type Evidence struct {
 	ID        string `json:"id"`
 	Network   string `json:"network"`
 	Reference string `json:"reference"`
+	Slot      uint64 `json:"slot"`
 	State     State  `json:"state"`
 	Hash      string `json:"hash,omitempty"`
 }
@@ -36,12 +37,7 @@ func FromSolanaTransaction(signature string, slot uint64, finalized bool, succes
 		state = Verified
 	}
 
-	raw, _ := json.Marshal(struct {
-		Network   string `json:"network"`
-		Reference string `json:"reference"`
-		Slot      uint64 `json:"slot"`
-		State     State  `json:"state"`
-	}{
+	raw, _ := json.Marshal(Evidence{
 		Network:   "solana",
 		Reference: signature,
 		Slot:      slot,
@@ -54,6 +50,7 @@ func FromSolanaTransaction(signature string, slot uint64, finalized bool, succes
 		ID:        fmt.Sprintf("SOL-%d", slot),
 		Network:   "solana",
 		Reference: signature,
+		Slot:      slot,
 		State:     state,
 		Hash:      hex.EncodeToString(sum[:]),
 	}

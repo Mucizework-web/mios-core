@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"math"
 	"os"
 	"path/filepath"
 	"strconv"
@@ -1027,12 +1028,24 @@ func runSettlement(args []string) {
 	to := args[0]
 	amount := args[1]
 
-	if _, err := strconv.ParseUint(amount, 10, 64); err != nil {
-		fmt.Fprintf(os.Stderr, "ERROR: amount must be an integer (lamports): %v\n", err)
-		os.Exit(1)
+	var lamports uint64
+	if strings.Contains(amount, ".") {
+		sol, err := strconv.ParseFloat(amount, 64)
+		if err != nil || sol <= 0 {
+			fmt.Fprintf(os.Stderr, "ERROR: amount must be a positive SOL value: %v\n", err)
+			os.Exit(1)
+		}
+		lamports = uint64(math.Round(sol * 1_000_000_000))
+	} else {
+		v, err := strconv.ParseUint(amount, 10, 64)
+		if err != nil || v == 0 {
+			fmt.Fprintf(os.Stderr, "ERROR: amount must be a positive integer (lamports): %v\n", err)
+			os.Exit(1)
+		}
+		lamports = v
 	}
 
-	execArgs := []string{"--to", to, "--lamports", amount, "--broadcast"}
+	execArgs := []string{"--to", to, "--lamports", strconv.FormatUint(lamports, 10), "--broadcast"}
 	for _, a := range args[2:] {
 		if a == "--dry-run" {
 			// broadcast flag'ini cikar; runPaymentExecute default dry-run yapar.
@@ -1057,6 +1070,10 @@ type settlementReceipt struct {
 	EvidencePath       string `json:"evidence_path"`
 	CFELRecordHash     string `json:"cfel_record_hash"`
 	CFELLocked         bool   `json:"cfel_locked"`
+	CFELIndex          int    `json:"cfel_index"`
+	CFELPreviousHash   string `json:"cfel_previous_hash"`
+	CFELCurrentHash    string `json:"cfel_current_hash"`
+	CFELLedgerPath     string `json:"cfel_ledger_path"`
 	Timestamp          string `json:"timestamp"`
 }
 
@@ -1076,6 +1093,16 @@ func buildSettlementReceipt(signature, source, destination string, amountLamport
 		CFELRecordHash:     record.RecordHash,
 		CFELLocked:         record.Locked,
 		Timestamp:          time.Now().UTC().Format(time.RFC3339),
+	}
+
+	entry, index, ledgerPath, err := cfel.Append(record)
+	if err == nil {
+		r.CFELIndex = index
+		r.CFELPreviousHash = entry.PreviousHash
+		r.CFELCurrentHash = entry.CurrentHash
+		r.CFELLedgerPath = ledgerPath
+	} else {
+		fmt.Fprintf(os.Stderr, "WARNING: CFEL ledger append failed: %v\n", err)
 	}
 
 	if path, err := writeReceiptFile(r); err == nil {
@@ -1127,6 +1154,10 @@ func printSettlementReceipt(r settlementReceipt) {
 	fmt.Printf("Evidence Path:   %s\n", r.EvidencePath)
 	fmt.Printf("CFEL Record:     %s\n", r.CFELRecordHash)
 	fmt.Printf("CFEL Locked:     %v\n", r.CFELLocked)
+	fmt.Printf("CFEL Index:      %d\n", r.CFELIndex)
+	fmt.Printf("CFEL Previous:   %s\n", r.CFELPreviousHash)
+	fmt.Printf("CFEL Current:    %s\n", r.CFELCurrentHash)
+	fmt.Printf("CFEL Ledger:     %s\n", r.CFELLedgerPath)
 	fmt.Printf("Timestamp:       %s\n", r.Timestamp)
 	fmt.Println("--- END RECEIPT ---")
 }
