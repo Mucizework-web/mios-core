@@ -19,7 +19,7 @@ MIOS (Model is the Operating System), kanıta dayalı (proof-only) koordinasyon 
 
 ```bash
 cd mios-platform
-cp .env.example .env  # veya merkezi env: C:\Users\enver\.env
+cp .env.example .env   # gercek degerleri girin; .env asla repoya commitlenmez
 go mod download
 ```
 
@@ -42,11 +42,17 @@ go test ./...
 ## CLI Kullanımı
 
 ```bash
+# Sistem sagligi ve bilesen durumu
+mios status
+
 # Mevcut P2 işlemini doğrula
 MIOS_TX_SIGNATURE=<signature> SOLANA_RPC_URL=https://api.devnet.solana.com mios
 
-# Payment dry-run
+# Settlement dry-run (broadcast yok)
 mios payment execute --to <address> --lamports 1000
+
+# Gercek settlement; imzalama ve broadcast calistirir, nihai receipt uretir
+mios settlement <destination> <amount>
 
 # Panelleri listele
 mios panel
@@ -61,8 +67,11 @@ mios panel
 
 ## Eksikler ve Yol Haritası
 
-- **P0**: Private Solana RPC, gerçek VAULT adres/mint, EVM RPC.
-- **P1**: `internal/payment` paketi, EVM gateway implementasyonu.
+- **P0**: Private Solana RPC, gerçek VAULT adres/mint, EVM RPC, production key management.
+- **P1**: `internal/payment` paketi, EVM gateway implementasyonu, monitoring stack.
+- **P2**: Mainnet security review, governance approval, operational signoff, incident response plan, rollback plan.
+
+Gercek mainnet activation icin `docs/MIOS_E34_READINESS.md` icerisindeki 12 gate tamami `PASS` olmalidir. Mevcut durumda yalnizca **E34-11 EVIDENCE_RETENTION** PASS'tir; diger gate'ler `BLOCKED` veya `NOT_CONFIGURED`'dir. `internal/e34/gates.go` tek basina env degiskenini `PASS` olarak kabul etmez.
 
 ## Lisans
 

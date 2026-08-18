@@ -60,3 +60,24 @@ temp/
 # Artifacts
 *.tgz
 release/
+
+# Deprecated / backup
+*.bak.deprecated
+backup_*/
+
+# Temporary source files
+*.tmp
+
+# Embedded git repositories
+v4/
+
+# Generated settlement receipts and operational evidence
+# (evidence/p2-cfel.json is tracked; new generated files are not)
+evidence/receipt-*.json
+evidence/health-*.json
+evidence/incident-*.json
+evidence/rollback-*.json
+evidence/simulation-*.json
+evidence/vault-verification-*.json
+evidence/wallet-verification-*.json
+

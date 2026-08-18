@@ -9,11 +9,13 @@ import (
 const TreasuryBankRole = "TREASURY_BANK"
 
 type TreasuryInfo struct {
-	ID      string
-	Name    string
-	Network string
-	Address string
-	Balance float64
+	ID            string
+	Name          string
+	Network       string
+	Address       string
+	Balance       float64
+	BalanceSource string
+	Verified      bool
 }
 
 func ResolveTreasury(path, network string) (TreasuryInfo, error) {
@@ -34,11 +36,15 @@ func ResolveTreasury(path, network string) (TreasuryInfo, error) {
 		return TreasuryInfo{}, fmt.Errorf("resolve treasury bank: %w", err)
 	}
 
+	// Internal ledger bakiyesi gercek on-chain bakiye degildir.
+	// Verified yalnizca RPC uzerinden on-chain kanit gelince true olur.
 	return TreasuryInfo{
-		ID:      wallet.ID,
-		Name:    wallet.Name,
-		Network: network,
-		Address: wallet.Address,
-		Balance: wallet.BalanceTRY,
+		ID:            wallet.ID,
+		Name:          wallet.Name,
+		Network:       network,
+		Address:       wallet.Address,
+		Balance:       wallet.BalanceTRY,
+		BalanceSource: "INTERNAL_LEDGER",
+		Verified:      false,
 	}, nil
 }

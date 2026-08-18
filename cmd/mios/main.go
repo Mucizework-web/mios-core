@@ -5,19 +5,27 @@ import (
 	"encoding/json"
 	"fmt"
 	"os"
+	"path/filepath"
 	"strconv"
 	"strings"
+	"time"
 
 	"github.com/mios-platform/mios/internal/audit"
 	"github.com/mios-platform/mios/internal/blockchain/idl"
 	"github.com/mios-platform/mios/internal/blockchain/solana"
+	"github.com/mios-platform/mios/internal/cfel"
 	"github.com/mios-platform/mios/internal/economics"
 	"github.com/mios-platform/mios/internal/economics/mqi"
 	epanel "github.com/mios-platform/mios/internal/economics/panel"
 	"github.com/mios-platform/mios/internal/governance"
+	"github.com/mios-platform/mios/internal/incident"
+	"github.com/mios-platform/mios/internal/monitoring"
 	mpanel "github.com/mios-platform/mios/internal/panel"
 	"github.com/mios-platform/mios/internal/pipeline"
 	"github.com/mios-platform/mios/internal/readmodel"
+	"github.com/mios-platform/mios/internal/rollback"
+	"github.com/mios-platform/mios/internal/verification"
+	"github.com/mios-platform/mios/internal/wallet"
 )
 
 func main() {
@@ -41,11 +49,32 @@ func main() {
 		case "squads":
 			runSquads(os.Args[2:])
 			return
+		case "settlement":
+			runSettlement(os.Args[2:])
+			return
 		case "payment":
 			if len(os.Args) >= 3 && os.Args[2] == "execute" {
 				runPaymentExecute(os.Args[3:])
 				return
 			}
+		case "health", "status":
+			runHealth(os.Args[2:])
+			return
+		case "wallets":
+			runWallets(os.Args[2:])
+			return
+		case "incident-drill":
+			runIncidentDrill(os.Args[2:])
+			return
+		case "rollback-drill":
+			runRollbackDrill(os.Args[2:])
+			return
+		case "vault-verify":
+			runVaultVerify(os.Args[2:])
+			return
+		case "simulate":
+			runSimulate(os.Args[2:])
+			return
 		}
 	}
 	if len(os.Args) >= 3 &&
@@ -307,6 +336,16 @@ func runPaymentExecute(args []string) {
 	fmt.Printf("Signature: %s\n", result.Signature)
 	fmt.Printf("Slot:      %d\n", result.Slot)
 	fmt.Println("Status:    SUCCESS")
+
+	receipt := buildSettlementReceipt(
+		result.Signature,
+		plan.From,
+		plan.To,
+		plan.Lamports,
+		result.Slot,
+		true,
+	)
+	printSettlementReceipt(receipt)
 }
 func runEconomics(args []string) {
 	jsonOutput := false
@@ -351,7 +390,7 @@ func runEconomics(args []string) {
 	if jsonOutput {
 		out := struct {
 			Observation           economics.Observation `json:"observation"`
-			Snapshot              epanel.Snapshot        `json:"snapshot"`
+			Snapshot              epanel.Snapshot       `json:"snapshot"`
 			MQI                   mqi.Score             `json:"mqi"`
 			Network               string                `json:"network"`
 			Signature             string                `json:"signature"`
@@ -631,10 +670,10 @@ func runSquads(args []string) {
 	if pcInfo.Exists && len(pcInfo.Data) >= 32+8+32 {
 		fee, treasury, _ := governance.ParseMultisigCreationFee(pcInfo.Data)
 		programConfig = map[string]any{
-			"pda":                 programConfigPda.String(),
+			"pda":                   programConfigPda.String(),
 			"multisig_creation_fee": fee,
-			"treasury":            treasury.String(),
-			"owner":               pcInfo.Owner,
+			"treasury":              treasury.String(),
+			"owner":                 pcInfo.Owner,
 		}
 	} else {
 		programConfig = map[string]any{"pda": programConfigPda.String(), "error": "data unavailable"}
@@ -654,4 +693,440 @@ func runSquads(args []string) {
 		os.Exit(1)
 	}
 	fmt.Println(string(b))
+}
+
+func runHealth(args []string) {
+	jsonOutput := false
+	for _, a := range args {
+		if a == "--json" {
+			jsonOutput = true
+		}
+	}
+
+	snap := monitoring.Collect(context.Background())
+
+	if jsonOutput {
+		b, err := json.MarshalIndent(snap, "", "  ")
+		if err != nil {
+			fmt.Fprintf(os.Stderr, "ERROR: json marshal: %v\n", err)
+			os.Exit(1)
+		}
+		fmt.Println(string(b))
+		return
+	}
+
+	fmt.Println("========================================")
+	fmt.Println("MIOS HEALTH")
+	fmt.Println("========================================")
+	fmt.Printf("Timestamp: %s\n", snap.Timestamp.Format("2006-01-02T15:04:05Z"))
+	fmt.Printf("Overall:   %s\n", snap.Overall)
+	fmt.Println("--- COMPONENTS ---")
+	for _, c := range snap.Components {
+		fmt.Printf("%-12s %s\n", c.Name, c.Status)
+		fmt.Printf("  %s\n", c.Details)
+	}
+	fmt.Println("========================================")
+}
+
+func runWallets(args []string) {
+	rpcURL := ""
+	jsonOutput := false
+	for i := 0; i < len(args); i++ {
+		switch args[i] {
+		case "--rpc":
+			if i+1 < len(args) {
+				rpcURL = args[i+1]
+				i++
+			}
+		case "--json":
+			jsonOutput = true
+		}
+	}
+	if rpcURL == "" {
+		rpcURL = os.Getenv("MIOS_SOLANA_RPC")
+	}
+	if rpcURL == "" {
+		rpcURL = os.Getenv("SOLANA_RPC_URL")
+	}
+
+	ctx, cancel := context.WithTimeout(context.Background(), 15*time.Second)
+	defer cancel()
+
+	regs, err := wallet.VerifyAll(ctx, rpcURL)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "ERROR: verify wallets: %v\n", err)
+		os.Exit(1)
+	}
+
+	if jsonOutput {
+		b, err := json.MarshalIndent(regs, "", "  ")
+		if err != nil {
+			fmt.Fprintf(os.Stderr, "ERROR: json marshal: %v\n", err)
+			os.Exit(1)
+		}
+		fmt.Println(string(b))
+		return
+	}
+
+	fmt.Println("========================================")
+	fmt.Println("MIOS WALLET VERIFICATION")
+	fmt.Println("========================================")
+	fmt.Printf("RPC: %s\n", rpcURL)
+	for key, reg := range regs {
+		fmt.Printf("\n[%s] chain=%s network=%s\n", key, reg.Chain, reg.Network)
+		for _, w := range reg.Wallets {
+			fmt.Printf("  %-20s %s\n", w.Name, w.VerificationStatus)
+			if w.Balance != nil {
+				fmt.Printf("    lamports=%d\n", w.Balance.Lamports)
+			}
+		}
+	}
+	fmt.Println("========================================")
+}
+
+func runIncidentDrill(args []string) {
+	typ := incident.UnauthorizedTransaction
+	for _, a := range args {
+		if a == "--type=RPCFailure" {
+			typ = incident.RPCFailure
+		}
+		if a == "--type=SignerFailure" {
+			typ = incident.SignerFailure
+		}
+		if a == "--type=UnauthorizedTransaction" {
+			typ = incident.UnauthorizedTransaction
+		}
+	}
+
+	report, err := incident.Handle(typ)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "ERROR: incident drill: %v\n", err)
+		os.Exit(1)
+	}
+
+	b, err := json.MarshalIndent(report, "", "  ")
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "ERROR: json marshal: %v\n", err)
+		os.Exit(1)
+	}
+	fmt.Println(string(b))
+}
+
+func runRollbackDrill(args []string) {
+	report, err := rollback.Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "ERROR: rollback drill: %v\n", err)
+		os.Exit(1)
+	}
+
+	b, err := json.MarshalIndent(report, "", "  ")
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "ERROR: json marshal: %v\n", err)
+		os.Exit(1)
+	}
+	fmt.Println(string(b))
+}
+
+func runSimulate(args []string) {
+	from := ""
+	to := ""
+	lamports := uint64(1)
+	rpcURL := ""
+	jsonOutput := false
+	for i := 0; i < len(args); i++ {
+		switch {
+		case strings.HasPrefix(args[i], "--from="):
+			from = strings.TrimPrefix(args[i], "--from=")
+		case strings.HasPrefix(args[i], "--to="):
+			to = strings.TrimPrefix(args[i], "--to=")
+		case strings.HasPrefix(args[i], "--lamports="):
+			v, err := strconv.ParseUint(strings.TrimPrefix(args[i], "--lamports="), 10, 64)
+			if err != nil {
+				fmt.Fprintf(os.Stderr, "ERROR: invalid lamports: %v\n", err)
+				os.Exit(1)
+			}
+			lamports = v
+		case strings.HasPrefix(args[i], "--rpc="):
+			rpcURL = strings.TrimPrefix(args[i], "--rpc=")
+		case args[i] == "--json":
+			jsonOutput = true
+		}
+	}
+	if from == "" {
+		from = os.Getenv("MIOS_TREASURY_ADDRESS")
+	}
+	if to == "" {
+		fmt.Fprintln(os.Stderr, "ERROR: destination address is required (--to=...)")
+		os.Exit(1)
+	}
+	if rpcURL == "" {
+		rpcURL = os.Getenv("MIOS_SOLANA_RPC")
+	}
+	if rpcURL == "" {
+		rpcURL = os.Getenv("SOLANA_RPC_URL")
+	}
+	if rpcURL == "" {
+		fmt.Fprintln(os.Stderr, "ERROR: RPC URL is required (--rpc=...)")
+		os.Exit(1)
+	}
+	if from == "" {
+		fmt.Fprintln(os.Stderr, "ERROR: from address is required (--from=...)")
+		os.Exit(1)
+	}
+
+	ctx, cancel := context.WithTimeout(context.Background(), 15*time.Second)
+	defer cancel()
+
+	gw := solana.New(rpcURL)
+	blockhash, err := gw.LatestBlockhash(ctx)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "ERROR: latest blockhash: %v\n", err)
+		os.Exit(1)
+	}
+
+	plan := solana.TransferPlan{
+		From:      from,
+		To:        to,
+		Lamports:  lamports,
+		Blockhash: blockhash.Blockhash,
+	}
+
+	result, err := solana.SimulateSOLTransferUnsigned(ctx, rpcURL, plan)
+
+	out := map[string]any{
+		"rpc":        rpcURL,
+		"plan":       plan,
+		"blockhash":  blockhash,
+		"logs":       result.Logs,
+		"units":      result.Units,
+		"successful": err == nil,
+		"error":      nil,
+		"timestamp":  time.Now().UTC().Format(time.RFC3339),
+	}
+	if err != nil {
+		out["error"] = err.Error()
+	}
+
+	if jsonOutput {
+		b, err := json.MarshalIndent(out, "", "  ")
+		if err != nil {
+			fmt.Fprintf(os.Stderr, "ERROR: json marshal: %v\n", err)
+			os.Exit(1)
+		}
+		fmt.Println(string(b))
+		return
+	}
+
+	fmt.Println("========================================")
+	fmt.Println("MIOS SIMULATION")
+	fmt.Println("========================================")
+	fmt.Printf("RPC:        %s\n", rpcURL)
+	fmt.Printf("From:       %s\n", from)
+	fmt.Printf("To:         %s\n", to)
+	fmt.Printf("Lamports:   %d\n", lamports)
+	fmt.Printf("Blockhash:  %s\n", blockhash.Blockhash)
+	fmt.Printf("Successful: %v\n", out["successful"])
+	if err != nil {
+		fmt.Printf("Error:      %s\n", err.Error())
+	}
+	if len(result.Logs) > 0 {
+		fmt.Println("--- LOGS ---")
+		for _, l := range result.Logs {
+			fmt.Printf("  %s\n", l)
+		}
+	}
+	fmt.Printf("Compute Units: %d\n", result.Units)
+	fmt.Println("========================================")
+}
+
+func runVaultVerify(args []string) {
+	address := ""
+	rpcURL := ""
+	jsonOutput := false
+	for i := 0; i < len(args); i++ {
+		switch {
+		case strings.HasPrefix(args[i], "--address="):
+			address = strings.TrimPrefix(args[i], "--address=")
+		case strings.HasPrefix(args[i], "--rpc="):
+			rpcURL = strings.TrimPrefix(args[i], "--rpc=")
+		case args[i] == "--json":
+			jsonOutput = true
+		}
+	}
+	if address == "" {
+		address = os.Getenv("MIOS_VAULT_ADDRESS")
+	}
+	if rpcURL == "" {
+		rpcURL = os.Getenv("MIOS_SOLANA_RPC")
+	}
+	if rpcURL == "" {
+		rpcURL = os.Getenv("SOLANA_RPC_URL")
+	}
+	if address == "" {
+		fmt.Fprintln(os.Stderr, "ERROR: vault address is required (--address=...)")
+		os.Exit(1)
+	}
+	if rpcURL == "" {
+		fmt.Fprintln(os.Stderr, "ERROR: RPC URL is required (--rpc=...)")
+		os.Exit(1)
+	}
+
+	ctx, cancel := context.WithTimeout(context.Background(), 15*time.Second)
+	defer cancel()
+
+	gw := solana.New(rpcURL)
+	account, err := gw.Account(ctx, address)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "ERROR: vault verify: %v\n", err)
+		os.Exit(1)
+	}
+
+	out := map[string]any{
+		"address":     address,
+		"rpc":         rpcURL,
+		"exists":      account.Exists,
+		"owner":       account.Owner,
+		"lamports":    account.Lamports,
+		"executable":  account.Executable,
+		"data_length": len(account.Data),
+		"timestamp":   time.Now().UTC().Format(time.RFC3339),
+	}
+
+	if jsonOutput {
+		b, err := json.MarshalIndent(out, "", "  ")
+		if err != nil {
+			fmt.Fprintf(os.Stderr, "ERROR: json marshal: %v\n", err)
+			os.Exit(1)
+		}
+		fmt.Println(string(b))
+		return
+	}
+
+	fmt.Println("========================================")
+	fmt.Println("MIOS VAULT VERIFY")
+	fmt.Println("========================================")
+	fmt.Printf("Address:    %s\n", address)
+	fmt.Printf("RPC:        %s\n", rpcURL)
+	fmt.Printf("Exists:     %v\n", account.Exists)
+	fmt.Printf("Owner:      %s\n", account.Owner)
+	fmt.Printf("Lamports:   %d\n", account.Lamports)
+	fmt.Printf("Executable: %v\n", account.Executable)
+	fmt.Printf("Data Len:   %d\n", len(account.Data))
+	fmt.Printf("Timestamp:  %s\n", out["timestamp"])
+	fmt.Println("========================================")
+}
+
+// runSettlement, `mios settlement <destination> <amount>` formunu
+// `mios payment execute --to <destination> --lamports <amount> --broadcast` formuna cevirir.
+// Gercek para gondermek icin varsayilan olarak broadcast eder; `--dry-run` ile sadece simule eder.
+func runSettlement(args []string) {
+	if len(args) < 2 {
+		fmt.Fprintln(os.Stderr, "ERROR: mios settlement <destination> <amount> [--dry-run]")
+		os.Exit(1)
+	}
+	to := args[0]
+	amount := args[1]
+
+	if _, err := strconv.ParseUint(amount, 10, 64); err != nil {
+		fmt.Fprintf(os.Stderr, "ERROR: amount must be an integer (lamports): %v\n", err)
+		os.Exit(1)
+	}
+
+	execArgs := []string{"--to", to, "--lamports", amount, "--broadcast"}
+	for _, a := range args[2:] {
+		if a == "--dry-run" {
+			// broadcast flag'ini cikar; runPaymentExecute default dry-run yapar.
+			execArgs = execArgs[:len(execArgs)-1]
+			continue
+		}
+		execArgs = append(execArgs, a)
+	}
+
+	runPaymentExecute(execArgs)
+}
+
+type settlementReceipt struct {
+	Signature          string `json:"signature"`
+	Source             string `json:"source"`
+	Destination        string `json:"destination"`
+	AmountLamports     uint64 `json:"amount_lamports"`
+	Slot               uint64 `json:"slot"`
+	ConfirmationStatus string `json:"confirmation_status"`
+	Finalized          bool   `json:"finalized"`
+	EvidenceID         string `json:"evidence_id"`
+	EvidencePath       string `json:"evidence_path"`
+	CFELRecordHash     string `json:"cfel_record_hash"`
+	CFELLocked         bool   `json:"cfel_locked"`
+	Timestamp          string `json:"timestamp"`
+}
+
+func buildSettlementReceipt(signature, source, destination string, amountLamports, slot uint64, finalized bool) settlementReceipt {
+	evidence := verification.FromSolanaTransaction(signature, slot, finalized, true)
+	record, _ := cfel.FromEvidence(evidence)
+
+	r := settlementReceipt{
+		Signature:          signature,
+		Source:             source,
+		Destination:        destination,
+		AmountLamports:     amountLamports,
+		Slot:               slot,
+		ConfirmationStatus: "finalized",
+		Finalized:          finalized,
+		EvidenceID:         record.EvidenceID,
+		CFELRecordHash:     record.RecordHash,
+		CFELLocked:         record.Locked,
+		Timestamp:          time.Now().UTC().Format(time.RFC3339),
+	}
+
+	if path, err := writeReceiptFile(r); err == nil {
+		r.EvidencePath = path
+	} else {
+		fmt.Fprintf(os.Stderr, "WARNING: receipt could not be written: %v\n", err)
+	}
+
+	return r
+}
+
+func writeReceiptFile(r settlementReceipt) (string, error) {
+	root := os.Getenv("MIOS_ROOT")
+	if root == "" {
+		wd, err := os.Getwd()
+		if err != nil {
+			return "", err
+		}
+		root = wd
+	}
+	dir := filepath.Join(root, "evidence")
+	if err := os.MkdirAll(dir, 0o755); err != nil {
+		return "", err
+	}
+
+	path := filepath.Join(dir, fmt.Sprintf("receipt-%s.json", r.Signature))
+	b, err := json.MarshalIndent(r, "", "  ")
+	if err != nil {
+		return "", err
+	}
+
+	if err := os.WriteFile(path, b, 0o644); err != nil {
+		return "", err
+	}
+
+	return path, nil
+}
+
+func printSettlementReceipt(r settlementReceipt) {
+	fmt.Println("\n--- SETTLEMENT RECEIPT ---")
+	fmt.Printf("Signature:       %s\n", r.Signature)
+	fmt.Printf("Source:          %s\n", r.Source)
+	fmt.Printf("Destination:     %s\n", r.Destination)
+	fmt.Printf("Amount:          %d lamports\n", r.AmountLamports)
+	fmt.Printf("Slot:            %d\n", r.Slot)
+	fmt.Printf("Confirmation:    %s\n", r.ConfirmationStatus)
+	fmt.Printf("Finalized:       %v\n", r.Finalized)
+	fmt.Printf("Evidence ID:     %s\n", r.EvidenceID)
+	fmt.Printf("Evidence Path:   %s\n", r.EvidencePath)
+	fmt.Printf("CFEL Record:     %s\n", r.CFELRecordHash)
+	fmt.Printf("CFEL Locked:     %v\n", r.CFELLocked)
+	fmt.Printf("Timestamp:       %s\n", r.Timestamp)
+	fmt.Println("--- END RECEIPT ---")
 }
