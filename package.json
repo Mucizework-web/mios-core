@@ -1,0 +1,19 @@
+{
+  "name": "mios-platform",
+  "version": "1.0.0",
+  "description": "MIOS is a semantic coordination platform built around a canonical semantic model.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "@sqds/multisig": "file:sqds-multisig-2.1.4.tgz",
+    "bs58": "^6.0.0"
+  }
+}

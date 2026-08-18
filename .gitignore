@@ -27,10 +27,28 @@ Thumbs.db
 
 # Logs
 *.log
+build-error.txt
 
 # Environment
 .env
 .env.*
+
+# Keypairs / secrets
+*.json.key
+*.secret
+*secret*
+*private*
+*.keypair
+keypair/
+keypairs/
+.config/solana/
+*.keystore
+
+# Node.js
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-error.log*
 
 # Cache
 *.cache
@@ -38,3 +56,7 @@ Thumbs.db
 # Temporary
 tmp/
 temp/
+
+# Artifacts
+*.tgz
+release/

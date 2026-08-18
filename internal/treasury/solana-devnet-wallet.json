@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "chain": "solana",
+  "network": "solana-devnet",
+  "generated_at": "2026-08-13T14:30:00Z",
+  "wallets": [
+    {
+      "id": "MIOS_DEVNET_TREASURY_01",
+      "name": "MIOS Devnet Treasury",
+      "address": "EAACX7cN3PUWtsYPiRAMM1itr54v2pdvj3ADni2vJceu",
+      "role": "MIOS_DEVNET_TREASURY",
+      "status": "ENABLED",
+      "permissions": ["READ", "PROPOSAL", "EXECUTE"]
+    }
+  ],
+  "summary": {
+    "total_wallets": 1,
+    "active_wallets": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "mios-web-panel",
+  "version": "1.0.0",
+  "description": "MIOS Web Panel — gerçek backend API üzerinden panel gösterimi",
+  "private": true,
+  "scripts": {
+    "test": "node --check app.js",
+    "start": "npx serve . -p 3000",
+    "build": "node --check app.js"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
