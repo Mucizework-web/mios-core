@@ -8,14 +8,11 @@ MIOS (Model is the Operating System), kanıta dayalı (proof-only) koordinasyon 
 - **Solana Execution**: Build → Sign → Simulate → Broadcast → Finalized → Independent Verification → CFEL.
 - **Squads Multisig Governance**: P0/P1/P2 proposal/approval akışı.
 - **CFEL Evidence**: Kanıtlanmış işlemler `evidence/` altında hash zinciriyle saklanır.
-- **API Panel**: `mios-server` ile `/api/health`, `/api/tasks`, `/api/panels`, `/api/wallets`, `/api/trading/*` endpointleri.
-- **ChatMIOS Web Arayüzü**: `web/` altında statik panel, `chatmios.fun` üzerinden erişilebilir.
+- **CLI / Terminal**: `mios` komut satırı arayüzü ile ekonomi, readmodel, audit, discover, squads, payment execute işlemleri.
 
 ## Gereksinimler
 
 - Go 1.26+
-- Node.js 20+ (isteğe bağlı, web arayüzü için)
-- `make` (isteğe bağlı)
 - Solana CLI keypair (işlem imzalama için, `.config/solana/`)
 
 ## Kurulum
@@ -31,7 +28,6 @@ go mod download
 ```bash
 make build
 # veya
-go build -o mios-server-production.exe ./cmd/mios-server
 go build -o mios.exe ./cmd/mios
 ```
 
@@ -41,32 +37,20 @@ go build -o mios.exe ./cmd/mios
 make test
 # veya
 go test ./...
-npm test        # mios-platform/web
 ```
 
-## Çalıştırma
+## CLI Kullanımı
 
 ```bash
-make run
-# veya
-go run ./cmd/mios-server
+# Mevcut P2 işlemini doğrula
+MIOS_TX_SIGNATURE=<signature> SOLANA_RPC_URL=https://api.devnet.solana.com mios
+
+# Payment dry-run
+mios payment execute --to <address> --lamports 1000
+
+# Panelleri listele
+mios panel
 ```
-
-Varsayılan port `8080`dir. `chatmios.fun` Cloudflare Tunnel ile `localhost:8080`e yönlendirilir.
-
-## API Endpointleri
-
-| Endpoint | Metot | Açıklama |
-|---|---|---|
-| `/api/health` | GET | Sunucu durumu |
-| `/api/tasks` | GET/POST | Görev listele / oluştur |
-| `/api/panels` | GET | Panel durum matrisi |
-| `/api/panels/not-verified` | GET | `VERIFIED` olmayan paneller |
-| `/api/wallets` | GET | Cüzdan kayıtları (internal ledger) |
-| `/api/trading/status` | GET | Trading motoru durumu |
-| `/api/trading/start` | POST | Trading başlat |
-| `/api/trading/stop` | POST | Trading durdur |
-| `/api/trading/quote` | GET/POST | Swap quote |
 
 ## Güvenlik ve Kanıt Prensipleri
 
@@ -79,7 +63,6 @@ Varsayılan port `8080`dir. `chatmios.fun` Cloudflare Tunnel ile `localhost:8080
 
 - **P0**: Private Solana RPC, gerçek VAULT adres/mint, EVM RPC.
 - **P1**: `internal/payment` paketi, EVM gateway implementasyonu.
-- **P2**: `mucizework.com`, `web6xis.com`, `dijitalparsel.*`, `mucizexis.*` domainlerine ayrı origin deploy.
 
 ## Lisans
 
