@@ -1,0 +1,16 @@
+{
+  "required": [
+    "program_id",
+    "instruction",
+    "instruction_data_hash",
+    "accounts_hash",
+    "signature",
+    "slot",
+    "block_time",
+    "status",
+    "meta_err",
+    "finalized",
+    "verified"
+  ],
+  "lock": "VERIFIED"
+}

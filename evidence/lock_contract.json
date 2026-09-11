@@ -1,0 +1,16 @@
+{
+  "lifecycle": [
+    "DISCOVERED",
+    "VALIDATED",
+    "CONFIRMED",
+    "LOCKED",
+    "ARCHIVED"
+  ],
+  "LOCKED_requires": [
+    "signature",
+    "slot",
+    "finalized",
+    "meta_err_null",
+    "independent_verification"
+  ]
+}

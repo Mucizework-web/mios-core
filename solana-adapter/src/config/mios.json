@@ -1,0 +1,10 @@
+{
+  "name": "MIOS",
+  "version": "1.0.0-alpha",
+  "network": "devnet",
+  "execution": {
+    "simulation_allowed": true,
+    "broadcast_requires_signature": true,
+    "success_requires_finalized": true
+  }
+}

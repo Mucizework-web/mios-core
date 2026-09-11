@@ -1,0 +1,21 @@
+name: MIOS_ROOT
+
+components:
+
+  runtime:
+    path: runtime
+    type: python
+
+  solana:
+    path: solana-adapter
+    type: node
+
+  artifacts:
+    path: artifacts
+    type: blockchain
+
+  verification:
+    enabled: true
+
+  cfel:
+    enabled: true

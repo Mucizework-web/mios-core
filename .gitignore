@@ -1,83 +1,74 @@
-﻿# ===========================
-# MIOS .gitignore
-# ===========================
 
+# (evidence/p2-cfel.json is tracked; new generated files are not)
+# ===========================
+# Artifacts
+# Cache
+# Deprecated / backup
+# Embedded git repositories
+# Environment
+# Generated settlement receipts and operational evidence
 # Go binaries
+# Go build cache
+# IDE
+# Keypairs / secrets
+# Logs
+# MIOS .gitignore
+# Node.js
+# OS
+# Temporary
+# Temporary source files
+*.bak.deprecated
+*.cache
+*.dll
+*.dylib
 *.exe
 *.exe~
-*.dll
-*.so
-*.dylib
-*.test
-*.out
-coverage.out
-
-# Go build cache
-bin/
-dist/
-build/
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
+*.json.key
+*.keypair
+*.keystore
+*.lock
 *.log
-build-error.txt
-
-# Environment
+*.out
+*.secret
+*.so
+*.test
+*.tgz
+*.tmp
+*private*
+*secret*
+.DS_Store
+.config/solana/
 .env
 .env.*
-
-# Keypairs / secrets
-*.json.key
-*.secret
-*secret*
-*private*
-*.keypair
-keypair/
-keypairs/
-.config/solana/
-*.keystore
-
-# Node.js
-node_modules/
-package-lock.json
-npm-debug.log*
-yarn-error.log*
-
-# Cache
-*.cache
-
-# Temporary
-tmp/
-temp/
-
-# Artifacts
-*.tgz
-release/
-
-# Deprecated / backup
-*.bak.deprecated
+.idea/
+.pm2/
+.vscode/
+<<<<<<< HEAD
+=======
+>>>>>>> 4c7b6b9 (MIOS Production Stabilization: Fixed Matrix Scalars and Enabled Unstoppable HFT Core Panel (v18.5 Stabilized))
+Thumbs.db
+__pycache__/
 backup_*/
-
-# Temporary source files
-*.tmp
-
-# Embedded git repositories
-v4/
-
-# Generated settlement receipts and operational evidence
-# (evidence/p2-cfel.json is tracked; new generated files are not)
-evidence/receipt-*.json
+bin/
+build-error.txt
+build/
+coverage.out
+dist/
 evidence/health-*.json
 evidence/incident-*.json
+evidence/receipt-*.json
 evidence/rollback-*.json
 evidence/simulation-*.json
 evidence/vault-verification-*.json
 evidence/wallet-verification-*.json
-
+keypair/
+keypairs/
+node_modules/
+npm-debug.log*
+package-lock.json
+release/
+temp/
+tmp/
+v4/
+yarn-error.log*
+﻿# ===========================

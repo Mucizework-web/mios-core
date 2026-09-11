@@ -1,0 +1,223 @@
+{
+  "address": "moto7asSNkB2EjByBQPojdcYJoh6vJSjctk5FYmEmGh",
+  "metadata": {
+    "name": "mzc_myk",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Evidence-backed reconstructed IDL from deployed MOTO Vault program binary."
+  },
+  "instructions": [
+    {
+      "name": "initialize_config",
+      "discriminator": [
+        208,
+        127,
+        21,
+        1,
+        194,
+        190,
+        196,
+        70
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "update_config",
+      "discriminator": [
+        29,
+        158,
+        252,
+        191,
+        10,
+        83,
+        219,
+        99
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "propose_update_authority",
+      "discriminator": [
+        56,
+        183,
+        133,
+        243,
+        56,
+        97,
+        163,
+        3
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "commit_update_authority",
+      "discriminator": [
+        103,
+        138,
+        127,
+        240,
+        165,
+        110,
+        168,
+        33
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "initialize_collateral_account",
+      "discriminator": [
+        39,
+        199,
+        72,
+        137,
+        66,
+        204,
+        33,
+        19
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "deposit",
+      "discriminator": [
+        242,
+        35,
+        198,
+        137,
+        82,
+        225,
+        242,
+        182
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "withdraw",
+      "discriminator": [
+        183,
+        18,
+        70,
+        156,
+        148,
+        109,
+        161,
+        34
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "authorize",
+      "discriminator": [
+        173,
+        193,
+        102,
+        210,
+        219,
+        137,
+        113,
+        120
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "capture",
+      "discriminator": [
+        110,
+        65,
+        245,
+        241,
+        195,
+        248,
+        233,
+        142
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "over_capture",
+      "discriminator": [
+        16,
+        206,
+        44,
+        192,
+        221,
+        203,
+        68,
+        8
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "void_authorization",
+      "discriminator": [
+        161,
+        174,
+        150,
+        151,
+        206,
+        16,
+        81,
+        35
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "process_refund",
+      "discriminator": [
+        207,
+        200,
+        62,
+        144,
+        204,
+        189,
+        222,
+        226
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "master_debit",
+      "discriminator": [
+        153,
+        11,
+        223,
+        23,
+        0,
+        42,
+        236,
+        133
+      ],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "early_repayment",
+      "discriminator": [
+        41,
+        102,
+        223,
+        132,
+        71,
+        220,
+        250,
+        14
+      ],
+      "accounts": [],
+      "args": []
+    }
+  ],
+  "accounts": [],
+  "errors": []
+}

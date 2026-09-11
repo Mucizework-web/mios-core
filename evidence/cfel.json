@@ -1,0 +1,24 @@
+{
+  "ledger": "CFEL",
+  "version": "1.0",
+  "required_fields": [
+    "program_id",
+    "instruction",
+    "signature",
+    "slot",
+    "block_time",
+    "status",
+    "account_set",
+    "instruction_hash",
+    "transaction_hash",
+    "verification"
+  ],
+  "lock_condition": "CONFIRMED",
+  "lifecycle": [
+    "DISCOVERED",
+    "VALIDATED",
+    "CONFIRMED",
+    "LOCKED",
+    "ARCHIVED"
+  ]
+}

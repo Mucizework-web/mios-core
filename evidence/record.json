@@ -1,0 +1,23 @@
+{
+  "required": [
+    "program_id",
+    "instruction",
+    "accounts",
+    "instruction_data_hash",
+    "transaction_signature",
+    "slot",
+    "block_time",
+    "rpc_status",
+    "finalized",
+    "meta_err",
+    "verification_status"
+  ],
+  "verification_status": [
+    "SUBMITTED",
+    "PROCESSED",
+    "CONFIRMED",
+    "FINALIZED",
+    "VERIFIED"
+  ],
+  "lock": "VERIFIED"
+}

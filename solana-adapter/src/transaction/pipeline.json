@@ -1,0 +1,28 @@
+{
+  "pipeline": [
+    "account_validation",
+    "instruction_validation",
+    "compile_instructions",
+    "compile_message_v0",
+    "recent_blockhash",
+    "fee_payer",
+    "sign",
+    "serialize",
+    "send",
+    "confirm",
+    "verify",
+    "evidence"
+  ],
+  "hard_fail": [
+    "missing_destination",
+    "missing_fee_payer",
+    "missing_signer",
+    "invalid_account",
+    "empty_instruction",
+    "invalid_program_id",
+    "missing_signature",
+    "missing_txid",
+    "confirmation_failed",
+    "verification_failed"
+  ]
+}

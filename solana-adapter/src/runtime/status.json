@@ -1,0 +1,9 @@
+{
+  "state": "READY",
+  "build": "BOOTSTRAP",
+  "blockchain": "NOT_CONNECTED",
+  "settlement": "NOT_STARTED",
+  "verification": "NOT_STARTED",
+  "pipeline_steps": 12,
+  "hard_fail_gates": 10
+}
