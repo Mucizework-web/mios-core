@@ -1,10 +1,11 @@
 {
   "name": "MIOS",
-  "version": "1.0.0-alpha",
-  "network": "devnet",
+  "version": "18.5.0-settlement.1",
+  "network": "mainnet-beta",
   "execution": {
     "simulation_allowed": true,
     "broadcast_requires_signature": true,
     "success_requires_finalized": true
-  }
+  },
+  "rpc": "https://api.mainnet-beta.solana.com"
 }

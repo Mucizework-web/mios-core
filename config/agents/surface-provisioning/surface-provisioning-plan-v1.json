@@ -1,0 +1,815 @@
+{
+  "generated_at": "2026-08-26T22:34:00.768637+00:00",
+  "agent": "MIOS_AGENT_02_SURFACE_PROVISIONING",
+  "mode": "READ_ONLY_SURFACE_PLANNING",
+  "objective": "Map each canonical domain to its existing physical surface and prepare a controlled provisioning plan.",
+  "domain_count": 26,
+  "plans": [
+    {
+      "domain": "dijitalparsel.online",
+      "product": "Dijital Parsel",
+      "current_state": "LIVE",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "PRESERVE_AND_INTEGRATE",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "dijitalparsel.xyz",
+      "product": "Dijital Parsel",
+      "current_state": "LIVE",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "PRESERVE_AND_INTEGRATE",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "driverload.com.tr",
+      "product": "DriverLoad",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "driverload.xyz",
+      "product": "DriverLoad",
+      "current_state": "DNS_MISSING",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "DNS_PREPARATION_REQUIRED",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "mucizegpt.com.tr",
+      "product": "MucizeGPT",
+      "current_state": "LIVE",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "PRESERVE_AND_INTEGRATE",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "mucizegpt.info",
+      "product": "MucizeGPT",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "mucizegpt.net",
+      "product": "MucizeGPT",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "mucizegpt.online",
+      "product": "MucizeGPT",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "mucizegpt.tr",
+      "product": "MucizeGPT",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "mucizegpt.xyz",
+      "product": "MucizeGPT",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "mucizexis.shop",
+      "product": "MucizeXIS",
+      "current_state": "LIVE",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "PRESERVE_AND_INTEGRATE",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo-coreteam.info",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo-tatil.info",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo.biz",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo.com.tr",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo.email",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo.info",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo.online",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo.site",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo.tr",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo.tv",
+      "product": "SpeakAndGo",
+      "current_state": "LIVE",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "PRESERVE_AND_INTEGRATE",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgo.xyz",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgodilkursu.email",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgoe-ticaret.info",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "speakandgohaber.email",
+      "product": "SpeakAndGo",
+      "current_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "VERIFY_ORIGIN_BEFORE_PROVISIONING",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    },
+    {
+      "domain": "web6xis.com",
+      "product": "MucizeXIS",
+      "current_state": "DNS_OK_ORIGIN_SURFACE_404",
+      "physical_roots": [],
+      "nginx_evidence": [],
+      "proposed_disposition": "RECOVER_ORIGIN_SURFACE",
+      "surface_layers": {
+        "html": "DISCOVER",
+        "css": "DISCOVER",
+        "javascript": "DISCOVER",
+        "api": "DISCOVER",
+        "panel": "DISCOVER",
+        "backend": "DISCOVER"
+      },
+      "miOS_role": {
+        "domain_registry": "CONNECTED",
+        "product_mapping": "CONNECTED",
+        "runtime": "PENDING",
+        "commercial": "PENDING",
+        "billing": "PENDING",
+        "entitlement": "PENDING"
+      },
+      "mutation": {
+        "html": "APPROVAL_REQUIRED",
+        "nginx": "APPROVAL_REQUIRED",
+        "dns": "APPROVAL_REQUIRED",
+        "deployment": "APPROVAL_REQUIRED"
+      }
+    }
+  ],
+  "next_stage": {
+    "name": "SURFACE_IMPLEMENTATION",
+    "requires_human_approval": true,
+    "sequence": [
+      "discover_existing_surface",
+      "classify_product_role",
+      "prepare_content",
+      "prepare_application",
+      "prepare_api_binding",
+      "prepare_panel_binding",
+      "approval",
+      "deploy",
+      "verify",
+      "evidence"
+    ]
+  },
+  "safety": {
+    "html_modified": false,
+    "css_modified": false,
+    "javascript_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "services_restarted": false,
+    "production_deployed": false,
+    "git_pushed": false
+  }
+}

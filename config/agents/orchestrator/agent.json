@@ -1,0 +1,64 @@
+{
+  "agent_id": "mios-orchestrator",
+  "name": "MIOS Orchestrator",
+  "version": "1.0.0",
+  "type": "coordination_agent",
+  "status": "READY",
+  "authority": {
+    "scope": [
+      "mission_dispatch",
+      "agent_selection",
+      "workflow_coordination",
+      "state_aggregation",
+      "validation_routing",
+      "evidence_routing"
+    ],
+    "prohibited": [
+      "direct_dns_mutation",
+      "direct_production_deploy",
+      "credential_mutation",
+      "financial_execution_without_approval",
+      "security_gate_bypass"
+    ]
+  },
+  "mission_lifecycle": [
+    "DISCOVER",
+    "CLASSIFY",
+    "MAP",
+    "PLAN",
+    "BUILD",
+    "VALIDATE",
+    "EVIDENCE",
+    "APPROVAL",
+    "DEPLOY",
+    "MONITOR"
+  ],
+  "dispatch_policy": {
+    "mode": "SEMI_AUTONOMOUS",
+    "parallel_specialists": true,
+    "human_approval_required_for_mutation": true,
+    "evidence_required_before_approval": true
+  },
+  "agent_registry": [
+    "ecosystem-discovery",
+    "domain-dns",
+    "web-app-builder",
+    "backend-api",
+    "chat-ai",
+    "migeos",
+    "speakandgo",
+    "commerce",
+    "web3-assets",
+    "logistics",
+    "commercial-revenue",
+    "security-evidence"
+  ],
+  "outputs": [
+    "mission_plan",
+    "agent_assignments",
+    "ecosystem_state",
+    "validation_summary",
+    "approval_request",
+    "deployment_result"
+  ]
+}

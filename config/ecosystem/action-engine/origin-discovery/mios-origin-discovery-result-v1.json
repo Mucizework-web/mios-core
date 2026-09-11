@@ -1,0 +1,651 @@
+{
+  "schema": "MIOS_ORIGIN_DISCOVERY_RESULT_V1",
+  "generated_at": "2026-08-27T01:03:25.181111+00:00",
+  "authority": {
+    "operating_system": "MIOS",
+    "ecosystem": "MucizeWORK"
+  },
+  "mode": "READ_ONLY",
+  "summary": {
+    "domains": 21,
+    "classifications": {
+      "ORIGIN_UNVERIFIED": 19,
+      "DNS_MISSING": 1,
+      "HTTP_404": 1
+    }
+  },
+  "results": [
+    {
+      "domain": "driverload.com.tr",
+      "product": "DriverLoad",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "driverload.xyz",
+      "product": "DriverLoad",
+      "previous_state": "MISSING",
+      "classification": "DNS_MISSING",
+      "dns": {
+        "resolved": false,
+        "addresses": [],
+        "error": "gaierror"
+      },
+      "tls": {
+        "reachable": false,
+        "skipped": true
+      },
+      "http": {
+        "reachable": false,
+        "skipped": true
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "mucizegpt.info",
+      "product": "MucizeGPT",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "mucizegpt.net",
+      "product": "MucizeGPT",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "mucizegpt.online",
+      "product": "MucizeGPT",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "mucizegpt.tr",
+      "product": "MucizeGPT",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "mucizegpt.xyz",
+      "product": "MucizeGPT",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgo-coreteam.info",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgo-tatil.info",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgo.biz",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgo.com.tr",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.44"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "SSLCertVerificationError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgo.email",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgo.info",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgo.online",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgo.site",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgo.tr",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgo.xyz",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgodilkursu.email",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgoe-ticaret.info",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "speakandgohaber.email",
+      "product": "SpeakAndGo",
+      "previous_state": "UNVERIFIED",
+      "classification": "ORIGIN_UNVERIFIED",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "tls": {
+        "reachable": false,
+        "error": "ConnectionRefusedError"
+      },
+      "http": {
+        "reachable": false,
+        "error": "URLError"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    },
+    {
+      "domain": "web6xis.com",
+      "product": "MucizeXIS",
+      "previous_state": "INCOMPLETE",
+      "classification": "HTTP_404",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.46.58",
+          "172.67.168.29",
+          "2606:4700:3030::6815:2e3a",
+          "2606:4700:3031::ac43:a81d"
+        ]
+      },
+      "tls": {
+        "reachable": true,
+        "tls_version": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "certificate_subject": "((('commonName', 'web6xis.com'),),)"
+      },
+      "http": {
+        "reachable": true,
+        "status": 404,
+        "final_url": "https://web6xis.com/",
+        "error": "HTTP_ERROR"
+      },
+      "origin": {
+        "identified": false,
+        "document_root_identified": false,
+        "method": "NOT_INFERRED_FROM_PUBLIC_PROBE"
+      },
+      "mutation": {
+        "allowed": false,
+        "performed": false
+      }
+    }
+  ],
+  "important_boundary": {
+    "public_probe_does_not_identify_hostinger_document_root": true,
+    "document_root_requires_host_access_or_known_mapping": true,
+    "dns_changes_not_performed": true,
+    "nginx_changes_not_performed": true,
+    "html_changes_not_performed": true,
+    "deployment_not_performed": true
+  },
+  "safety": {
+    "dns_mutation": false,
+    "html_mutation": false,
+    "nginx_mutation": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "git_push": false
+  }
+}

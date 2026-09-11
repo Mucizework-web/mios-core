@@ -1,0 +1,257 @@
+{
+  "generated_at": "2026-08-26T22:32:28.923390+00:00",
+  "agent": "MIOS_AGENT_01_DOMAIN_INTELLIGENCE",
+  "mode": "READ_ONLY_ACTION_PLANNING",
+  "purpose": "Convert physical domain verification into an actionable MIOS surface plan.",
+  "policy": {
+    "dns": "APPROVAL_REQUIRED",
+    "document_root": "APPROVAL_REQUIRED",
+    "html_mutation": "APPROVAL_REQUIRED",
+    "nginx": "APPROVAL_REQUIRED",
+    "deployment": "APPROVAL_REQUIRED",
+    "service_restart": "APPROVAL_REQUIRED"
+  },
+  "summary": {
+    "canonical_domains": 26,
+    "live_200": 5,
+    "dns_missing": 1,
+    "http_404": 1,
+    "unverified_https": 19
+  },
+  "actions": [
+    {
+      "domain": "mucizegpt.com.tr",
+      "product": "MucizeGPT",
+      "state": "LIVE",
+      "priority": "P3",
+      "recommended_action": "NO_MUTATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.tr",
+      "product": "MucizeGPT",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.net",
+      "product": "MucizeGPT",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.info",
+      "product": "MucizeGPT",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.online",
+      "product": "MucizeGPT",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.xyz",
+      "product": "MucizeGPT",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.tv",
+      "product": "SpeakAndGo",
+      "state": "LIVE",
+      "priority": "P3",
+      "recommended_action": "NO_MUTATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.com.tr",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.tr",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.xyz",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.online",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.site",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.biz",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.info",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.email",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgohaber.email",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgodilkursu.email",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgoe-ticaret.info",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo-tatil.info",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo-coreteam.info",
+      "product": "SpeakAndGo",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizexis.shop",
+      "product": "MucizeXIS",
+      "state": "LIVE",
+      "priority": "P3",
+      "recommended_action": "NO_MUTATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "web6xis.com",
+      "product": "MucizeXIS",
+      "state": "DNS_OK_ORIGIN_SURFACE_404",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_AND_DOCUMENT_ROOT_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "dijitalparsel.online",
+      "product": "Dijital Parsel",
+      "state": "LIVE",
+      "priority": "P3",
+      "recommended_action": "NO_MUTATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "dijitalparsel.xyz",
+      "product": "Dijital Parsel",
+      "state": "LIVE",
+      "priority": "P3",
+      "recommended_action": "NO_MUTATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "driverload.com.tr",
+      "product": "DriverLoad",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "driverload.xyz",
+      "product": "DriverLoad",
+      "state": "DNS_MISSING",
+      "priority": "P1",
+      "recommended_action": "DNS_CONFIGURATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    }
+  ]
+}

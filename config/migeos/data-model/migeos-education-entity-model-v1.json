@@ -1,0 +1,319 @@
+{
+  "identity": {
+    "operating_system": "MIOS",
+    "education_os": "MigeOS",
+    "platform": "MIOS EDU",
+    "ecosystem": "MucizeWORK"
+  },
+
+  "entities": {
+
+    "STUDENT": {
+      "identity": [
+        "student_id",
+        "display_name",
+        "school_id",
+        "class_id"
+      ],
+      "learning": [
+        "level",
+        "learning_path_id",
+        "skill_state",
+        "progress",
+        "xp",
+        "streak"
+      ],
+      "evidence": [
+        "lesson_results",
+        "quiz_results",
+        "simulation_results",
+        "project_results",
+        "teacher_reviews"
+      ],
+      "portfolio": [
+        "projects",
+        "verified_skills",
+        "achievements"
+      ],
+      "permissions": {
+        "learn": true,
+        "practice": true,
+        "simulate": true,
+        "submit_project": true,
+        "view_progress": true,
+        "issue_certificate": false,
+        "alter_verified_record": false
+      }
+    },
+
+    "TEACHER": {
+      "identity": [
+        "teacher_id",
+        "display_name",
+        "school_id"
+      ],
+      "classroom": [
+        "class_ids",
+        "student_ids",
+        "course_ids"
+      ],
+      "actions": [
+        "create_assignment",
+        "assign_lesson",
+        "review_assessment",
+        "review_project",
+        "approve_achievement",
+        "authorize_certification"
+      ],
+      "permissions": {
+        "assess_student": true,
+        "review_project": true,
+        "approve_achievement": true,
+        "authorize_certificate": true,
+        "alter_system_security": false
+      }
+    },
+
+    "SCHOOL": {
+      "identity": [
+        "school_id",
+        "school_name",
+        "school_type"
+      ],
+      "organization": [
+        "teacher_ids",
+        "class_ids",
+        "student_ids"
+      ],
+      "program": [
+        "enabled_courses",
+        "enabled_labs",
+        "education_program"
+      ],
+      "analytics": [
+        "student_progress",
+        "teacher_activity",
+        "course_usage",
+        "simulation_usage",
+        "project_activity"
+      ]
+    },
+
+    "COURSE": {
+      "identity": [
+        "course_id",
+        "title",
+        "domain"
+      ],
+      "structure": [
+        "modules",
+        "lessons",
+        "prerequisites",
+        "assessments",
+        "projects"
+      ],
+      "delivery": [
+        "student",
+        "teacher",
+        "school"
+      ]
+    },
+
+    "SIMULATION": {
+      "identity": [
+        "simulation_id",
+        "domain",
+        "lab_type"
+      ],
+      "types": [
+        "PLC_LADDER",
+        "SCADA_MES",
+        "ROBOTICS",
+        "IOT",
+        "RFID",
+        "SMART_FACTORY"
+      ],
+      "evidence": [
+        "attempt",
+        "result",
+        "score",
+        "completion"
+      ]
+    },
+
+    "PROJECT": {
+      "identity": [
+        "project_id",
+        "student_id",
+        "course_id"
+      ],
+      "state": [
+        "DRAFT",
+        "SUBMITTED",
+        "UNDER_REVIEW",
+        "APPROVED",
+        "REJECTED"
+      ],
+      "review": {
+        "teacher_required": true
+      }
+    },
+
+    "ACHIEVEMENT": {
+      "identity": [
+        "achievement_id",
+        "student_id"
+      ],
+      "evidence": [
+        "source_result",
+        "teacher_review",
+        "timestamp"
+      ],
+      "verification": {
+        "teacher_required": true
+      }
+    },
+
+    "CERTIFICATION": {
+      "identity": [
+        "certificate_id",
+        "student_id",
+        "program_id"
+      ],
+      "authority": {
+        "student": false,
+        "teacher": true,
+        "institution": true
+      },
+      "verification": [
+        "issuer",
+        "issue_timestamp",
+        "evidence_reference",
+        "verification_status"
+      ]
+    },
+
+    "SPONSOR": {
+      "identity": [
+        "sponsor_id",
+        "organization_name"
+      ],
+      "programs": [
+        "school_program",
+        "lab_program",
+        "student_access_program"
+      ],
+      "visibility": [
+        "platform",
+        "school_event",
+        "digital_material",
+        "impact_report"
+      ]
+    }
+  },
+
+  "relationships": [
+    {
+      "from": "SCHOOL",
+      "to": "TEACHER",
+      "type": "EMPLOYS_OR_HOSTS"
+    },
+    {
+      "from": "SCHOOL",
+      "to": "STUDENT",
+      "type": "EDUCATES"
+    },
+    {
+      "from": "TEACHER",
+      "to": "STUDENT",
+      "type": "TEACHES"
+    },
+    {
+      "from": "STUDENT",
+      "to": "COURSE",
+      "type": "LEARNS"
+    },
+    {
+      "from": "STUDENT",
+      "to": "SIMULATION",
+      "type": "PRACTICES"
+    },
+    {
+      "from": "STUDENT",
+      "to": "PROJECT",
+      "type": "CREATES"
+    },
+    {
+      "from": "TEACHER",
+      "to": "PROJECT",
+      "type": "REVIEWS"
+    },
+    {
+      "from": "TEACHER",
+      "to": "CERTIFICATION",
+      "type": "AUTHORIZES"
+    },
+    {
+      "from": "SPONSOR",
+      "to": "SCHOOL",
+      "type": "SUPPORTS"
+    }
+  ],
+
+  "access_control": {
+    "STUDENT": [
+      "READ_OWN_PROFILE",
+      "READ_OWN_PROGRESS",
+      "LEARN",
+      "PRACTICE",
+      "SIMULATE",
+      "SUBMIT_PROJECT"
+    ],
+    "TEACHER": [
+      "READ_ASSIGNED_STUDENTS",
+      "CREATE_ASSIGNMENT",
+      "ASSESS",
+      "REVIEW_PROJECT",
+      "APPROVE_ACHIEVEMENT",
+      "AUTHORIZE_CERTIFICATION"
+    ],
+    "SCHOOL_ADMIN": [
+      "MANAGE_SCHOOL",
+      "MANAGE_TEACHERS",
+      "MANAGE_CLASSES",
+      "VIEW_ANALYTICS"
+    ],
+    "MIOS": [
+      "OBSERVE",
+      "CHARACTERIZE",
+      "ANALYZE",
+      "PLAN",
+      "ORCHESTRATE",
+      "VERIFY",
+      "RECONCILE",
+      "LEARN",
+      "REPLAN"
+    ]
+  },
+
+  "commercial_boundary": {
+    "student_basic": "FREE",
+    "school_professional": "PAID_OR_SPONSORED",
+    "teacher_services": "PAID_OR_SPONSORED",
+    "industrial_training": "PAID",
+    "professional_certification": "PAID",
+    "sponsorship": "SUPPORTED"
+  },
+
+  "safety": {
+    "student_certificate_issue": false,
+    "student_verified_record_mutation": false,
+    "teacher_authority_required": true,
+    "critical_actions": "HUMAN_APPROVAL_REQUIRED",
+    "production": "LOCKED",
+    "runtime_mutation": false,
+    "database_mutation": false,
+    "deployment": false,
+    "git_push": false
+  }
+}

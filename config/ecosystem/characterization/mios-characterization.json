@@ -1,0 +1,139 @@
+{
+  "generated_at": "2026-08-26T22:03:30.539376+00:00",
+  "mode": "READ_ONLY_CHARACTERIZATION",
+  "runtime_version": "18.5.0-runtime.1",
+  "character": {
+    "name": "MIOS",
+    "type": "operating_system",
+    "role": "ecosystem_operating_core",
+    "parent_ecosystem": "MucizeWORK"
+  },
+  "hierarchy": {
+    "ecosystem": "MucizeWORK",
+    "core": "MIOS",
+    "systems": [
+      "MIOS Core",
+      "MigeOS"
+    ],
+    "platforms": [
+      "MucizeGPT",
+      "SpeakAndGo"
+    ],
+    "commercial": [
+      "MucizeXIS"
+    ],
+    "web3": [
+      "Dijital Parsel"
+    ],
+    "logistics": [
+      "DriverLoad"
+    ],
+    "interface": [
+      "Chat MIOS"
+    ]
+  },
+  "products": [
+    {
+      "name": "MIOS Core",
+      "type": null,
+      "role": null,
+      "domains": []
+    },
+    {
+      "name": "MigeOS",
+      "type": null,
+      "role": null,
+      "domains": []
+    },
+    {
+      "name": "MucizeGPT",
+      "type": null,
+      "role": null,
+      "domains": [
+        "mucizegpt.com.tr",
+        "mucizegpt.tr",
+        "mucizegpt.net",
+        "mucizegpt.info",
+        "mucizegpt.online",
+        "mucizegpt.xyz"
+      ]
+    },
+    {
+      "name": "SpeakAndGo",
+      "type": null,
+      "role": null,
+      "domains": [
+        "speakandgo.tv",
+        "speakandgo.com.tr",
+        "speakandgo.tr",
+        "speakandgo.xyz",
+        "speakandgo.online",
+        "speakandgo.site",
+        "speakandgo.biz",
+        "speakandgo.info",
+        "speakandgo.email",
+        "speakandgohaber.email",
+        "speakandgodilkursu.email",
+        "speakandgoe-ticaret.info",
+        "speakandgo-tatil.info",
+        "speakandgo-coreteam.info"
+      ]
+    },
+    {
+      "name": "MucizeXIS",
+      "type": null,
+      "role": null,
+      "domains": [
+        "mucizexis.shop",
+        "web6xis.com"
+      ]
+    },
+    {
+      "name": "Dijital Parsel",
+      "type": null,
+      "role": null,
+      "domains": [
+        "dijitalparsel.online",
+        "dijitalparsel.xyz"
+      ]
+    },
+    {
+      "name": "DriverLoad",
+      "type": null,
+      "role": null,
+      "domains": [
+        "driverload.com.tr",
+        "driverload.xyz"
+      ]
+    }
+  ],
+  "domain_count": 0,
+  "capability_count": 11,
+  "shared_capabilities": [
+    "multi_agent_orchestration",
+    "identity_and_access",
+    "risk_and_security",
+    "automation",
+    "knowledge_graph",
+    "telemetry",
+    "cryptographic_evidence",
+    "CFEL",
+    "API_and_SDK",
+    "billing_and_entitlements",
+    "non_custodial_execution"
+  ],
+  "characterization": {
+    "identity": "MIOS is the operational intelligence core of the MucizeWORK ecosystem.",
+    "behavior": [
+      "orchestrates agents and services",
+      "connects ecosystem products through shared capabilities",
+      "maintains identity and access boundaries",
+      "coordinates automation and decision flows",
+      "provides telemetry and evidence capabilities",
+      "supports cryptographic evidence through CFEL",
+      "connects product and domain surfaces to the operating core"
+    ],
+    "principle": "ONE ECOSYSTEM → ONE CORE → CONNECTED PRODUCT SURFACES",
+    "goal": "characterize ecosystem context without mutating runtime behavior"
+  }
+}

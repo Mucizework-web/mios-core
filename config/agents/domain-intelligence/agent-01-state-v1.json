@@ -1,0 +1,310 @@
+{
+  "schema": "MIOS_AGENT_01_DOMAIN_INTELLIGENCE_V1",
+  "generated_at": "2026-08-26T22:46:43.879535+00:00",
+  "agent": {
+    "id": "AGENT_01",
+    "name": "DOMAIN_INTELLIGENCE",
+    "status": "READY"
+  },
+  "mode": "READ_ONLY",
+  "authority": {
+    "runtime": "MIOS",
+    "ecosystem": "MucizeWORK"
+  },
+  "scope": {
+    "products": 7,
+    "canonical_domains": 26
+  },
+  "domain_registry": [
+    {
+      "domain": "mucizegpt.com.tr",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "mucizegpt.tr",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "mucizegpt.net",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "mucizegpt.info",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "mucizegpt.online",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "mucizegpt.xyz",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo.tv",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo.com.tr",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo.tr",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo.xyz",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo.online",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo.site",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo.biz",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo.info",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo.email",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgohaber.email",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgodilkursu.email",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgoe-ticaret.info",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo-tatil.info",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "speakandgo-coreteam.info",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "mucizexis.shop",
+      "product": "MucizeXIS",
+      "product_type": "commerce_platform",
+      "product_role": "commerce_and_digital_store",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "web6xis.com",
+      "product": "MucizeXIS",
+      "product_type": "commerce_platform",
+      "product_role": "commerce_and_digital_store",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "dijitalparsel.online",
+      "product": "Dijital Parsel",
+      "product_type": "web3_property_platform",
+      "product_role": "digital_property_registry",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "dijitalparsel.xyz",
+      "product": "Dijital Parsel",
+      "product_type": "web3_property_platform",
+      "product_role": "digital_property_registry",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "driverload.com.tr",
+      "product": "DriverLoad",
+      "product_type": "logistics_platform",
+      "product_role": "logistics_and_transport",
+      "surface": "product_domain"
+    },
+    {
+      "domain": "driverload.xyz",
+      "product": "DriverLoad",
+      "product_type": "logistics_platform",
+      "product_role": "logistics_and_transport",
+      "surface": "product_domain"
+    }
+  ],
+  "product_registry": [
+    {
+      "name": "MIOS Core",
+      "type": "operating_system",
+      "role": "ecosystem_operating_core",
+      "domains": []
+    },
+    {
+      "name": "MigeOS",
+      "type": "education_operating_system",
+      "role": "education_intelligence_vertical",
+      "domains": []
+    },
+    {
+      "name": "MucizeGPT",
+      "type": "ai_platform",
+      "role": "language_and_agent_platform",
+      "domains": [
+        "mucizegpt.com.tr",
+        "mucizegpt.tr",
+        "mucizegpt.net",
+        "mucizegpt.info",
+        "mucizegpt.online",
+        "mucizegpt.xyz"
+      ]
+    },
+    {
+      "name": "SpeakAndGo",
+      "type": "media_language_platform",
+      "role": "media_language_and_education_network",
+      "domains": [
+        "speakandgo.tv",
+        "speakandgo.com.tr",
+        "speakandgo.tr",
+        "speakandgo.xyz",
+        "speakandgo.online",
+        "speakandgo.site",
+        "speakandgo.biz",
+        "speakandgo.info",
+        "speakandgo.email",
+        "speakandgohaber.email",
+        "speakandgodilkursu.email",
+        "speakandgoe-ticaret.info",
+        "speakandgo-tatil.info",
+        "speakandgo-coreteam.info"
+      ]
+    },
+    {
+      "name": "MucizeXIS",
+      "type": "commerce_platform",
+      "role": "commerce_and_digital_store",
+      "domains": [
+        "mucizexis.shop",
+        "web6xis.com"
+      ]
+    },
+    {
+      "name": "Dijital Parsel",
+      "type": "web3_property_platform",
+      "role": "digital_property_registry",
+      "domains": [
+        "dijitalparsel.online",
+        "dijitalparsel.xyz"
+      ]
+    },
+    {
+      "name": "DriverLoad",
+      "type": "logistics_platform",
+      "role": "logistics_and_transport",
+      "domains": [
+        "driverload.com.tr",
+        "driverload.xyz"
+      ]
+    }
+  ],
+  "observations": {
+    "dns": "OBSERVE",
+    "http": "OBSERVE",
+    "https": "OBSERVE",
+    "document_root": "OBSERVE",
+    "html": "OBSERVE",
+    "javascript": "OBSERVE",
+    "css": "OBSERVE",
+    "backend": "OBSERVE",
+    "panels": "OBSERVE"
+  },
+  "outputs": [
+    "physical_surface_map",
+    "live_domain_verification",
+    "domain_operational_inventory",
+    "domain_action_plan"
+  ],
+  "mutation_policy": {
+    "dns": "APPROVAL_REQUIRED",
+    "html": "APPROVAL_REQUIRED",
+    "document_root": "APPROVAL_REQUIRED",
+    "nginx": "APPROVAL_REQUIRED",
+    "deployment": "APPROVAL_REQUIRED"
+  },
+  "safety": {
+    "dns_mutation": false,
+    "html_mutation": false,
+    "nginx_mutation": false,
+    "deployment": false,
+    "service_restart": false,
+    "git_push": false
+  },
+  "ecosystem_state_loaded": true
+}

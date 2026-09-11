@@ -1,0 +1,415 @@
+{
+  "generated_at": "2026-08-26T22:34:32.569190+00:00",
+  "agent": "MIOS_AGENT_03_COMMERCIAL",
+  "mode": "READ_ONLY_COMMERCIAL_SYNTHESIS",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "core": "MIOS"
+  },
+  "product_count": 7,
+  "domain_count": 26,
+  "products": {
+    "MIOS": {
+      "model": "B2B_SAAS",
+      "billing": "SUBSCRIPTION",
+      "entitlement": "MIOS_CORE",
+      "usage_metering": true
+    },
+    "MigeOS": {
+      "model": "EDUCATION_SAAS",
+      "billing": "SUBSCRIPTION_OR_LICENSE",
+      "entitlement": "MIGEOS",
+      "usage_metering": true
+    },
+    "MucizeGPT": {
+      "model": "AI_SAAS",
+      "billing": "SUBSCRIPTION",
+      "entitlement": "MUCIZEGPT",
+      "usage_metering": true
+    },
+    "SpeakAndGo": {
+      "model": "MEDIA_EDUCATION",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true
+    },
+    "MucizeXIS": {
+      "model": "COMMERCE",
+      "billing": "TRANSACTION",
+      "entitlement": "MUCIZEXIS",
+      "usage_metering": true
+    },
+    "Dijital Parsel": {
+      "model": "WEB3_PROPERTY",
+      "billing": "TRANSACTION",
+      "entitlement": "DIJITAL_PARSEL",
+      "usage_metering": true
+    },
+    "DriverLoad": {
+      "model": "LOGISTICS",
+      "billing": "TRANSACTION_OR_COMMISSION",
+      "entitlement": "DRIVERLOAD",
+      "usage_metering": true
+    }
+  },
+  "domain_commercial_map": [
+    {
+      "domain": "dijitalparsel.online",
+      "product": "Dijital Parsel",
+      "commercial_model": "WEB3_PROPERTY",
+      "billing_model": "TRANSACTION",
+      "entitlement": "DIJITAL_PARSEL",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "dijitalparsel.xyz",
+      "product": "Dijital Parsel",
+      "commercial_model": "WEB3_PROPERTY",
+      "billing_model": "TRANSACTION",
+      "entitlement": "DIJITAL_PARSEL",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "driverload.com.tr",
+      "product": "DriverLoad",
+      "commercial_model": "LOGISTICS",
+      "billing_model": "TRANSACTION_OR_COMMISSION",
+      "entitlement": "DRIVERLOAD",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "driverload.xyz",
+      "product": "DriverLoad",
+      "commercial_model": "LOGISTICS",
+      "billing_model": "TRANSACTION_OR_COMMISSION",
+      "entitlement": "DRIVERLOAD",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "mucizegpt.com.tr",
+      "product": "MucizeGPT",
+      "commercial_model": "AI_SAAS",
+      "billing_model": "SUBSCRIPTION",
+      "entitlement": "MUCIZEGPT",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "mucizegpt.info",
+      "product": "MucizeGPT",
+      "commercial_model": "AI_SAAS",
+      "billing_model": "SUBSCRIPTION",
+      "entitlement": "MUCIZEGPT",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "mucizegpt.net",
+      "product": "MucizeGPT",
+      "commercial_model": "AI_SAAS",
+      "billing_model": "SUBSCRIPTION",
+      "entitlement": "MUCIZEGPT",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "mucizegpt.online",
+      "product": "MucizeGPT",
+      "commercial_model": "AI_SAAS",
+      "billing_model": "SUBSCRIPTION",
+      "entitlement": "MUCIZEGPT",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "mucizegpt.tr",
+      "product": "MucizeGPT",
+      "commercial_model": "AI_SAAS",
+      "billing_model": "SUBSCRIPTION",
+      "entitlement": "MUCIZEGPT",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "mucizegpt.xyz",
+      "product": "MucizeGPT",
+      "commercial_model": "AI_SAAS",
+      "billing_model": "SUBSCRIPTION",
+      "entitlement": "MUCIZEGPT",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "mucizexis.shop",
+      "product": "MucizeXIS",
+      "commercial_model": "COMMERCE",
+      "billing_model": "TRANSACTION",
+      "entitlement": "MUCIZEXIS",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "web6xis.com",
+      "product": "MucizeXIS",
+      "commercial_model": "COMMERCE",
+      "billing_model": "TRANSACTION",
+      "entitlement": "MUCIZEXIS",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo-coreteam.info",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo-tatil.info",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo.biz",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo.com.tr",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo.email",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo.info",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo.online",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo.site",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo.tr",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo.tv",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgo.xyz",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgodilkursu.email",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgoe-ticaret.info",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    },
+    {
+      "domain": "speakandgohaber.email",
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "usage_metering": true,
+      "customer_access": "PENDING",
+      "payment_provider": "PENDING",
+      "subscription_state": "PENDING",
+      "provisioning_state": "PENDING"
+    }
+  ],
+  "operating_flow": [
+    "DOMAIN",
+    "PRODUCT",
+    "CUSTOMER",
+    "AUTHENTICATION",
+    "ENTITLEMENT",
+    "PLAN",
+    "PAYMENT",
+    "PROVISIONING",
+    "USAGE_METERING",
+    "MRR",
+    "ARR",
+    "RENEWAL_OR_CHURN"
+  ],
+  "revenue_model": {
+    "MRR": "subscription_revenue + usage_revenue + recurring_contract_revenue",
+    "ARR": "MRR * 12",
+    "Net_New_MRR": "New_MRR + Expansion_MRR - Churned_MRR",
+    "transaction_revenue": [
+      "commerce",
+      "web3",
+      "logistics",
+      "marketplace"
+    ]
+  },
+  "required_runtime_components": {
+    "authentication": "EXISTING_OR_PARTIAL",
+    "entitlement": "EXISTING",
+    "subscription_state": "EXISTING_OR_PARTIAL",
+    "payment_provider": "PENDING",
+    "usage_metering": "PENDING",
+    "customer_workspace": "PENDING",
+    "provisioning": "PENDING",
+    "billing_ui": "PENDING"
+  },
+  "safety": {
+    "payments_enabled": false,
+    "billing_mutated": false,
+    "subscriptions_mutated": false,
+    "customer_data_mutated": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "git_push": false
+  }
+}

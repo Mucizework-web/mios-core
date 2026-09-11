@@ -1,0 +1,213 @@
+{
+  "identity": {
+    "operating_system": "MIOS",
+    "education_os": "MigeOS",
+    "education_platform": "MIOS EDU",
+    "ecosystem": "MucizeWORK",
+    "organization": "Speak & Go Limited"
+  },
+
+  "mission": {
+    "primary": "Lise öğrencilerine temel dijital, yapay zeka, yazılım ve endüstriyel teknoloji becerilerini erişilebilir biçimde kazandırmak",
+    "student_access": "FREE",
+    "institutional_model": "B2B_B2B2C_SPONSORSHIP"
+  },
+
+  "education_domains": [
+    "AI_LITERACY",
+    "SOFTWARE",
+    "PYTHON",
+    "DIGITAL_LITERACY",
+    "PLC",
+    "SCADA",
+    "INDUSTRY_4_0",
+    "ROBOTICS",
+    "IOT",
+    "RFID",
+    "AUTOMATION",
+    "LANGUAGE",
+    "ETHICS",
+    "PROJECT_BASED_LEARNING"
+  ],
+
+  "actors": {
+    "STUDENT": {
+      "access": "FREE",
+      "can": [
+        "LEARN",
+        "PRACTICE",
+        "SIMULATE",
+        "BUILD_PROJECTS",
+        "TRACK_PROGRESS",
+        "EARN_ACHIEVEMENTS"
+      ],
+      "cannot": [
+        "ISSUE_OFFICIAL_CERTIFICATE",
+        "ALTER_ACADEMIC_RECORD",
+        "CHANGE_TEACHER_ASSESSMENT"
+      ]
+    },
+
+    "TEACHER": {
+      "can": [
+        "CREATE_LEARNING_ACTIVITY",
+        "ASSIGN_LESSON",
+        "ASSESS_STUDENT",
+        "REVIEW_PROJECT",
+        "APPROVE_ACHIEVEMENT",
+        "INITIATE_CERTIFICATION"
+      ]
+    },
+
+    "SCHOOL_ADMIN": {
+      "can": [
+        "MANAGE_SCHOOL",
+        "MANAGE_CLASSES",
+        "MANAGE_TEACHERS",
+        "VIEW_INSTITUTIONAL_ANALYTICS",
+        "MANAGE_SCHOOL_SETTINGS"
+      ]
+    },
+
+    "MIOS": {
+      "role": "COGNITIVE_OPERATING_SYSTEM",
+      "responsibilities": [
+        "KNOW",
+        "CHARACTERIZE",
+        "DISCOVER_GAPS",
+        "GENERATE_MISSIONS",
+        "PLAN",
+        "ORCHESTRATE",
+        "VERIFY",
+        "LEARN",
+        "REPLAN"
+      ]
+    },
+
+    "MigeOS": {
+      "role": "EDUCATION_INTELLIGENCE_LAYER",
+      "responsibilities": [
+        "MODEL_LEARNING",
+        "MODEL_CURRICULUM",
+        "MODEL_STUDENT_PROGRESS",
+        "MODEL_SKILL_GRAPH",
+        "ADAPT_LEARNING_PATH",
+        "CONNECT_LEARNING_TO_SIMULATION"
+      ]
+    }
+  },
+
+  "learning_loop": [
+    "STUDENT_IDENTITY",
+    "INITIAL_ASSESSMENT",
+    "SKILL_CHARACTERIZATION",
+    "LEARNING_PATH",
+    "LESSON",
+    "PRACTICE",
+    "SIMULATION",
+    "PROJECT",
+    "ASSESSMENT",
+    "TEACHER_REVIEW",
+    "ACHIEVEMENT",
+    "CERTIFICATION",
+    "PORTFOLIO",
+    "NEXT_LEARNING_PATH"
+  ],
+
+  "core_surfaces": {
+    "student": [
+      "DASHBOARD",
+      "ACADEMY",
+      "CHATMIOS",
+      "SIMULATION_LABS",
+      "PROJECTS",
+      "PROGRESS",
+      "PORTFOLIO"
+    ],
+    "teacher": [
+      "TEACHER_DASHBOARD",
+      "CLASSROOMS",
+      "ASSIGNMENTS",
+      "ASSESSMENTS",
+      "STUDENT_PROGRESS",
+      "PROJECT_REVIEW",
+      "CERTIFICATION"
+    ],
+    "institution": [
+      "SCHOOL_DASHBOARD",
+      "SCHOOL_ANALYTICS",
+      "TEACHER_MANAGEMENT",
+      "PROGRAM_MANAGEMENT",
+      "SPONSORSHIP"
+    ]
+  },
+
+  "simulation_labs": [
+    "PLC_LADDER",
+    "SCADA_MES",
+    "6_AXIS_ROBOTICS",
+    "IOT_SENSOR",
+    "RFID_LOGISTICS",
+    "SMART_FACTORY"
+  ],
+
+  "commercial_model": {
+    "student_basic": "FREE",
+    "school_pro": "PAID",
+    "teacher_academy": "PAID",
+    "industrial_training": "PAID",
+    "professional_certification": "PAID",
+    "campus_api": "PAID",
+    "corporate_sponsorship": "REVENUE",
+    "career_employer_services": "REVENUE"
+  },
+
+  "sponsorship_model": {
+    "purpose": "FUND_FREE_STUDENT_ACCESS",
+    "possible_partners": [
+      "BANKS",
+      "TECHNOLOGY_COMPANIES",
+      "INDUSTRIAL_COMPANIES",
+      "CORPORATES"
+    ],
+    "possible_visibility": [
+      "SPONSOR_BADGE",
+      "SCHOOL_EVENT_VISIBILITY",
+      "DIGITAL_PLATFORM_VISIBILITY",
+      "ANNUAL_IMPACT_REPORT"
+    ],
+    "student_payment_required": false
+  },
+
+  "governance": {
+    "student_certificate_issue": false,
+    "teacher_certificate_authority": true,
+    "institutional_approval": true,
+    "critical_mutation": "HUMAN_APPROVAL_REQUIRED",
+    "production": "LOCKED_UNTIL_VALIDATED"
+  },
+
+  "mios_autonomy_boundary": {
+    "observe": "AUTOMATIC",
+    "discover": "AUTOMATIC",
+    "analyze": "AUTOMATIC",
+    "decide": "BOUNDED",
+    "plan": "AUTOMATIC",
+    "security": "MANDATORY",
+    "execute": "GATED",
+    "verify": "AUTOMATIC",
+    "reconcile": "AUTOMATIC",
+    "learn": "AUTOMATIC",
+    "replan": "AUTOMATIC"
+  },
+
+  "implementation_rule": {
+    "existing_system": "PRESERVE",
+    "duplicate_core": false,
+    "runtime_mutation": false,
+    "dns_mutation": false,
+    "nginx_mutation": false,
+    "deployment": false,
+    "git_push": false
+  }
+}

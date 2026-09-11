@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-08-26T22:37:31.144245+00:00",
+  "agent": "MIOS_AGENT_06_RUNTIME_OBSERVER",
+  "mode": "READ_ONLY",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "core": "MIOS"
+  },
+  "runtime": {
+    "version": "18.5.0-runtime.1",
+    "observed_components": {
+      "runtime": {
+        "path": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/runtime",
+        "exists": true,
+        "kind": "directory"
+      },
+      "runtime_api": {
+        "path": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/runtime/api",
+        "exists": true,
+        "kind": "directory"
+      },
+      "runtime_core": {
+        "path": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/runtime/runtime",
+        "exists": true,
+        "kind": "directory"
+      },
+      "solana_adapter": {
+        "path": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/solana-adapter",
+        "exists": true,
+        "kind": "directory"
+      },
+      "cfel": {
+        "path": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/cfel",
+        "exists": true,
+        "kind": "directory"
+      },
+      "evidence": {
+        "path": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/evidence",
+        "exists": true,
+        "kind": "directory"
+      },
+      "artifacts": {
+        "path": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/artifacts",
+        "exists": true,
+        "kind": "directory"
+      },
+      "ecosystem": {
+        "path": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem",
+        "exists": true,
+        "kind": "directory"
+      },
+      "agents": {
+        "path": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents",
+        "exists": true,
+        "kind": "directory"
+      }
+    }
+  },
+  "agent_control_plane": {
+    "agent_file_count": 31,
+    "files": [
+      "config/agents/commercial/__pycache__/agent-03.cpython-314.pyc",
+      "config/agents/commercial/agent-03.py",
+      "config/agents/commercial/commercial-operating-model-v1.json",
+      "config/agents/customer-provisioning/__pycache__/agent-04.cpython-314.pyc",
+      "config/agents/customer-provisioning/agent-04.py",
+      "config/agents/customer-provisioning/customer-provisioning-model-v1.json",
+      "config/agents/domain-intelligence/canonical-domain-file-map-v1.json",
+      "config/agents/domain-intelligence/domain-action-plan-v1.json",
+      "config/agents/domain-intelligence/domain-intelligence-v1.json",
+      "config/agents/domain-intelligence/domain-operational-inventory-v1.json",
+      "config/agents/domain-intelligence/live-domain-verification-v1.json",
+      "config/agents/domain-intelligence/physical-origin-map-v1.json",
+      "config/agents/domain-intelligence/physical-surface-map-v1.json",
+      "config/agents/ecosystem-discovery/README.md",
+      "config/agents/ecosystem-discovery/__pycache__/discover.cpython-314.pyc",
+      "config/agents/ecosystem-discovery/agent.json",
+      "config/agents/ecosystem-discovery/discover.py",
+      "config/agents/ecosystem-discovery/output/application-discovery.json",
+      "config/agents/ecosystem-discovery/output/discovery-summary.json",
+      "config/agents/ecosystem-discovery/output/domain-discovery.json",
+      "config/agents/ecosystem-discovery/output/ecosystem-inventory.json",
+      "config/agents/ecosystem-discovery/output/service-discovery.json",
+      "config/agents/orchestrator/README.md",
+      "config/agents/orchestrator/__pycache__/agent-05.cpython-314.pyc",
+      "config/agents/orchestrator/agent-05.py",
+      "config/agents/orchestrator/agent.json",
+      "config/agents/orchestrator/mios-orchestration-state-v1.json",
+      "config/agents/runtime-observer/agent-06.py",
+      "config/agents/surface-provisioning/__pycache__/agent-02.cpython-314.pyc",
+      "config/agents/surface-provisioning/agent-02.py",
+      "config/agents/surface-provisioning/surface-provisioning-plan-v1.json"
+    ]
+  },
+  "observation": {
+    "runtime_present": true,
+    "api_present": true,
+    "core_present": true,
+    "solana_adapter_present": true,
+    "cfel_present": true,
+    "evidence_present": true,
+    "ecosystem_context_present": true,
+    "agent_control_plane_present": true
+  },
+  "safety": {
+    "runtime_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "git_push": false
+  }
+}

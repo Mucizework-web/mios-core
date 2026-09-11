@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-08-26T22:37:56.400889+00:00",
+  "agent": "MIOS_AGENT_07_AUTOMATION",
+  "mode": "READ_ONLY_AUTOMATION_MODEL",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "operating_system": "MIOS"
+  },
+  "observed": {
+    "ecosystem": {
+      "name": "MucizeWORK",
+      "operating_system": {
+        "name": "MIOS",
+        "status": "CANONICAL"
+      },
+      "vertical_operating_systems": [
+        {
+          "name": "MigeOS",
+          "type": "education_operating_system"
+        }
+      ],
+      "interfaces": [
+        {
+          "name": "Chat MIOS",
+          "type": "intelligence_interface"
+        }
+      ]
+    },
+    "orchestration": {
+      "ecosystem": "MucizeWORK",
+      "operating_system": "MIOS",
+      "role": "central_ecosystem_orchestrator"
+    },
+    "runtime_version": "18.5.0-runtime.1",
+    "domain_inventory": null,
+    "commercial_products": 7,
+    "customer_domain_bindings": 26
+  },
+  "automation_principle": "OBSERVE → CLASSIFY → PLAN → APPROVE → EXECUTE → VERIFY → RECORD",
+  "tasks": [
+    {
+      "id": "AUTO-01",
+      "name": "DOMAIN_HEALTH_SCAN",
+      "owner": "AGENT_01",
+      "frequency": "PERIODIC",
+      "input": "domain-operational-inventory",
+      "output": "domain-health-state",
+      "automation": "ALLOWED",
+      "mutation": false
+    },
+    {
+      "id": "AUTO-02",
+      "name": "SURFACE_DRIFT_SCAN",
+      "owner": "AGENT_02",
+      "frequency": "PERIODIC",
+      "input": "domain-health-state",
+      "output": "surface-drift-report",
+      "automation": "ALLOWED",
+      "mutation": false
+    },
+    {
+      "id": "AUTO-03",
+      "name": "COMMERCIAL_STATE_RECONCILIATION",
+      "owner": "AGENT_03",
+      "frequency": "PERIODIC",
+      "input": "commercial-state",
+      "output": "commercial-drift-report",
+      "automation": "ALLOWED",
+      "mutation": false
+    },
+    {
+      "id": "AUTO-04",
+      "name": "CUSTOMER_PROVISIONING_CHECK",
+      "owner": "AGENT_04",
+      "frequency": "EVENT",
+      "input": "identity-entitlement-workspace",
+      "output": "provisioning-plan",
+      "automation": "PLANNING_ONLY",
+      "mutation": false
+    },
+    {
+      "id": "AUTO-05",
+      "name": "RUNTIME_HEALTH_OBSERVATION",
+      "owner": "AGENT_06",
+      "frequency": "PERIODIC",
+      "input": "MIOS runtime",
+      "output": "runtime-state",
+      "automation": "ALLOWED",
+      "mutation": false
+    },
+    {
+      "id": "AUTO-06",
+      "name": "ORCHESTRATION_REPLAN",
+      "owner": "AGENT_05",
+      "frequency": "ON_STATE_CHANGE",
+      "input": "all agent states",
+      "output": "next-action-plan",
+      "automation": "ALLOWED",
+      "mutation": false
+    },
+    {
+      "id": "AUTO-07",
+      "name": "HTML_DEPLOYMENT",
+      "owner": "AGENT_02",
+      "frequency": "APPROVAL_EVENT",
+      "input": "approved surface plan",
+      "output": "deployed surface",
+      "automation": "APPROVAL_REQUIRED",
+      "mutation": true
+    },
+    {
+      "id": "AUTO-08",
+      "name": "DNS_MUTATION",
+      "owner": "AGENT_01",
+      "frequency": "APPROVAL_EVENT",
+      "input": "approved DNS plan",
+      "output": "DNS state",
+      "automation": "APPROVAL_REQUIRED",
+      "mutation": true
+    },
+    {
+      "id": "AUTO-09",
+      "name": "NGINX_MUTATION",
+      "owner": "AGENT_02",
+      "frequency": "APPROVAL_EVENT",
+      "input": "approved routing plan",
+      "output": "routing state",
+      "automation": "APPROVAL_REQUIRED",
+      "mutation": true
+    },
+    {
+      "id": "AUTO-10",
+      "name": "PAYMENT_ACTIVATION",
+      "owner": "AGENT_03",
+      "frequency": "APPROVAL_EVENT",
+      "input": "merchant credentials",
+      "output": "payment state",
+      "automation": "APPROVAL_REQUIRED",
+      "mutation": true
+    }
+  ],
+  "automatic_operations": [
+    "domain health observation",
+    "surface drift detection",
+    "commercial reconciliation",
+    "runtime observation",
+    "state reconciliation",
+    "orchestration replanning"
+  ],
+  "approval_gated_operations": [
+    "DNS mutation",
+    "HTML deployment",
+    "Nginx mutation",
+    "service restart",
+    "payment activation",
+    "customer-data creation",
+    "production deployment"
+  ],
+  "human_override": {
+    "security_block": true,
+    "critical_failure": true,
+    "irreversible_operation": true,
+    "production_mutation": true
+  },
+  "target_state": {
+    "mode": "SEMI_AUTONOMOUS",
+    "observation": "AUTOMATIC",
+    "classification": "AUTOMATIC",
+    "planning": "AUTOMATIC",
+    "approval": "HUMAN_GATED",
+    "execution": "APPROVED_AUTOMATION",
+    "verification": "AUTOMATIC",
+    "evidence": "AUTOMATIC"
+  },
+  "safety": {
+    "runtime_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "html_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "payment_activation": false,
+    "git_push": false
+  }
+}

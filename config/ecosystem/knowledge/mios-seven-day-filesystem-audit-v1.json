@@ -1,0 +1,620 @@
+{
+  "schema": "MIOS_SEVEN_DAY_COMPLETE_ACTIVITY_AUDIT_V1",
+  "generated_at": "2026-08-27T01:09:36.614097+00:00",
+  "window_days": 7,
+  "directive": {
+    "directive": "MIOS_7_DAY_COMPLETE_ACTIVITY_AUDIT",
+    "issued_at": "2026-08-27T01:08:49.693601+00:00",
+    "window": {
+      "days": 7,
+      "start": "2026-08-20T01:08:49.693631+00:00",
+      "end": "2026-08-27T01:08:49.693716+00:00"
+    },
+    "objective": "Produce a complete machine-readable inventory of EVERYTHING that has been created, changed, discovered, characterized, validated, tested, planned, configured, or discussed as part of MIOS and the MucizeWORK ecosystem during the last seven days.",
+    "scope": "EXHAUSTIVE",
+    "must_include": [
+      "MIOS identity and architectural characterization",
+      "MIOS Core structure",
+      "MucizeWORK ecosystem",
+      "ALL products and product families",
+      "ALL platforms",
+      "ALL applications",
+      "ALL services",
+      "ALL engines",
+      "ALL infrastructure",
+      "ALL web surfaces",
+      "ALL domains and domain relationships",
+      "ALL email-related work",
+      "ALL customer lifecycle work",
+      "ALL commercial and licensing work",
+      "ALL blockchain and wallet work",
+      "ALL trading and settlement work",
+      "CFEL",
+      "Solana adapter",
+      "Chat Engine",
+      "Neural ID / Passport",
+      "Telegram integrations",
+      "runtime architecture",
+      "security architecture",
+      "AGENTS.md and authorization hierarchy",
+      "all automation work",
+      "all orchestration work",
+      "all agent work",
+      "agent 01 through agent 17",
+      "knowledge systems",
+      "knowledge graph",
+      "decision engine",
+      "mission executor",
+      "reconciliation",
+      "learning",
+      "autonomous control",
+      "surface provisioning",
+      "domain intelligence",
+      "ecosystem discovery",
+      "telemetry",
+      "runtime observation",
+      "security governance",
+      "registry",
+      "commercial",
+      "customer provisioning",
+      "all generated configuration files",
+      "all generated JSON state files",
+      "all generated Python agents",
+      "all validation results",
+      "all PASS/FAIL results",
+      "all errors and corrections",
+      "all missing components discovered",
+      "all current blockers",
+      "all mutation gates",
+      "all safety boundaries",
+      "all production-lock states",
+      "all deployment states",
+      "all DNS states",
+      "all NGINX states",
+      "all service states",
+      "all Git states",
+      "all plans and action queues",
+      "all decisions made",
+      "all architectural changes",
+      "all known unfinished work",
+      "all next actions"
+    ],
+    "evidence_priority": [
+      "filesystem",
+      "git",
+      "configuration",
+      "generated state files",
+      "agent outputs",
+      "validation outputs",
+      "runtime evidence",
+      "conversation/project history"
+    ],
+    "rules": [
+      "Do not reduce the ecosystem to seven products.",
+      "Do not assume the existing canonical product count is complete.",
+      "Distinguish product, product family, platform, application, service, engine and capability.",
+      "Do not invent missing entities.",
+      "Preserve original MIOS terminology.",
+      "Separate VERIFIED facts from INFERRED information.",
+      "Record contradictions instead of silently resolving them.",
+      "Record historical states as well as current state.",
+      "Include failed attempts and subsequent corrections.",
+      "Include files created even when they are not yet committed.",
+      "Include uncommitted Git work.",
+      "Include work performed without production mutation.",
+      "Identify what MIOS currently knows.",
+      "Identify what MIOS currently does not know.",
+      "Identify what remains to be characterized.",
+      "Identify every unfinished implementation path.",
+      "Do not modify production.",
+      "Do not modify DNS.",
+      "Do not modify NGINX.",
+      "Do not deploy.",
+      "Do not restart services.",
+      "Do not push Git."
+    ],
+    "required_output_sections": [
+      "EXECUTIVE_STATE",
+      "MIOS_IDENTITY",
+      "ARCHITECTURE",
+      "ECOSYSTEM_INVENTORY",
+      "PRODUCTS",
+      "PRODUCT_FAMILIES",
+      "PLATFORMS",
+      "APPLICATIONS",
+      "SERVICES",
+      "ENGINES",
+      "CAPABILITIES",
+      "DOMAINS",
+      "WEB_SURFACES",
+      "EMAIL",
+      "CUSTOMER_SYSTEMS",
+      "COMMERCIAL_SYSTEMS",
+      "BLOCKCHAIN",
+      "TRADING",
+      "CFEL",
+      "SECURITY",
+      "RUNTIME",
+      "AGENT_FABRIC",
+      "AGENTS_01_17",
+      "ORCHESTRATION",
+      "AUTONOMY",
+      "KNOWLEDGE",
+      "KNOWLEDGE_GRAPH",
+      "DECISION_ENGINE",
+      "MISSION_SYSTEM",
+      "RECONCILIATION",
+      "LEARNING",
+      "TELEMETRY",
+      "VALIDATIONS",
+      "ERRORS_AND_CORRECTIONS",
+      "FILES_CREATED",
+      "FILES_MODIFIED",
+      "GIT_STATE",
+      "CURRENT_STATE",
+      "KNOWN_GAPS",
+      "BLOCKERS",
+      "MUTATION_GATES",
+      "UNFINISHED_WORK",
+      "NEXT_ACTIONS",
+      "SEVEN_DAY_TIMELINE"
+    ],
+    "final_requirement": "The resulting report must be detailed enough that MIOS can use it as the factual starting point for its Living Ecosystem Knowledge Model without relying on the mistaken assumption that the ecosystem contains only seven products.",
+    "output": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/knowledge/mios-seven-day-complete-audit-directive-v1.json"
+  },
+  "filesystem_activity": {
+    "files_modified_or_created": 87,
+    "records": [
+      {
+        "path": "config/ecosystem/knowledge/mios-seven-day-complete-audit-directive-v1.json",
+        "modified_at": "2026-08-27T01:08:49.690151+00:00",
+        "size": 4989
+      },
+      {
+        "path": "config/ecosystem/action-engine/origin-discovery/mios-host-origin-map-v1.json",
+        "modified_at": "2026-08-27T01:04:26.218235+00:00",
+        "size": 17187
+      },
+      {
+        "path": "config/ecosystem/action-engine/origin-discovery/build-host-origin-map.py",
+        "modified_at": "2026-08-27T01:04:26.202235+00:00",
+        "size": 2785
+      },
+      {
+        "path": "config/ecosystem/action-engine/origin-discovery/mios-origin-discovery-result-v1.json",
+        "modified_at": "2026-08-27T01:03:25.178254+00:00",
+        "size": 15381
+      },
+      {
+        "path": "config/ecosystem/action-engine/origin-discovery/run-origin-discovery.py",
+        "modified_at": "2026-08-27T01:03:21.342255+00:00",
+        "size": 5438
+      },
+      {
+        "path": "config/ecosystem/action-engine/origin-discovery/mios-origin-discovery-plan-v1.json",
+        "modified_at": "2026-08-27T01:02:11.250277+00:00",
+        "size": 13446
+      },
+      {
+        "path": "config/ecosystem/action-engine/origin-discovery/build-origin-discovery-plan.py",
+        "modified_at": "2026-08-27T01:02:11.230277+00:00",
+        "size": 4024
+      },
+      {
+        "path": "config/ecosystem/action-engine/mios-surface-action-queue-v1.json",
+        "modified_at": "2026-08-27T01:01:36.202288+00:00",
+        "size": 8697
+      },
+      {
+        "path": "config/ecosystem/action-engine/build-action-queue.py",
+        "modified_at": "2026-08-27T01:01:36.182288+00:00",
+        "size": 3809
+      },
+      {
+        "path": "config/ecosystem/organization/mios-surface-state-v1.json",
+        "modified_at": "2026-08-27T01:01:25.986291+00:00",
+        "size": 14171
+      },
+      {
+        "path": "config/ecosystem/organization/build-surface-state.py",
+        "modified_at": "2026-08-27T00:58:38.366345+00:00",
+        "size": 6723
+      },
+      {
+        "path": "config/ecosystem/organization/mios-ecosystem-organization-v1.json",
+        "modified_at": "2026-08-26T22:57:32.408658+00:00",
+        "size": 89794
+      },
+      {
+        "path": "config/identity/mios-self-characterization-v1.json",
+        "modified_at": "2026-08-26T22:56:28.748677+00:00",
+        "size": 4502
+      },
+      {
+        "path": "config/agents/orchestrator/mios-orchestration-state-v1.json",
+        "modified_at": "2026-08-26T22:49:06.168821+00:00",
+        "size": 10115
+      },
+      {
+        "path": "config/agents/orchestrator/mios-orchestration-state.before-17-agent.json",
+        "modified_at": "2026-08-26T22:49:06.164821+00:00",
+        "size": 6079
+      },
+      {
+        "path": "config/agents/domain-intelligence/agent-01-state-v1.json",
+        "modified_at": "2026-08-26T22:46:43.876867+00:00",
+        "size": 8644
+      },
+      {
+        "path": "config/agents/domain-intelligence/agent-01.py",
+        "modified_at": "2026-08-26T22:46:43.836867+00:00",
+        "size": 3375
+      },
+      {
+        "path": "config/agents/autonomous-control/mios-autonomous-control-loop-v1.json",
+        "modified_at": "2026-08-26T22:44:59.888898+00:00",
+        "size": 3691
+      },
+      {
+        "path": "config/agents/autonomous-control/agent-17.py",
+        "modified_at": "2026-08-26T22:43:09.652933+00:00",
+        "size": 6057
+      },
+      {
+        "path": "config/agents/learning/mios-learning-model-v1.json",
+        "modified_at": "2026-08-26T22:41:50.412958+00:00",
+        "size": 3763
+      },
+      {
+        "path": "config/agents/learning/agent-16.py",
+        "modified_at": "2026-08-26T22:41:50.396958+00:00",
+        "size": 5846
+      },
+      {
+        "path": "config/agents/reconciliation/mios-reconciliation-model-v1.json",
+        "modified_at": "2026-08-26T22:41:29.884965+00:00",
+        "size": 2866
+      },
+      {
+        "path": "config/agents/reconciliation/agent-15.py",
+        "modified_at": "2026-08-26T22:41:29.868965+00:00",
+        "size": 4776
+      },
+      {
+        "path": "config/agents/mission-executor/mios-mission-execution-model-v1.json",
+        "modified_at": "2026-08-26T22:41:08.180972+00:00",
+        "size": 4663
+      },
+      {
+        "path": "config/agents/mission-executor/agent-14.py",
+        "modified_at": "2026-08-26T22:41:08.164972+00:00",
+        "size": 6432
+      },
+      {
+        "path": "config/agents/decision-engine/mios-decision-engine-v1.json",
+        "modified_at": "2026-08-26T22:40:07.980991+00:00",
+        "size": 4017
+      },
+      {
+        "path": "config/agents/decision-engine/agent-13.py",
+        "modified_at": "2026-08-26T22:40:07.964991+00:00",
+        "size": 6188
+      },
+      {
+        "path": "config/agents/knowledge-graph/mios-knowledge-graph-v1.json",
+        "modified_at": "2026-08-26T22:39:43.372999+00:00",
+        "size": 5787
+      },
+      {
+        "path": "config/agents/knowledge-graph/agent-12.py",
+        "modified_at": "2026-08-26T22:39:43.356999+00:00",
+        "size": 5512
+      },
+      {
+        "path": "config/agents/telemetry/mios-telemetry-model-v1.json",
+        "modified_at": "2026-08-26T22:39:22.845005+00:00",
+        "size": 2902
+      },
+      {
+        "path": "config/agents/telemetry/agent-11.py",
+        "modified_at": "2026-08-26T22:39:22.829005+00:00",
+        "size": 4720
+      },
+      {
+        "path": "config/agents/knowledge/mios-knowledge-model-v1.json",
+        "modified_at": "2026-08-26T22:39:01.777012+00:00",
+        "size": 5587
+      },
+      {
+        "path": "config/agents/knowledge/agent-10.py",
+        "modified_at": "2026-08-26T22:39:01.757012+00:00",
+        "size": 5502
+      },
+      {
+        "path": "config/agents/security-governance/mios-security-governance-v1.json",
+        "modified_at": "2026-08-26T22:38:41.693018+00:00",
+        "size": 3876
+      },
+      {
+        "path": "config/agents/security-governance/agent-09.py",
+        "modified_at": "2026-08-26T22:38:41.677018+00:00",
+        "size": 5769
+      },
+      {
+        "path": "config/agents/registry/mios-unified-registry-v1.json",
+        "modified_at": "2026-08-26T22:38:17.421026+00:00",
+        "size": 6620
+      },
+      {
+        "path": "config/agents/registry/agent-08.py",
+        "modified_at": "2026-08-26T22:38:17.405026+00:00",
+        "size": 6631
+      },
+      {
+        "path": "config/agents/automation/mios-automation-model-v1.json",
+        "modified_at": "2026-08-26T22:37:56.397033+00:00",
+        "size": 4882
+      },
+      {
+        "path": "config/agents/automation/agent-07.py",
+        "modified_at": "2026-08-26T22:37:56.381033+00:00",
+        "size": 6945
+      },
+      {
+        "path": "config/agents/runtime-observer/runtime-observation-v1.json",
+        "modified_at": "2026-08-26T22:37:31.137041+00:00",
+        "size": 4323
+      },
+      {
+        "path": "config/agents/runtime-observer/agent-06.py",
+        "modified_at": "2026-08-26T22:37:31.125041+00:00",
+        "size": 2981
+      },
+      {
+        "path": "config/agents/commercial/__pycache__/agent-03.cpython-314.pyc",
+        "modified_at": "2026-08-26T22:37:06.361049+00:00",
+        "size": 5169
+      },
+      {
+        "path": "config/agents/ecosystem-discovery/__pycache__/discover.cpython-314.pyc",
+        "modified_at": "2026-08-26T22:37:06.329049+00:00",
+        "size": 6586
+      },
+      {
+        "path": "config/agents/customer-provisioning/__pycache__/agent-04.cpython-314.pyc",
+        "modified_at": "2026-08-26T22:37:06.301049+00:00",
+        "size": 6218
+      },
+      {
+        "path": "config/agents/orchestrator/__pycache__/agent-05.cpython-314.pyc",
+        "modified_at": "2026-08-26T22:37:06.277049+00:00",
+        "size": 7959
+      },
+      {
+        "path": "config/agents/surface-provisioning/__pycache__/agent-02.cpython-314.pyc",
+        "modified_at": "2026-08-26T22:37:06.249049+00:00",
+        "size": 4041
+      },
+      {
+        "path": "config/agents/orchestrator/agent-05.py",
+        "modified_at": "2026-08-26T22:36:00.589069+00:00",
+        "size": 8755
+      },
+      {
+        "path": "config/agents/customer-provisioning/customer-provisioning-model-v1.json",
+        "modified_at": "2026-08-26T22:35:26.981080+00:00",
+        "size": 20043
+      },
+      {
+        "path": "config/agents/customer-provisioning/agent-04.py",
+        "modified_at": "2026-08-26T22:35:26.961080+00:00",
+        "size": 5754
+      },
+      {
+        "path": "config/agents/commercial/commercial-operating-model-v1.json",
+        "modified_at": "2026-08-26T22:34:32.565096+00:00",
+        "size": 12562
+      },
+      {
+        "path": "config/agents/commercial/agent-03.py",
+        "modified_at": "2026-08-26T22:34:32.549096+00:00",
+        "size": 5015
+      },
+      {
+        "path": "config/agents/surface-provisioning/surface-provisioning-plan-v1.json",
+        "modified_at": "2026-08-26T22:34:00.761106+00:00",
+        "size": 23733
+      },
+      {
+        "path": "config/agents/surface-provisioning/agent-02.py",
+        "modified_at": "2026-08-26T22:34:00.749106+00:00",
+        "size": 3613
+      },
+      {
+        "path": "config/agents/domain-intelligence/domain-operational-inventory-v1.json",
+        "modified_at": "2026-08-26T22:33:27.045118+00:00",
+        "size": 17577
+      },
+      {
+        "path": "config/agents/domain-intelligence/physical-origin-map-v1.json",
+        "modified_at": "2026-08-26T22:33:02.161125+00:00",
+        "size": 5516
+      },
+      {
+        "path": "config/agents/domain-intelligence/domain-action-plan-v1.json",
+        "modified_at": "2026-08-26T22:32:28.917136+00:00",
+        "size": 8000
+      },
+      {
+        "path": "config/agents/domain-intelligence/live-domain-verification-v1.json",
+        "modified_at": "2026-08-26T22:31:12.705161+00:00",
+        "size": 13442
+      },
+      {
+        "path": "config/agents/domain-intelligence/physical-surface-map-v1.json",
+        "modified_at": "2026-08-26T22:30:40.301171+00:00",
+        "size": 75610
+      },
+      {
+        "path": "config/agents/domain-intelligence/canonical-domain-file-map-v1.json",
+        "modified_at": "2026-08-26T22:28:19.921217+00:00",
+        "size": 63992
+      },
+      {
+        "path": "config/agents/domain-intelligence/domain-intelligence-v1.json",
+        "modified_at": "2026-08-26T22:27:10.437238+00:00",
+        "size": 9392
+      },
+      {
+        "path": "config/agents/ecosystem-discovery/output/application-discovery.json",
+        "modified_at": "2026-08-26T22:25:38.801267+00:00",
+        "size": 6135619
+      },
+      {
+        "path": "config/agents/ecosystem-discovery/output/discovery-summary.json",
+        "modified_at": "2026-08-26T22:25:38.801267+00:00",
+        "size": 251
+      },
+      {
+        "path": "config/agents/ecosystem-discovery/output/service-discovery.json",
+        "modified_at": "2026-08-26T22:25:38.801267+00:00",
+        "size": 10465
+      },
+      {
+        "path": "config/agents/ecosystem-discovery/output/domain-discovery.json",
+        "modified_at": "2026-08-26T22:25:38.785267+00:00",
+        "size": 45590
+      },
+      {
+        "path": "config/agents/ecosystem-discovery/output/ecosystem-inventory.json",
+        "modified_at": "2026-08-26T22:25:38.777267+00:00",
+        "size": 9535080
+      },
+      {
+        "path": "config/agents/ecosystem-discovery/discover.py",
+        "modified_at": "2026-08-26T22:25:25.249272+00:00",
+        "size": 4815
+      },
+      {
+        "path": "config/agents/ecosystem-discovery/README.md",
+        "modified_at": "2026-08-26T22:25:25.245272+00:00",
+        "size": 274
+      },
+      {
+        "path": "config/agents/ecosystem-discovery/agent.json",
+        "modified_at": "2026-08-26T22:25:25.241271+00:00",
+        "size": 1528
+      },
+      {
+        "path": "config/agents/orchestrator/README.md",
+        "modified_at": "2026-08-26T22:24:00.481298+00:00",
+        "size": 709
+      },
+      {
+        "path": "config/agents/orchestrator/agent.json",
+        "modified_at": "2026-08-26T22:24:00.477298+00:00",
+        "size": 1331
+      },
+      {
+        "path": "config/ecosystem/mios-ecosystem-state-v1.json",
+        "modified_at": "2026-08-26T22:07:38.109612+00:00",
+        "size": 10559
+      },
+      {
+        "path": "config/ecosystem/characterization/mios-runtime-characterization.json",
+        "modified_at": "2026-08-26T22:05:54.301644+00:00",
+        "size": 14178
+      },
+      {
+        "path": "config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+        "modified_at": "2026-08-26T22:05:23.941653+00:00",
+        "size": 4111
+      },
+      {
+        "path": "config/ecosystem/canonical_ecosystem.json",
+        "modified_at": "2026-08-26T22:05:23.941653+00:00",
+        "size": 10386
+      },
+      {
+        "path": "config/ecosystem/characterization/mios-characterization.json",
+        "modified_at": "2026-08-26T22:03:30.533689+00:00",
+        "size": 3180
+      },
+      {
+        "path": "runtime/runtime/__pycache__/unified_runtime.cpython-314.pyc",
+        "modified_at": "2026-08-23T19:25:05.627498+00:00",
+        "size": 5247
+      },
+      {
+        "path": "runtime/runtime/unified_runtime.py",
+        "modified_at": "2026-08-23T19:25:03.035499+00:00",
+        "size": 2743
+      },
+      {
+        "path": ".git/hooks/post-commit",
+        "modified_at": "2026-08-23T19:24:13.715511+00:00",
+        "size": 437
+      },
+      {
+        "path": "runtime/VERSION",
+        "modified_at": "2026-08-23T19:17:34.763601+00:00",
+        "size": 17
+      },
+      {
+        "path": "solana-adapter/src/config/mios.json",
+        "modified_at": "2026-08-23T19:16:46.883612+00:00",
+        "size": 269
+      },
+      {
+        "path": "runtime/mzc_panel_provider.py",
+        "modified_at": "2026-08-20T14:34:40.933044+00:00",
+        "size": 6092
+      },
+      {
+        "path": "cfel/__pycache__/ledger.cpython-314.pyc",
+        "modified_at": "2026-08-20T14:34:27.037049+00:00",
+        "size": 3051
+      },
+      {
+        "path": "runtime/mzc_payment_service.py",
+        "modified_at": "2026-08-20T14:34:26.929049+00:00",
+        "size": 15980
+      },
+      {
+        "path": "config/mzc_token_registry.json",
+        "modified_at": "2026-08-20T14:24:25.885131+00:00",
+        "size": 836
+      },
+      {
+        "path": "config/mzc_treasury.json",
+        "modified_at": "2026-08-20T14:24:25.885131+00:00",
+        "size": 2076
+      },
+      {
+        "path": "artifacts/MZC_MucizeCoin_ERC20.sol",
+        "modified_at": "2026-08-20T13:01:51.221742+00:00",
+        "size": 5545
+      },
+      {
+        "path": "artifacts/mzc_erc20_contract.json",
+        "modified_at": "2026-08-20T13:01:51.221742+00:00",
+        "size": 6773
+      }
+    ]
+  },
+  "git": {
+    "inspection_required": true,
+    "push_performed": false
+  },
+  "safety": {
+    "runtime_mutation": false,
+    "dns_mutation": false,
+    "nginx_mutation": false,
+    "html_mutation": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "financial_execution": false,
+    "git_push": false
+  }
+}

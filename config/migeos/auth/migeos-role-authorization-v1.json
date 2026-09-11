@@ -1,0 +1,187 @@
+{
+  "identity": {
+    "operating_system": "MIOS",
+    "education_os": "MigeOS",
+    "platform": "MIOS EDU",
+    "ecosystem": "MucizeWORK"
+  },
+
+  "authentication": {
+    "required_for": [
+      "STUDENT",
+      "TEACHER",
+      "SCHOOL_ADMIN"
+    ],
+    "production_status": "NOT_IMPLEMENTED",
+    "contract_status": "DEFINED"
+  },
+
+  "roles": {
+
+    "STUDENT": {
+      "description": "Öğrenen kullanıcı",
+
+      "allowed": [
+        "READ_OWN_PROFILE",
+        "READ_OWN_PROGRESS",
+        "VIEW_COURSES",
+        "START_LESSON",
+        "PRACTICE",
+        "RUN_SIMULATION",
+        "SUBMIT_PROJECT",
+        "TAKE_ASSESSMENT",
+        "VIEW_OWN_ACHIEVEMENTS",
+        "VIEW_OWN_CERTIFICATES"
+      ],
+
+      "denied": [
+        "ISSUE_CERTIFICATE",
+        "AUTHORIZE_CERTIFICATE",
+        "APPROVE_ACHIEVEMENT",
+        "ALTER_VERIFIED_RECORD",
+        "ALTER_OTHER_STUDENT",
+        "MANAGE_TEACHERS",
+        "MANAGE_SCHOOL"
+      ]
+    },
+
+    "TEACHER": {
+      "description": "Eğitimci ve akademik değerlendirme yetkilisi",
+
+      "allowed": [
+        "READ_ASSIGNED_STUDENTS",
+        "VIEW_STUDENT_PROGRESS",
+        "CREATE_ASSIGNMENT",
+        "ASSIGN_LESSON",
+        "ASSESS_STUDENT",
+        "REVIEW_PROJECT",
+        "APPROVE_ACHIEVEMENT",
+        "AUTHORIZE_CERTIFICATION",
+        "VIEW_CLASS_ANALYTICS"
+      ],
+
+      "denied": [
+        "ALTER_SYSTEM_SECURITY",
+        "MANAGE_GLOBAL_ADMINS"
+      ]
+    },
+
+    "SCHOOL_ADMIN": {
+      "description": "Kurum yöneticisi",
+
+      "allowed": [
+        "MANAGE_SCHOOL",
+        "MANAGE_TEACHERS",
+        "MANAGE_CLASSES",
+        "MANAGE_STUDENTS",
+        "VIEW_SCHOOL_ANALYTICS",
+        "MANAGE_PROGRAM_SETTINGS"
+      ],
+
+      "denied": [
+        "ALTER_MIOS_CORE",
+        "ALTER_GLOBAL_SECURITY"
+      ]
+    },
+
+    "MIOS": {
+      "description": "Bilişsel işletim sistemi",
+
+      "allowed": [
+        "OBSERVE",
+        "CHARACTERIZE",
+        "DISCOVER_GAPS",
+        "ANALYZE",
+        "GENERATE_MISSION",
+        "PLAN",
+        "ORCHESTRATE",
+        "VERIFY",
+        "RECONCILE",
+        "LEARN",
+        "REPLAN"
+      ],
+
+      "decision": "BOUNDED",
+      "execution": "GATED"
+    }
+  },
+
+  "authorization_rules": {
+
+    "certificate": {
+      "student": "DENY",
+      "teacher": "ALLOW_WITH_AUTHORITY",
+      "school_admin": "ALLOW_WITH_INSTITUTIONAL_AUTHORITY",
+      "mios": "CANNOT_SELF_ISSUE"
+    },
+
+    "achievement": {
+      "student": "SUBMIT_ONLY",
+      "teacher": "APPROVE",
+      "mios": "VERIFY_AND_RECORD"
+    },
+
+    "academic_record": {
+      "student": "READ_ONLY",
+      "teacher": "CONTROLLED_UPDATE",
+      "school_admin": "INSTITUTIONAL_CONTROL",
+      "mios": "RECONCILE_ONLY"
+    }
+  },
+
+  "api_policy": {
+
+    "GET_OWN_PROFILE": {
+      "roles": ["STUDENT", "TEACHER", "SCHOOL_ADMIN"]
+    },
+
+    "GET_OWN_PROGRESS": {
+      "roles": ["STUDENT"]
+    },
+
+    "SUBMIT_PROJECT": {
+      "roles": ["STUDENT"]
+    },
+
+    "REVIEW_PROJECT": {
+      "roles": ["TEACHER"]
+    },
+
+    "APPROVE_ACHIEVEMENT": {
+      "roles": ["TEACHER"]
+    },
+
+    "ISSUE_CERTIFICATE": {
+      "roles": ["TEACHER", "SCHOOL_ADMIN"],
+      "student": "HTTP_403_FORBIDDEN"
+    }
+  },
+
+  "security_requirements": [
+    "ROLE_MUST_BE_AUTHENTICATED",
+    "ROLE_MUST_BE_AUTHORIZED",
+    "RESOURCE_OWNERSHIP_MUST_BE_CHECKED",
+    "TEACHER_MUST_BE_ASSOCIATED_WITH_STUDENT",
+    "CERTIFICATION_MUST_HAVE_EVIDENCE",
+    "CERTIFICATION_MUST_HAVE_AUTHORIZED_ISSUER",
+    "STUDENT_MUST_NEVER_BYPASS_ROLE_CHECK"
+  ],
+
+  "future_authentication": {
+    "login": "/api/auth/login",
+    "register": "/api/auth/register",
+    "logout": "/api/auth/logout",
+    "session": "SERVER_SIDE_OR_SIGNED_SESSION",
+    "password_storage": "HASHED_ONLY",
+    "secrets": "SERVER_SIDE_ONLY"
+  },
+
+  "production_boundary": {
+    "runtime_mutation": false,
+    "database_mutation": false,
+    "dns_mutation": false,
+    "nginx_mutation": false,
+    "deployment": false,
+    "git_push": false
+  }
+}

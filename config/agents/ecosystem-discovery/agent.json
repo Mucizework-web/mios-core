@@ -1,0 +1,78 @@
+{
+  "agent_id": "ecosystem-discovery",
+  "name": "MIOS Ecosystem Discovery Agent",
+  "version": "1.0.0",
+  "type": "discovery_agent",
+  "status": "READY",
+  "authority": {
+    "scope": [
+      "filesystem_discovery",
+      "project_discovery",
+      "application_discovery",
+      "panel_discovery",
+      "domain_reference_discovery",
+      "service_discovery",
+      "repository_discovery",
+      "asset_classification"
+    ],
+    "mode": "READ_ONLY",
+    "prohibited": [
+      "file_mutation",
+      "dns_mutation",
+      "production_deploy",
+      "service_restart",
+      "credential_access",
+      "financial_execution"
+    ]
+  },
+  "scan_roots": [
+    "/home/yunuskalkan"
+  ],
+  "exclude": [
+    ".git/objects",
+    ".cache",
+    ".npm",
+    ".cargo",
+    ".rustup",
+    "node_modules",
+    "__pycache__",
+    ".ssh"
+  ],
+  "discover": [
+    "directories",
+    "source_files",
+    "html_files",
+    "javascript_files",
+    "python_services",
+    "go_projects",
+    "configuration_files",
+    "api_routes",
+    "panel_files",
+    "domain_references",
+    "repositories",
+    "runtime_artifacts",
+    "launch_scripts"
+  ],
+  "classifications": [
+    "CORE",
+    "ORCHESTRATOR",
+    "PRODUCT",
+    "APPLICATION",
+    "WEB",
+    "PANEL",
+    "SERVICE",
+    "API",
+    "DOMAIN",
+    "INFRASTRUCTURE",
+    "EVIDENCE",
+    "ARCHIVE",
+    "UNKNOWN"
+  ],
+  "outputs": [
+    "ecosystem-inventory.json",
+    "domain-discovery.json",
+    "application-discovery.json",
+    "service-discovery.json",
+    "discovery-summary.json"
+  ]
+}

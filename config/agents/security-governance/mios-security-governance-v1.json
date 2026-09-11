@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-08-26T22:38:41.696426+00:00",
+  "agent": "MIOS_AGENT_09_SECURITY_GOVERNANCE",
+  "mode": "READ_ONLY_SECURITY_MODEL",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "operating_system": "MIOS",
+    "role": "security_and_governance_control_layer"
+  },
+  "inputs": {
+    "registry": "mios-unified-registry-v1.json",
+    "orchestration": "mios-orchestration-state-v1.json",
+    "automation": "mios-automation-model-v1.json"
+  },
+  "risk_levels": {
+    "LOW": 0,
+    "MEDIUM": 1,
+    "HIGH": 2,
+    "CRITICAL": 3
+  },
+  "risk_policy": {
+    "LOW": {
+      "execution": "AUTOMATION_ALLOWED",
+      "approval": false
+    },
+    "MEDIUM": {
+      "execution": "CONTROLLED",
+      "approval": false
+    },
+    "HIGH": {
+      "execution": "HUMAN_REVIEW",
+      "approval": true
+    },
+    "CRITICAL": {
+      "execution": "SECURITY_BLOCK",
+      "approval": true
+    }
+  },
+  "controls": [
+    {
+      "id": "SEC-01",
+      "name": "IDENTITY_AND_AUTHORIZATION",
+      "default": "ENFORCE",
+      "action": "VERIFY_ACTOR_SCOPE"
+    },
+    {
+      "id": "SEC-02",
+      "name": "DATA_MINIMIZATION",
+      "default": "ENFORCE",
+      "action": "LIMIT_SENSITIVE_DATA"
+    },
+    {
+      "id": "SEC-03",
+      "name": "AGENT_BOUNDARY",
+      "default": "ENFORCE",
+      "action": "DENY_PRIVILEGE_ESCALATION"
+    },
+    {
+      "id": "SEC-04",
+      "name": "MUTATION_GATE",
+      "default": "ENFORCE",
+      "action": "REQUIRE_APPROVAL"
+    },
+    {
+      "id": "SEC-05",
+      "name": "PRODUCTION_GATE",
+      "default": "ENFORCE",
+      "action": "REQUIRE_HUMAN_APPROVAL"
+    },
+    {
+      "id": "SEC-06",
+      "name": "EVIDENCE",
+      "default": "ENFORCE",
+      "action": "APPEND_AUDIT_RECORD"
+    },
+    {
+      "id": "SEC-07",
+      "name": "VERIFICATION",
+      "default": "ENFORCE",
+      "action": "VERIFY_POST_ACTION_STATE"
+    }
+  ],
+  "mutation_policy": {
+    "dns": "APPROVAL_REQUIRED",
+    "html": "APPROVAL_REQUIRED",
+    "nginx": "APPROVAL_REQUIRED",
+    "deployment": "APPROVAL_REQUIRED",
+    "service_restart": "APPROVAL_REQUIRED",
+    "database": "APPROVAL_REQUIRED",
+    "payments": "APPROVAL_REQUIRED",
+    "customer_data": "APPROVAL_REQUIRED",
+    "credentials": "APPROVAL_REQUIRED",
+    "irreversible_action": "HUMAN_REVIEW"
+  },
+  "security_pipeline": [
+    "DETECT",
+    "ANALYZE",
+    "CLASSIFY",
+    "CONTAIN",
+    "APPROVE_OR_BLOCK",
+    "EXECUTE",
+    "VERIFY",
+    "EVIDENCE",
+    "CLOSE"
+  ],
+  "agent_governance": {
+    "scope_required": true,
+    "mission_scope_required": true,
+    "sensitive_data_minimization": true,
+    "privilege_escalation_denied": true,
+    "cross_agent_authority_denied": true,
+    "security_block_overrides_execution": true,
+    "evidence_required": true,
+    "post_action_verification_required": true
+  },
+  "critical_triggers": [
+    "unauthorized_access",
+    "privilege_escalation",
+    "credential_exposure",
+    "unexpected_production_mutation",
+    "irreversible_security_change",
+    "large_scale_sensitive_data_access",
+    "payment_or_billing_anomaly",
+    "integrity_verification_failure"
+  ],
+  "responses": {
+    "HIGH": [
+      "STOP_AUTOMATION",
+      "HUMAN_REVIEW",
+      "ESCALATE_ORCHESTRATOR",
+      "CREATE_EVIDENCE"
+    ],
+    "CRITICAL": [
+      "SECURITY_BLOCK",
+      "CONTAIN",
+      "BLOCK_MISSION",
+      "ESCALATE_ORCHESTRATOR",
+      "CREATE_IMMUTABLE_EVIDENCE"
+    ]
+  },
+  "target_state": {
+    "security": "ALWAYS_ON",
+    "default": "DENY_FOR_UNAPPROVED_MUTATION",
+    "automation": "BOUNDED",
+    "human_control": "REQUIRED_AT_CRITICAL_BOUNDARIES"
+  },
+  "safety": {
+    "runtime_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "html_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "payment_activation": false,
+    "credentials_modified": false,
+    "git_push": false
+  }
+}

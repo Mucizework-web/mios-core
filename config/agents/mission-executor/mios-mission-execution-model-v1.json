@@ -1,0 +1,203 @@
+{
+  "generated_at": "2026-08-26T22:41:08.184145+00:00",
+  "agent": "MIOS_AGENT_14_MISSION_EXECUTOR",
+  "mode": "READ_ONLY_MISSION_EXECUTION_MODEL",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "operating_system": "MIOS",
+    "role": "mission_lifecycle_execution_controller",
+    "final_authority": "MIOS_ORCHESTRATOR"
+  },
+  "inputs": {
+    "registry": "mios-unified-registry-v1.json",
+    "decision_engine": "mios-decision-engine-v1.json",
+    "security": "mios-security-governance-v1.json",
+    "orchestration": "mios-orchestration-state-v1.json",
+    "telemetry": "mios-telemetry-model-v1.json"
+  },
+  "mission_states": [
+    "CREATED",
+    "CONTEXT_LOADED",
+    "PLANNING",
+    "AWAITING_APPROVAL",
+    "APPROVED",
+    "EXECUTING",
+    "VERIFYING",
+    "COMPLETED",
+    "FAILED",
+    "BLOCKED",
+    "HUMAN_REVIEW"
+  ],
+  "allowed_transitions": [
+    {
+      "from": "CREATED",
+      "to": "CONTEXT_LOADED"
+    },
+    {
+      "from": "CONTEXT_LOADED",
+      "to": "PLANNING"
+    },
+    {
+      "from": "PLANNING",
+      "to": "AWAITING_APPROVAL"
+    },
+    {
+      "from": "PLANNING",
+      "to": "APPROVED"
+    },
+    {
+      "from": "AWAITING_APPROVAL",
+      "to": "APPROVED"
+    },
+    {
+      "from": "AWAITING_APPROVAL",
+      "to": "HUMAN_REVIEW"
+    },
+    {
+      "from": "PLANNING",
+      "to": "BLOCKED"
+    },
+    {
+      "from": "APPROVED",
+      "to": "EXECUTING"
+    },
+    {
+      "from": "EXECUTING",
+      "to": "VERIFYING"
+    },
+    {
+      "from": "VERIFYING",
+      "to": "COMPLETED"
+    },
+    {
+      "from": "VERIFYING",
+      "to": "FAILED"
+    },
+    {
+      "from": "EXECUTING",
+      "to": "BLOCKED"
+    },
+    {
+      "from": "FAILED",
+      "to": "PLANNING"
+    }
+  ],
+  "execution_gates": [
+    {
+      "id": "MISSION-GATE-01",
+      "name": "CANONICAL_CONTEXT",
+      "required": true
+    },
+    {
+      "id": "MISSION-GATE-02",
+      "name": "ACTOR_AUTHORITY",
+      "required": true
+    },
+    {
+      "id": "MISSION-GATE-03",
+      "name": "MISSION_SCOPE",
+      "required": true
+    },
+    {
+      "id": "MISSION-GATE-04",
+      "name": "SECURITY_GATE",
+      "required": true
+    },
+    {
+      "id": "MISSION-GATE-05",
+      "name": "DECISION",
+      "required": true
+    },
+    {
+      "id": "MISSION-GATE-06",
+      "name": "APPROVAL",
+      "required_for_mutation": true
+    },
+    {
+      "id": "MISSION-GATE-07",
+      "name": "EXECUTION",
+      "required": true
+    },
+    {
+      "id": "MISSION-GATE-08",
+      "name": "POST_EXECUTION_VERIFICATION",
+      "required": true
+    },
+    {
+      "id": "MISSION-GATE-09",
+      "name": "EVIDENCE",
+      "required": true
+    }
+  ],
+  "mission_contract": {
+    "mission_id": "unique_required",
+    "objective": "required",
+    "scope": "required",
+    "actor": "required",
+    "requested_action": "required",
+    "context": "required",
+    "risk": "classified_before_execution",
+    "decision": "required_before_execution",
+    "approval": "required_for_mutation",
+    "verification": "required_after_execution",
+    "evidence": "required"
+  },
+  "execution_rules": {
+    "no_context": "BLOCK",
+    "no_authority": "BLOCK",
+    "scope_violation": "BLOCK",
+    "security_block": "BLOCK",
+    "missing_required_approval": "HUMAN_REVIEW",
+    "irreversible_action": "HUMAN_REVIEW",
+    "verification_failure": "FAILED_OR_BLOCKED",
+    "successful_verification": "COMPLETED"
+  },
+  "orchestration": {
+    "planner": "AGENT_13",
+    "executor": "AGENT_14",
+    "security": "AGENT_09",
+    "telemetry": "AGENT_11",
+    "knowledge": "AGENT_10",
+    "graph": "AGENT_12",
+    "final_coordinator": "AGENT_05"
+  },
+  "semi_autonomous_behavior": {
+    "mission_creation": "AUTOMATIC",
+    "context_loading": "AUTOMATIC",
+    "planning": "AUTOMATIC",
+    "risk_classification": "AUTOMATIC",
+    "approval_detection": "AUTOMATIC",
+    "execution": "GATED",
+    "verification": "AUTOMATIC",
+    "evidence": "AUTOMATIC",
+    "replanning": "AUTOMATIC"
+  },
+  "hard_stops": [
+    "SECURITY_BLOCK",
+    "UNAUTHORIZED_ACTOR",
+    "SCOPE_VIOLATION",
+    "MISSING_APPROVAL",
+    "INVALID_CONTEXT",
+    "VERIFICATION_FAILURE",
+    "CRITICAL_INTEGRITY_FAILURE"
+  ],
+  "target_state": {
+    "mode": "SEMI_AUTONOMOUS",
+    "mission_lifecycle": "STATE_MACHINE",
+    "execution": "BOUNDED",
+    "security": "ALWAYS_ON",
+    "human_control": "REQUIRED_AT_MUTATION_BOUNDARIES"
+  },
+  "safety": {
+    "runtime_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "html_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "payment_activation": false,
+    "credentials_modified": false,
+    "git_push": false
+  }
+}

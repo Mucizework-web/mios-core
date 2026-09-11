@@ -1,0 +1,230 @@
+{
+  "identity": {
+    "operating_system": "MIOS",
+    "education_os": "MigeOS",
+    "platform": "MIOS EDU",
+    "ecosystem": "MucizeWORK"
+  },
+
+  "purpose": "Transform verified student learning evidence into bounded adaptive education decisions.",
+
+  "student_model": {
+    "identity": [
+      "student_id",
+      "name",
+      "school",
+      "class",
+      "teacher"
+    ],
+
+    "learning_state": [
+      "current_level",
+      "completed_lessons",
+      "completed_projects",
+      "simulation_results",
+      "assessment_results",
+      "verified_skills",
+      "skill_gaps",
+      "learning_history"
+    ]
+  },
+
+  "characterization": {
+    "inputs": [
+      "assessment_results",
+      "lesson_results",
+      "simulation_results",
+      "project_results",
+      "teacher_reviews"
+    ],
+
+    "outputs": [
+      "KNOWN",
+      "PARTIALLY_KNOWN",
+      "NEEDS_PRACTICE",
+      "MISSING_PREREQUISITE",
+      "READY_FOR_NEXT_LEVEL"
+    ],
+
+    "rule": "Characterization is evidence-based and must not invent student competence."
+  },
+
+  "skill_graph": {
+    "nodes": [
+      "DIGITAL_LITERACY",
+      "COMPUTATIONAL_THINKING",
+      "PYTHON",
+      "PROGRAMMING",
+      "AI_LITERACY",
+      "AI_ETHICS",
+      "PLC",
+      "LADDER",
+      "SCADA",
+      "MES",
+      "ROBOTICS",
+      "IOT",
+      "RFID",
+      "SMART_FACTORY",
+      "LANGUAGE",
+      "SPEAKING",
+      "PRONUNCIATION"
+    ],
+
+    "relationship_types": [
+      "PREREQUISITE",
+      "BUILDS_ON",
+      "RELATED_TO",
+      "APPLIED_IN"
+    ]
+  },
+
+  "gap_detection": {
+    "enabled": true,
+
+    "possible_gaps": [
+      "KNOWLEDGE_GAP",
+      "PRACTICE_GAP",
+      "PREREQUISITE_GAP",
+      "ASSESSMENT_GAP",
+      "PROJECT_GAP",
+      "SIMULATION_GAP"
+    ],
+
+    "rule": "A gap must be linked to available evidence."
+  },
+
+  "adaptive_learning": {
+    "enabled": true,
+
+    "decision_sequence": [
+      "READ_STUDENT_STATE",
+      "CHECK_PREREQUISITES",
+      "IDENTIFY_GAP",
+      "SELECT_NEXT_ACTIVITY",
+      "GENERATE_MISSION",
+      "WAIT_FOR_RESULT",
+      "VERIFY_RESULT",
+      "UPDATE_LEARNING_STATE",
+      "REPLAN"
+    ],
+
+    "activity_types": [
+      "LESSON",
+      "PRACTICE",
+      "QUIZ",
+      "SIMULATION",
+      "PROJECT",
+      "REVIEW"
+    ]
+  },
+
+  "mission_engine": {
+    "enabled": true,
+
+    "mission_schema": {
+      "mission_id": "REQUIRED",
+      "student_id": "REQUIRED",
+      "reason": "REQUIRED",
+      "objective": "REQUIRED",
+      "activity": "REQUIRED",
+      "evidence_required": true,
+      "teacher_review_required": false,
+      "execution": "GATED"
+    },
+
+    "examples": [
+      {
+        "condition": "PYTHON_PREREQUISITE_MISSING",
+        "mission": "COMPLETE_PYTHON_FOUNDATION"
+      },
+      {
+        "condition": "PLC_SIMULATION_FAILED",
+        "mission": "REPEAT_PLC_SENSOR_PRACTICE"
+      },
+      {
+        "condition": "AI_LITERACY_ASSESSMENT_WEAK",
+        "mission": "COMPLETE_AI_FOUNDATION_REVIEW"
+      },
+      {
+        "condition": "PROJECT_COMPLETED",
+        "mission": "SUBMIT_PROJECT_FOR_TEACHER_REVIEW"
+      }
+    ]
+  },
+
+  "decision_boundary": {
+    "automatic": [
+      "SELECT_LEARNING_ACTIVITY",
+      "GENERATE_PRACTICE",
+      "RECOMMEND_REVIEW",
+      "GENERATE_NON_CRITICAL_MISSION",
+      "REPLAN_LEARNING_PATH"
+    ],
+
+    "teacher_required": [
+      "ACADEMIC_OVERRIDE",
+      "FINAL_PROJECT_APPROVAL",
+      "OFFICIAL_CERTIFICATION",
+      "OFFICIAL_ACADEMIC_RECORD_CHANGE"
+    ]
+  },
+
+  "teacher_loop": {
+    "enabled": true,
+
+    "teacher_receives": [
+      "STUDENT_PROGRESS",
+      "SKILL_GAPS",
+      "ASSESSMENT_RESULTS",
+      "SIMULATION_RESULTS",
+      "PROJECT_SUBMISSIONS",
+      "AI_RECOMMENDATIONS"
+    ],
+
+    "teacher_can": [
+      "APPROVE",
+      "REJECT",
+      "MODIFY_RECOMMENDATION",
+      "ASSESS",
+      "REVIEW_PROJECT",
+      "AUTHORIZE_CERTIFICATION"
+    ]
+  },
+
+  "evidence": {
+    "required_for_learning_state_update": true,
+
+    "accepted_sources": [
+      "QUIZ_RESULT",
+      "ASSESSMENT_RESULT",
+      "SIMULATION_RESULT",
+      "PROJECT_RESULT",
+      "TEACHER_REVIEW"
+    ]
+  },
+
+  "mios_integration": {
+    "agent_05": "ORCHESTRATION",
+    "agent_10": "KNOWLEDGE",
+    "agent_12": "KNOWLEDGE_GRAPH",
+    "agent_13": "DECISION_ENGINE",
+    "agent_14": "MISSION_EXECUTION",
+    "agent_15": "RECONCILIATION",
+    "agent_16": "LEARNING",
+    "agent_17": "AUTONOMOUS_CONTROL"
+  },
+
+  "safety": {
+    "student_certificate_issue": false,
+    "student_academic_record_mutation": false,
+    "teacher_authority_required": true,
+    "critical_mutation": "HUMAN_APPROVAL_REQUIRED",
+    "production": "LOCKED",
+    "runtime_mutation": false,
+    "database_mutation": false,
+    "dns_mutation": false,
+    "nginx_mutation": false,
+    "deployment": false,
+    "git_push": false
+  }
+}

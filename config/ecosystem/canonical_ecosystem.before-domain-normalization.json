@@ -1,0 +1,144 @@
+{
+  "schema": "MIOS_ECOSYSTEM_CONTEXT",
+  "schema_version": "1.0.0",
+  "authority": "MIOS",
+  "parent_ecosystem": {
+    "name": "MucizeWORK",
+    "role": "parent_ecosystem",
+    "description": "MIOS tarafından koordine edilen birleşik ürün, işletim sistemi, yapay zeka, eğitim, medya, ticaret ve dijital varlık ekosistemi."
+  },
+  "operating_systems": [
+    {
+      "id": "mios",
+      "name": "MIOS",
+      "role": "core_operating_system",
+      "domain": "mios.company",
+      "description": "Yapay zeka ajanlarını, bilgi akışlarını, karar mekanizmalarını, güvenlik katmanlarını, yürütmeyi ve doğrulanabilir kanıt üretimini tek bir işletim katmanında koordine eden çekirdek."
+    },
+    {
+      "id": "migeos",
+      "name": "MigeOS",
+      "role": "education_operating_system",
+      "description": "Eğitim, müfredat, öğrenci, öğretmen ve pedagojik AI süreçleri için bağımsız işletim sistemi dikeyi."
+    }
+  ],
+  "core_surfaces": [
+    {
+      "id": "chat-mios",
+      "name": "Chat MIOS",
+      "role": "ai_interaction_gateway",
+      "description": "MIOS ile insan ve ajanlar arasındaki doğal dil etkileşim ve yönlendirme yüzeyi.",
+      "domain": "chatmios.fun"
+    }
+  ],
+  "products": [
+    {
+      "id": "mios-core",
+      "name": "MIOS Core",
+      "category": "operating_system",
+      "parent": "mios"
+    },
+    {
+      "id": "migeos",
+      "name": "MigeOS",
+      "category": "education_os",
+      "parent": "mucizework"
+    },
+    {
+      "id": "mucizegpt",
+      "name": "MucizeGPT",
+      "category": "ai_platform",
+      "parent": "mucizework",
+      "domains": [
+        "mucizegpt.com.tr",
+        "mucizegpt.tr",
+        "mucizegpt.net",
+        "mucizegpt.info",
+        "mucizegpt.online",
+        "mucizegpt.xyz"
+      ]
+    },
+    {
+      "id": "speakandgo",
+      "name": "SpeakAndGo",
+      "category": "media_language",
+      "parent": "mucizework",
+      "domains": [
+        "speakandgo.tv",
+        "speakandgo.com.tr",
+        "speakandgo.tr",
+        "speakandgo.xyz",
+        "speakandgo.online",
+        "speakandgo.site",
+        "speakandgo.biz",
+        "speakandgo.info",
+        "speakandgo.email",
+        "speakandgohaber.email",
+        "speakandgodilkursu.email",
+        "speakandgoe-ticaret.info",
+        "speakandgo-tatil.info",
+        "speakandgo-coreteam.info"
+      ]
+    },
+    {
+      "id": "mucizexis",
+      "name": "MucizeXIS",
+      "category": "commerce",
+      "parent": "mucizework",
+      "domains": [
+        "mucizexis.shop",
+        "web6xis.com"
+      ]
+    },
+    {
+      "id": "dijital-parsel",
+      "name": "Dijital Parsel",
+      "category": "web3_digital_property",
+      "parent": "mucizework",
+      "domains": [
+        "dijitalparsel.online",
+        "dijitalparsel.xyz"
+      ]
+    },
+    {
+      "id": "driverload",
+      "name": "DriverLoad",
+      "category": "logistics",
+      "parent": "mucizework",
+      "domains": [
+        "driverload.com.tr",
+        "driverload.xyz"
+      ]
+    }
+  ],
+  "shared_capabilities": [
+    "multi_agent_orchestration",
+    "identity_and_access",
+    "risk_and_security",
+    "automation",
+    "knowledge_graph",
+    "telemetry",
+    "cryptographic_evidence",
+    "CFEL",
+    "API_and_SDK",
+    "billing_and_entitlements",
+    "non_custodial_execution"
+  ],
+  "domain_registry": {
+    "role": "ecosystem_entry_points",
+    "principle": "Domains are product and service surfaces of the ecosystem, not independent operating systems."
+  },
+  "runtime_relationship": {
+    "kernel": "MIOS",
+    "orchestrator": "MIOS Orchestrator",
+    "interaction_gateway": "Chat MIOS",
+    "evidence_layer": "CFEL",
+    "settlement_currency": "MZC",
+    "ecosystem": "MucizeWORK"
+  },
+  "characterization_goal": {
+    "objective": "Allow MIOS to interpret the complete ecosystem as a connected operating context rather than as isolated domains.",
+    "test": "Observe how MIOS organizes products, domains, services, agents and relationships from this context.",
+    "constraint": "Do not hard-code a predetermined final UI or business structure into the kernel."
+  }
+}

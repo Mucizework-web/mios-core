@@ -1,0 +1,1695 @@
+{
+  "schema": "MIOS_ECOSYSTEM_ORGANIZATION_V1",
+  "generated_at": "2026-08-26T22:57:32.411368+00:00",
+  "status": "ORGANIZED_MODEL_READY",
+  "authority": {
+    "operating_system": "MIOS",
+    "parent_ecosystem": "MucizeWORK",
+    "source_of_identity": "config/identity/mios-self-characterization-v1.json",
+    "canonical_source": "config/ecosystem/canonical_ecosystem.json"
+  },
+  "organization_principle": {
+    "model": "ONE_ECOSYSTEM_ONE_OPERATING_CORE",
+    "core": "MIOS",
+    "organization_mode": "SEMIAUTONOMOUS",
+    "automatic": [
+      "observe",
+      "discover",
+      "classify",
+      "map",
+      "reconcile",
+      "learn"
+    ],
+    "bounded": [
+      "decision",
+      "planning"
+    ],
+    "gated": [
+      "production_execution"
+    ]
+  },
+  "ecosystem": {
+    "name": "MucizeWORK",
+    "product_count": 7,
+    "domain_count": 26,
+    "agent_count": 17,
+    "products": [
+      {
+        "name": "MIOS Core",
+        "type": "operating_system",
+        "role": "ecosystem_operating_core",
+        "domains": [],
+        "domain_count": 0,
+        "surfaces": [],
+        "applications": [],
+        "services": []
+      },
+      {
+        "name": "MigeOS",
+        "type": "education_operating_system",
+        "role": "education_intelligence_vertical",
+        "domains": [],
+        "domain_count": 0,
+        "surfaces": [],
+        "applications": [],
+        "services": []
+      },
+      {
+        "name": "MucizeGPT",
+        "type": "ai_platform",
+        "role": "language_and_agent_platform",
+        "domains": [
+          "mucizegpt.com.tr",
+          "mucizegpt.tr",
+          "mucizegpt.net",
+          "mucizegpt.info",
+          "mucizegpt.online",
+          "mucizegpt.xyz"
+        ],
+        "domain_count": 6,
+        "surfaces": [
+          {
+            "domain": "mucizegpt.com.tr",
+            "product": "MucizeGPT",
+            "product_type": "ai_platform",
+            "product_role": "language_and_agent_platform",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/clean_public_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/1b65cff4-bf85-4de2-8151-f0872735427e/.system_generated/messages/d262f96f-f373-4f2a-bf70-21ac68720782.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/domain-revenue-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/product-catalog.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/terminal2-final-report.md",
+                "/home/yunuskalkan/scratch/commercial_artifacts/commercial-next-phase-plan.md",
+                "/home/yunuskalkan/scratch/commercial_layer_out/commercial-next-phase.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "mucizegpt.tr",
+            "product": "MucizeGPT",
+            "product_type": "ai_platform",
+            "product_role": "language_and_agent_platform",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "mucizegpt.net",
+            "product": "MucizeGPT",
+            "product_type": "ai_platform",
+            "product_role": "language_and_agent_platform",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/1b65cff4-bf85-4de2-8151-f0872735427e/.system_generated/messages/d262f96f-f373-4f2a-bf70-21ac68720782.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "mucizegpt.info",
+            "product": "MucizeGPT",
+            "product_type": "ai_platform",
+            "product_role": "language_and_agent_platform",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/1b65cff4-bf85-4de2-8151-f0872735427e/.system_generated/messages/d262f96f-f373-4f2a-bf70-21ac68720782.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "mucizegpt.online",
+            "product": "MucizeGPT",
+            "product_type": "ai_platform",
+            "product_role": "language_and_agent_platform",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/1b65cff4-bf85-4de2-8151-f0872735427e/.system_generated/messages/d262f96f-f373-4f2a-bf70-21ac68720782.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "mucizegpt.xyz",
+            "product": "MucizeGPT",
+            "product_type": "ai_platform",
+            "product_role": "language_and_agent_platform",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          }
+        ],
+        "applications": [],
+        "services": []
+      },
+      {
+        "name": "SpeakAndGo",
+        "type": "media_language_platform",
+        "role": "media_language_and_education_network",
+        "domains": [
+          "speakandgo.tv",
+          "speakandgo.com.tr",
+          "speakandgo.tr",
+          "speakandgo.xyz",
+          "speakandgo.online",
+          "speakandgo.site",
+          "speakandgo.biz",
+          "speakandgo.info",
+          "speakandgo.email",
+          "speakandgohaber.email",
+          "speakandgodilkursu.email",
+          "speakandgoe-ticaret.info",
+          "speakandgo-tatil.info",
+          "speakandgo-coreteam.info"
+        ],
+        "domain_count": 14,
+        "surfaces": [
+          {
+            "domain": "speakandgo.tv",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/clean_public_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html",
+                "/home/yunuskalkan/speakandgo-final.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/domain-revenue-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/terminal2-final-report.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgo.com.tr",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/domain-revenue-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/product-catalog.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/terminal2-final-report.md",
+                "/home/yunuskalkan/scratch/commercial_artifacts/commercial-next-phase-plan.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgo.tr",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/clean_public_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/terminal2-final-report.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgo.xyz",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgo.online",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgo.site",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgo.biz",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgo.info",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgo.email",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgohaber.email",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgodilkursu.email",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgoe-ticaret.info",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgo-tatil.info",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "speakandgo-coreteam.info",
+            "product": "SpeakAndGo",
+            "product_type": "media_language_platform",
+            "product_role": "media_language_and_education_network",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": []
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          }
+        ],
+        "applications": [],
+        "services": []
+      },
+      {
+        "name": "MucizeXIS",
+        "type": "commerce_platform",
+        "role": "commerce_and_digital_store",
+        "domains": [
+          "mucizexis.shop",
+          "web6xis.com"
+        ],
+        "domain_count": 2,
+        "surfaces": [
+          {
+            "domain": "mucizexis.shop",
+            "product": "MucizeXIS",
+            "product_type": "commerce_platform",
+            "product_role": "commerce_and_digital_store",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/clean_public_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/domain-revenue-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/product-catalog.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/terminal2-final-report.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "web6xis.com",
+            "product": "MucizeXIS",
+            "product_type": "commerce_platform",
+            "product_role": "commerce_and_digital_store",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/domain-revenue-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/terminal2-final-report.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          }
+        ],
+        "applications": [],
+        "services": []
+      },
+      {
+        "name": "Dijital Parsel",
+        "type": "web3_property_platform",
+        "role": "digital_property_registry",
+        "domains": [
+          "dijitalparsel.online",
+          "dijitalparsel.xyz"
+        ],
+        "domain_count": 2,
+        "surfaces": [
+          {
+            "domain": "dijitalparsel.online",
+            "product": "Dijital Parsel",
+            "product_type": "web3_property_platform",
+            "product_role": "digital_property_registry",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/clean_public_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/domain-revenue-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/product-catalog.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/terminal2-final-report.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "dijitalparsel.xyz",
+            "product": "Dijital Parsel",
+            "product_type": "web3_property_platform",
+            "product_role": "digital_property_registry",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/product-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/terminal2-final-report.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          }
+        ],
+        "applications": [],
+        "services": []
+      },
+      {
+        "name": "DriverLoad",
+        "type": "logistics_platform",
+        "role": "logistics_and_transport",
+        "domains": [
+          "driverload.com.tr",
+          "driverload.xyz"
+        ],
+        "domain_count": 2,
+        "surfaces": [
+          {
+            "domain": "driverload.com.tr",
+            "product": "DriverLoad",
+            "product_type": "logistics_platform",
+            "product_role": "logistics_and_transport",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/canonical-ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json",
+                "/home/yunuskalkan/scratch/commercial_layer_out/domain-revenue-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/domain-role-analysis.md",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/terminal2-final-report.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          },
+          {
+            "domain": "driverload.xyz",
+            "product": "DriverLoad",
+            "product_type": "logistics_platform",
+            "product_role": "logistics_and_transport",
+            "local_surface": {
+              "html": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/fixed_index.html",
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/web_build/domains.html"
+              ],
+              "javascript": [],
+              "css": [],
+              "python": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/generate_web_surfaces.py"
+              ],
+              "go": [],
+              "json": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/.system_generated/messages/fb7fd22d-f731-4784-8beb-ea00336ef2ca.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-intelligence-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/ecosystem-discovery/output/domain-discovery.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/canonical_ecosystem.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/characterization/mios-runtime-characterization.json",
+                "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+                "/home/yunuskalkan/01_MIOS_CORE/registry/canonical_domains_vps_inventory.json",
+                "/home/yunuskalkan/scratch/commercial_artifacts/domain-commercial-map.json"
+              ],
+              "panels": [],
+              "api_or_service_candidates": [],
+              "other": [
+                "/home/yunuskalkan/.gemini/antigravity-cli/brain/f05e592e-c1fb-4682-9e8d-2a6e2076fbed/scratch/terminal2-final-report.md"
+              ]
+            },
+            "physical_evidence": {
+              "html_present": true,
+              "javascript_present": false,
+              "css_present": false,
+              "panel_present": false,
+              "backend_candidate_present": false
+            },
+            "deployment_state": "UNKNOWN",
+            "runtime_state": "UNKNOWN",
+            "functional_state": "UNKNOWN",
+            "next_verification": [
+              "HTTP/HTTPS status",
+              "DNS resolution",
+              "hosting target",
+              "actual document root",
+              "HTML deployment match",
+              "frontend asset loading",
+              "API/backend connectivity",
+              "functional smoke test"
+            ]
+          }
+        ],
+        "applications": [],
+        "services": []
+      }
+    ]
+  },
+  "layers": {
+    "core": {
+      "path": "01_MIOS_CORE",
+      "owner": "MIOS"
+    },
+    "ai": {
+      "path": "02_MUCIZE_SUITES",
+      "owner": "MIOS"
+    },
+    "trading": {
+      "path": "03_TRADING_BOTS",
+      "owner": "MIOS"
+    },
+    "archive": {
+      "path": "04_RELEASES_ARCHIVE",
+      "owner": "MIOS"
+    },
+    "operations": {
+      "path": "05_SCRIPTS",
+      "owner": "MIOS"
+    },
+    "web": {
+      "path": "ROOT",
+      "owner": "MIOS"
+    }
+  },
+  "resource_classes": [
+    "product",
+    "domain",
+    "web_surface",
+    "application",
+    "panel",
+    "service",
+    "runtime",
+    "agent",
+    "api",
+    "database",
+    "identity",
+    "commercial_surface",
+    "security_boundary"
+  ],
+  "known_state_sources": {
+    "canonical_ecosystem": true,
+    "identity": true,
+    "ecosystem_state": true,
+    "ecosystem_discovery": true,
+    "application_discovery": true,
+    "service_discovery": true,
+    "domain_discovery": true,
+    "surface_map": true,
+    "operational_inventory": true
+  },
+  "control_plane": {
+    "orchestrator": "config/agents/orchestrator/agent-05.py",
+    "autonomous_control": "config/agents/autonomous-control/agent-17.py",
+    "decision_engine": "config/agents/decision-engine/agent-13.py",
+    "security_governance": "config/agents/security-governance/agent-09.py",
+    "mission_executor": "config/agents/mission-executor/agent-14.py",
+    "reconciliation": "config/agents/reconciliation/agent-15.py",
+    "learning": "config/agents/learning/agent-16.py"
+  },
+  "mutation_policy": {
+    "dns": "APPROVAL_REQUIRED",
+    "html": "APPROVAL_REQUIRED",
+    "nginx": "APPROVAL_REQUIRED",
+    "deployment": "APPROVAL_REQUIRED",
+    "service_restart": "APPROVAL_REQUIRED",
+    "database_mutation": "APPROVAL_REQUIRED",
+    "financial_execution": "APPROVAL_REQUIRED",
+    "privilege_expansion": "HUMAN_REVIEW"
+  },
+  "safety": {
+    "runtime_mutation": false,
+    "dns_mutation": false,
+    "html_mutation": false,
+    "nginx_mutation": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "financial_execution": false,
+    "git_push": false
+  },
+  "next_state": {
+    "phase": "ECOSYSTEM_ORGANIZATION",
+    "next_objective": "Use the organized ecosystem model to determine which surfaces are complete, incomplete, missing, or actionable.",
+    "production": "LOCKED"
+  }
+}

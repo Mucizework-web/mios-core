@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-08-26T22:40:07.984748+00:00",
+  "agent": "MIOS_AGENT_13_DECISION_ENGINE",
+  "mode": "READ_ONLY_DECISION_MODEL",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "operating_system": "MIOS",
+    "role": "bounded_ecosystem_decision_engine",
+    "final_authority": "MIOS_ORCHESTRATOR"
+  },
+  "inputs": {
+    "registry": "mios-unified-registry-v1.json",
+    "knowledge_graph": "mios-knowledge-graph-v1.json",
+    "security": "mios-security-governance-v1.json",
+    "automation": "mios-automation-model-v1.json",
+    "telemetry": "mios-telemetry-model-v1.json"
+  },
+  "decision_states": [
+    "OBSERVED",
+    "ANALYZED",
+    "CLASSIFIED",
+    "PLANNED",
+    "APPROVAL_REQUIRED",
+    "APPROVED",
+    "BLOCKED",
+    "EXECUTED",
+    "VERIFIED",
+    "FAILED"
+  ],
+  "decision_rules": [
+    {
+      "id": "DEC-01",
+      "condition": "INSUFFICIENT_EVIDENCE",
+      "decision": "REQUEST_MORE_EVIDENCE"
+    },
+    {
+      "id": "DEC-02",
+      "condition": "LOW_RISK_AND_REVERSIBLE",
+      "decision": "AUTOMATION_ALLOWED"
+    },
+    {
+      "id": "DEC-03",
+      "condition": "MEDIUM_RISK",
+      "decision": "CONTROLLED_EXECUTION"
+    },
+    {
+      "id": "DEC-04",
+      "condition": "HIGH_RISK",
+      "decision": "HUMAN_REVIEW"
+    },
+    {
+      "id": "DEC-05",
+      "condition": "CRITICAL_RISK",
+      "decision": "SECURITY_BLOCK"
+    },
+    {
+      "id": "DEC-06",
+      "condition": "IRREVERSIBLE_MUTATION",
+      "decision": "HUMAN_REVIEW"
+    },
+    {
+      "id": "DEC-07",
+      "condition": "SECURITY_GATE_FAILURE",
+      "decision": "SECURITY_BLOCK"
+    },
+    {
+      "id": "DEC-08",
+      "condition": "POST_ACTION_VERIFICATION_FAILURE",
+      "decision": "ROLLBACK_OR_BLOCK"
+    }
+  ],
+  "pipeline": [
+    "OBSERVE",
+    "LOAD_CANONICAL_CONTEXT",
+    "ANALYZE",
+    "CHECK_EVIDENCE",
+    "CHECK_AUTHORITY",
+    "CLASSIFY_RISK",
+    "GENERATE_PLAN",
+    "APPLY_SECURITY_GATE",
+    "CHECK_APPROVAL",
+    "DECIDE",
+    "EXECUTE_IF_ALLOWED",
+    "VERIFY",
+    "RECORD",
+    "REPLAN"
+  ],
+  "authority_model": {
+    "decision_engine_can": [
+      "analyze",
+      "classify",
+      "prioritize",
+      "generate_plan",
+      "recommend_action",
+      "request_approval",
+      "recommend_block",
+      "trigger_verification"
+    ],
+    "decision_engine_cannot": [
+      "override_security_block",
+      "grant_privilege",
+      "modify_dns_without_approval",
+      "modify_nginx_without_approval",
+      "deploy_to_production_without_approval",
+      "activate_payments_without_approval",
+      "bypass_human_review",
+      "rewrite_canonical_identity"
+    ]
+  },
+  "inputs_required_for_decision": [
+    "current_state",
+    "canonical_identity",
+    "mission_scope",
+    "actor_authority",
+    "evidence",
+    "risk_class",
+    "mutation_type",
+    "reversibility"
+  ],
+  "decision_output": {
+    "decision_id": "unique",
+    "mission_id": "required_when_available",
+    "agent_id": "required_when_available",
+    "state": "decision_state",
+    "risk": "LOW|MEDIUM|HIGH|CRITICAL",
+    "decision": "bounded action",
+    "reason": "evidence-based explanation",
+    "approval_required": "boolean",
+    "security_gate": "PASS|BLOCK|REVIEW",
+    "verification_required": true,
+    "evidence_required": true
+  },
+  "autonomy": {
+    "observation": "AUTOMATIC",
+    "analysis": "AUTOMATIC",
+    "classification": "AUTOMATIC",
+    "planning": "AUTOMATIC",
+    "decision": "BOUNDED_AUTOMATION",
+    "execution": "GATED",
+    "verification": "AUTOMATIC",
+    "evidence": "AUTOMATIC",
+    "human_override": true
+  },
+  "target_state": {
+    "mode": "SEMI_AUTONOMOUS",
+    "principle": "MIOS DECIDES WITHIN BOUNDS; SECURITY CAN BLOCK; HUMAN APPROVES IRREVERSIBLE PRODUCTION ACTIONS"
+  },
+  "safety": {
+    "runtime_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "html_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "payment_activation": false,
+    "credentials_modified": false,
+    "git_push": false
+  }
+}

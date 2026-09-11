@@ -1,0 +1,234 @@
+{
+  "identity": {
+    "operating_system": "MIOS",
+    "education_os": "MigeOS",
+    "platform": "MIOS EDU",
+    "ecosystem": "MucizeWORK"
+  },
+
+  "principle": "MIOS agents operate the education lifecycle; MigeOS provides education intelligence.",
+
+  "agent_roles": {
+    "AGENT_01": {
+      "name": "DOMAIN_INTELLIGENCE",
+      "education_role": "DISCOVER_EDUCATION_DOMAINS"
+    },
+    "AGENT_02": {
+      "name": "SURFACE_PROVISIONING",
+      "education_role": "MANAGE_EDUCATION_SURFACES"
+    },
+    "AGENT_03": {
+      "name": "COMMERCIAL",
+      "education_role": "MANAGE_SCHOOL_SPONSORSHIP_AND_COMMERCIAL_MODELS"
+    },
+    "AGENT_04": {
+      "name": "CUSTOMER_PROVISIONING",
+      "education_role": "MANAGE_STUDENT_TEACHER_INSTITUTION_LIFECYCLE"
+    },
+    "AGENT_05": {
+      "name": "ORCHESTRATOR",
+      "education_role": "COORDINATE_EDUCATION_AGENTS"
+    },
+    "AGENT_06": {
+      "name": "RUNTIME_OBSERVER",
+      "education_role": "OBSERVE_EDUCATION_RUNTIME"
+    },
+    "AGENT_07": {
+      "name": "AUTOMATION",
+      "education_role": "AUTOMATE_NON_CRITICAL_EDUCATION_WORKFLOWS"
+    },
+    "AGENT_08": {
+      "name": "REGISTRY",
+      "education_role": "MAINTAIN_EDUCATION_ENTITY_REGISTRY"
+    },
+    "AGENT_09": {
+      "name": "SECURITY_GOVERNANCE",
+      "education_role": "ENFORCE_EDUCATION_AUTHORITY_AND_SECURITY"
+    },
+    "AGENT_10": {
+      "name": "KNOWLEDGE",
+      "education_role": "INDEX_EDUCATION_KNOWLEDGE"
+    },
+    "AGENT_11": {
+      "name": "TELEMETRY",
+      "education_role": "MEASURE_LEARNING_AND_SYSTEM_EVENTS"
+    },
+    "AGENT_12": {
+      "name": "KNOWLEDGE_GRAPH",
+      "education_role": "MAINTAIN_PEDAGOGICAL_SKILL_GRAPH"
+    },
+    "AGENT_13": {
+      "name": "DECISION_ENGINE",
+      "education_role": "MAKE_BOUNDED_LEARNING_DECISIONS"
+    },
+    "AGENT_14": {
+      "name": "MISSION_EXECUTOR",
+      "education_role": "EXECUTE_APPROVED_LEARNING_MISSIONS"
+    },
+    "AGENT_15": {
+      "name": "RECONCILIATION",
+      "education_role": "RECONCILE_EDUCATION_STATE_AND_EVIDENCE"
+    },
+    "AGENT_16": {
+      "name": "LEARNING",
+      "education_role": "LEARN_FROM_EDUCATION_OUTCOMES"
+    },
+    "AGENT_17": {
+      "name": "AUTONOMOUS_CONTROL",
+      "education_role": "CONTROL_BOUNDED_EDUCATION_AUTONOMY"
+    }
+  },
+
+  "education_lifecycle": {
+    "IDENTITY": [
+      "AGENT_04",
+      "AGENT_08",
+      "AGENT_09"
+    ],
+    "CHARACTERIZATION": [
+      "AGENT_10",
+      "AGENT_12",
+      "AGENT_13"
+    ],
+    "SKILL_GRAPH": [
+      "AGENT_10",
+      "AGENT_12"
+    ],
+    "LEARNING_PATH": [
+      "AGENT_12",
+      "AGENT_13",
+      "AGENT_16"
+    ],
+    "LESSON": [
+      "AGENT_02",
+      "AGENT_10",
+      "AGENT_14"
+    ],
+    "PRACTICE": [
+      "AGENT_07",
+      "AGENT_14",
+      "AGENT_11"
+    ],
+    "SIMULATION": [
+      "AGENT_02",
+      "AGENT_14",
+      "AGENT_06"
+    ],
+    "PROJECT": [
+      "AGENT_14",
+      "AGENT_11",
+      "AGENT_15"
+    ],
+    "ASSESSMENT": [
+      "AGENT_13",
+      "AGENT_14",
+      "AGENT_11"
+    ],
+    "TEACHER_REVIEW": [
+      "AGENT_04",
+      "AGENT_09",
+      "AGENT_15"
+    ],
+    "ACHIEVEMENT": [
+      "AGENT_15",
+      "AGENT_12"
+    ],
+    "CERTIFICATION": [
+      "AGENT_04",
+      "AGENT_09",
+      "AGENT_15"
+    ],
+    "PORTFOLIO": [
+      "AGENT_08",
+      "AGENT_15"
+    ],
+    "REPLAN": [
+      "AGENT_13",
+      "AGENT_16",
+      "AGENT_17"
+    ]
+  },
+
+  "authority": {
+    "student": {
+      "learn": true,
+      "practice": true,
+      "simulate": true,
+      "project": true,
+      "self_assessment": true,
+      "issue_certificate": false,
+      "alter_verified_record": false
+    },
+
+    "teacher": {
+      "review": true,
+      "assess": true,
+      "approve_achievement": true,
+      "authorize_certificate": true
+    },
+
+    "mios": {
+      "observe": true,
+      "discover": true,
+      "analyze": true,
+      "decide": "BOUNDED",
+      "plan": true,
+      "execute": "GATED",
+      "verify": true,
+      "reconcile": true,
+      "learn": true,
+      "replan": true
+    }
+  },
+
+  "mission_examples": [
+    {
+      "trigger": "STUDENT_SKILL_GAP",
+      "mission": "ASSIGN_REMEDIAL_LESSON",
+      "execution": "GATED"
+    },
+    {
+      "trigger": "FAILED_SIMULATION",
+      "mission": "GENERATE_ADDITIONAL_PRACTICE",
+      "execution": "GATED"
+    },
+    {
+      "trigger": "PROJECT_COMPLETED",
+      "mission": "REQUEST_TEACHER_REVIEW",
+      "execution": "GATED"
+    },
+    {
+      "trigger": "TEACHER_APPROVED",
+      "mission": "CREATE_VERIFIED_ACHIEVEMENT",
+      "execution": "GATED"
+    },
+    {
+      "trigger": "CERTIFICATION_ELIGIBLE",
+      "mission": "REQUEST_TEACHER_CERTIFICATION_AUTHORIZATION",
+      "execution": "GATED"
+    }
+  ],
+
+  "evidence": {
+    "learning_event": true,
+    "assessment": true,
+    "simulation": true,
+    "project": true,
+    "teacher_review": true,
+    "achievement": true,
+    "certification": true
+  },
+
+  "safety": {
+    "student_certificate_issue": false,
+    "student_record_mutation": false,
+    "teacher_authority_required": true,
+    "critical_actions": "HUMAN_APPROVAL_REQUIRED",
+    "production": "LOCKED",
+    "runtime_mutation": false,
+    "dns_mutation": false,
+    "nginx_mutation": false,
+    "deployment": false,
+    "git_push": false
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "identity": {
+    "operating_system": "MIOS",
+    "education_os": "MigeOS",
+    "platform": "MIOS EDU"
+  },
+  "mode": "READ_ONLY_DISCOVERY",
+  "files_scanned": 111,
+  "matches": {
+    "evidence/cfel.json": [
+      "PASSWORD"
+    ],
+    "evidence/record.json": [
+      "PASSWORD"
+    ],
+    "runtime/mzc_panel_provider.py": [
+      "REGISTER",
+      "ROLE",
+      "PASSWORD"
+    ],
+    "runtime/mzc_payment_service.py": [
+      "REGISTER",
+      "ROLE",
+      "PASSWORD"
+    ],
+    "solana-adapter/package-lock.json": [
+      "PASSWORD"
+    ],
+    "config/mzc_token_registry.json": [
+      "ROLE"
+    ],
+    "cfel/settlement_record.json": [
+      "PASSWORD"
+    ],
+    "cfel/ledger.py": [
+      "PASSWORD"
+    ],
+    "scripts/mios_growth_agent.py": [
+      "LOGIN",
+      "PASSWORD"
+    ],
+    "config/identity/mios-self-characterization-v1.json": [
+      "ROLE"
+    ],
+    "config/ecosystem/canonical_ecosystem.before-domain-normalization.json": [
+      "ROLE"
+    ],
+    "config/ecosystem/mios-ecosystem-state-v1.json": [
+      "ROLE"
+    ],
+    "config/ecosystem/canonical_ecosystem.json": [
+      "ROLE"
+    ],
+    "config/ecosystem/organization/build-surface-state.py": [
+      "ROLE"
+    ],
+    "config/ecosystem/organization/mios-ecosystem-organization-v1.json": [
+      "ROLE"
+    ],
+    "config/ecosystem/characterization/mios-characterization.json": [
+      "ROLE"
+    ],
+    "config/ecosystem/characterization/mios-runtime-characterization.json": [
+      "ROLE"
+    ],
+    "config/agents/surface-provisioning/agent-02.py": [
+      "ROLE"
+    ],
+    "config/agents/surface-provisioning/surface-provisioning-plan-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/orchestrator/agent-05.py": [
+      "REGISTER",
+      "ROLE"
+    ],
+    "config/agents/orchestrator/mios-orchestration-state.before-17-agent.json": [
+      "REGISTER",
+      "ROLE"
+    ],
+    "config/agents/orchestrator/mios-orchestration-state-v1.json": [
+      "REGISTER",
+      "ROLE"
+    ],
+    "config/agents/autonomous-control/agent-17.py": [
+      "ROLE"
+    ],
+    "config/agents/autonomous-control/mios-autonomous-control-loop-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/security-governance/mios-security-governance-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/security-governance/agent-09.py": [
+      "ROLE"
+    ],
+    "config/agents/knowledge/agent-10.py": [
+      "ROLE"
+    ],
+    "config/agents/knowledge/mios-knowledge-model-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/registry/mios-unified-registry-v1.json": [
+      "REGISTER",
+      "ROLE"
+    ],
+    "config/agents/registry/agent-08.py": [
+      "REGISTER",
+      "ROLE"
+    ],
+    "config/agents/domain-intelligence/canonical-domain-file-map-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/domain-intelligence/live-domain-verification-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/domain-intelligence/agent-01.py": [
+      "ROLE"
+    ],
+    "config/agents/domain-intelligence/physical-surface-map-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/domain-intelligence/domain-intelligence-v1.json": [
+      "LOGIN",
+      "ROLE",
+      "PASSWORD"
+    ],
+    "config/agents/domain-intelligence/agent-01-state-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/telemetry/mios-telemetry-model-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/telemetry/agent-11.py": [
+      "ROLE"
+    ],
+    "config/agents/customer-provisioning/customer-provisioning-model-v1.json": [
+      "REGISTER",
+      "ROLE"
+    ],
+    "config/agents/customer-provisioning/agent-04.py": [
+      "REGISTER",
+      "ROLE"
+    ],
+    "config/agents/decision-engine/mios-decision-engine-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/decision-engine/agent-13.py": [
+      "ROLE"
+    ],
+    "config/agents/automation/mios-automation-model-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/knowledge-graph/agent-12.py": [
+      "REGISTER",
+      "ROLE"
+    ],
+    "config/agents/knowledge-graph/mios-knowledge-graph-v1.json": [
+      "REGISTER",
+      "ROLE"
+    ],
+    "config/agents/mission-executor/mios-mission-execution-model-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/mission-executor/agent-14.py": [
+      "ROLE"
+    ],
+    "config/agents/reconciliation/agent-15.py": [
+      "ROLE"
+    ],
+    "config/agents/reconciliation/mios-reconciliation-model-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/learning/mios-learning-model-v1.json": [
+      "ROLE"
+    ],
+    "config/agents/learning/agent-16.py": [
+      "ROLE"
+    ],
+    "config/agents/ecosystem-discovery/output/domain-discovery.json": [
+      "SESSION",
+      "PASSWORD",
+      "DATABASE"
+    ],
+    "config/agents/ecosystem-discovery/output/application-discovery.json": [
+      "LOGIN",
+      "REGISTER",
+      "SESSION",
+      "ROLE",
+      "PASSWORD"
+    ],
+    "config/agents/ecosystem-discovery/output/ecosystem-inventory.json": [
+      "LOGIN",
+      "REGISTER",
+      "LOGOUT",
+      "SESSION",
+      "ROLE",
+      "PASSWORD",
+      "DATABASE"
+    ],
+    "config/migeos/orchestration/migeos-agent-education-map-v1.json": [
+      "ROLE"
+    ],
+    "config/migeos/architecture/migeos-education-os-contract-v1.json": [
+      "ROLE"
+    ],
+    "config/migeos/auth/migeos-role-authorization-v1.json": [
+      "LOGIN",
+      "REGISTER",
+      "LOGOUT",
+      "SESSION",
+      "ROLE",
+      "PASSWORD"
+    ],
+    "config/migeos/data-model/migeos-education-entity-model-v1.json": [
+      "ROLE"
+    ],
+    "config/migeos/intelligence/migeos-cognitive-education-engine-v1.json": [
+      "ROLE"
+    ],
+    "config/migeos/learning/migeos-learning-lifecycle-v1.json": [
+      "ROLE"
+    ],
+    "config/migeos/auth/discovery/discover-auth-surface.py": [
+      "LOGIN",
+      "REGISTER",
+      "LOGOUT",
+      "SESSION",
+      "ROLE",
+      "PASSWORD",
+      "DATABASE"
+    ],
+    "solana-adapter/src/solana/rpc.py": [
+      "PASSWORD"
+    ],
+    "solana-adapter/src/cfel/ledger.py": [
+      "PASSWORD"
+    ],
+    "solana-adapter/src/cfel/cfel_ledger.json": [
+      "PASSWORD"
+    ],
+    "solana-adapter/src/transaction/executor.py": [
+      "PASSWORD"
+    ],
+    "solana-adapter/src/transaction/pipeline.json": [
+      "PASSWORD"
+    ],
+    "solana-adapter/src/transaction/message_v0.py": [
+      "PASSWORD"
+    ]
+  },
+  "auth_surface": {
+    "login": [
+      "scripts/mios_growth_agent.py",
+      "config/agents/domain-intelligence/domain-intelligence-v1.json",
+      "config/agents/ecosystem-discovery/output/application-discovery.json",
+      "config/agents/ecosystem-discovery/output/ecosystem-inventory.json",
+      "config/migeos/auth/migeos-role-authorization-v1.json",
+      "config/migeos/auth/discovery/discover-auth-surface.py"
+    ],
+    "register": [
+      "runtime/mzc_panel_provider.py",
+      "runtime/mzc_payment_service.py",
+      "config/agents/orchestrator/agent-05.py",
+      "config/agents/orchestrator/mios-orchestration-state.before-17-agent.json",
+      "config/agents/orchestrator/mios-orchestration-state-v1.json",
+      "config/agents/registry/mios-unified-registry-v1.json",
+      "config/agents/registry/agent-08.py",
+      "config/agents/customer-provisioning/customer-provisioning-model-v1.json",
+      "config/agents/customer-provisioning/agent-04.py",
+      "config/agents/knowledge-graph/agent-12.py",
+      "config/agents/knowledge-graph/mios-knowledge-graph-v1.json",
+      "config/agents/ecosystem-discovery/output/application-discovery.json",
+      "config/agents/ecosystem-discovery/output/ecosystem-inventory.json",
+      "config/migeos/auth/migeos-role-authorization-v1.json",
+      "config/migeos/auth/discovery/discover-auth-surface.py"
+    ],
+    "logout": [
+      "config/agents/ecosystem-discovery/output/ecosystem-inventory.json",
+      "config/migeos/auth/migeos-role-authorization-v1.json",
+      "config/migeos/auth/discovery/discover-auth-surface.py"
+    ],
+    "session": [
+      "config/agents/ecosystem-discovery/output/domain-discovery.json",
+      "config/agents/ecosystem-discovery/output/application-discovery.json",
+      "config/agents/ecosystem-discovery/output/ecosystem-inventory.json",
+      "config/migeos/auth/migeos-role-authorization-v1.json",
+      "config/migeos/auth/discovery/discover-auth-surface.py"
+    ],
+    "role": [
+      "runtime/mzc_panel_provider.py",
+      "runtime/mzc_payment_service.py",
+      "config/mzc_token_registry.json",
+      "config/identity/mios-self-characterization-v1.json",
+      "config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+      "config/ecosystem/mios-ecosystem-state-v1.json",
+      "config/ecosystem/canonical_ecosystem.json",
+      "config/ecosystem/organization/build-surface-state.py",
+      "config/ecosystem/organization/mios-ecosystem-organization-v1.json",
+      "config/ecosystem/characterization/mios-characterization.json",
+      "config/ecosystem/characterization/mios-runtime-characterization.json",
+      "config/agents/surface-provisioning/agent-02.py",
+      "config/agents/surface-provisioning/surface-provisioning-plan-v1.json",
+      "config/agents/orchestrator/agent-05.py",
+      "config/agents/orchestrator/mios-orchestration-state.before-17-agent.json",
+      "config/agents/orchestrator/mios-orchestration-state-v1.json",
+      "config/agents/autonomous-control/agent-17.py",
+      "config/agents/autonomous-control/mios-autonomous-control-loop-v1.json",
+      "config/agents/security-governance/mios-security-governance-v1.json",
+      "config/agents/security-governance/agent-09.py",
+      "config/agents/knowledge/agent-10.py",
+      "config/agents/knowledge/mios-knowledge-model-v1.json",
+      "config/agents/registry/mios-unified-registry-v1.json",
+      "config/agents/registry/agent-08.py",
+      "config/agents/domain-intelligence/canonical-domain-file-map-v1.json",
+      "config/agents/domain-intelligence/live-domain-verification-v1.json",
+      "config/agents/domain-intelligence/agent-01.py",
+      "config/agents/domain-intelligence/physical-surface-map-v1.json",
+      "config/agents/domain-intelligence/domain-intelligence-v1.json",
+      "config/agents/domain-intelligence/agent-01-state-v1.json",
+      "config/agents/telemetry/mios-telemetry-model-v1.json",
+      "config/agents/telemetry/agent-11.py",
+      "config/agents/customer-provisioning/customer-provisioning-model-v1.json",
+      "config/agents/customer-provisioning/agent-04.py",
+      "config/agents/decision-engine/mios-decision-engine-v1.json",
+      "config/agents/decision-engine/agent-13.py",
+      "config/agents/automation/mios-automation-model-v1.json",
+      "config/agents/knowledge-graph/agent-12.py",
+      "config/agents/knowledge-graph/mios-knowledge-graph-v1.json",
+      "config/agents/mission-executor/mios-mission-execution-model-v1.json",
+      "config/agents/mission-executor/agent-14.py",
+      "config/agents/reconciliation/agent-15.py",
+      "config/agents/reconciliation/mios-reconciliation-model-v1.json",
+      "config/agents/learning/mios-learning-model-v1.json",
+      "config/agents/learning/agent-16.py",
+      "config/agents/ecosystem-discovery/output/application-discovery.json",
+      "config/agents/ecosystem-discovery/output/ecosystem-inventory.json",
+      "config/migeos/orchestration/migeos-agent-education-map-v1.json",
+      "config/migeos/architecture/migeos-education-os-contract-v1.json",
+      "config/migeos/auth/migeos-role-authorization-v1.json",
+      "config/migeos/data-model/migeos-education-entity-model-v1.json",
+      "config/migeos/intelligence/migeos-cognitive-education-engine-v1.json",
+      "config/migeos/learning/migeos-learning-lifecycle-v1.json",
+      "config/migeos/auth/discovery/discover-auth-surface.py"
+    ],
+    "password": [
+      "evidence/cfel.json",
+      "evidence/record.json",
+      "runtime/mzc_panel_provider.py",
+      "runtime/mzc_payment_service.py",
+      "solana-adapter/package-lock.json",
+      "cfel/settlement_record.json",
+      "cfel/ledger.py",
+      "scripts/mios_growth_agent.py",
+      "config/agents/domain-intelligence/domain-intelligence-v1.json",
+      "config/agents/ecosystem-discovery/output/domain-discovery.json",
+      "config/agents/ecosystem-discovery/output/application-discovery.json",
+      "config/agents/ecosystem-discovery/output/ecosystem-inventory.json",
+      "config/migeos/auth/migeos-role-authorization-v1.json",
+      "config/migeos/auth/discovery/discover-auth-surface.py",
+      "solana-adapter/src/solana/rpc.py",
+      "solana-adapter/src/cfel/ledger.py",
+      "solana-adapter/src/cfel/cfel_ledger.json",
+      "solana-adapter/src/transaction/executor.py",
+      "solana-adapter/src/transaction/pipeline.json",
+      "solana-adapter/src/transaction/message_v0.py"
+    ],
+    "database": [
+      "config/agents/ecosystem-discovery/output/domain-discovery.json",
+      "config/agents/ecosystem-discovery/output/ecosystem-inventory.json",
+      "config/migeos/auth/discovery/discover-auth-surface.py"
+    ]
+  },
+  "safety": {
+    "runtime_mutation": false,
+    "database_mutation": false,
+    "dns_mutation": false,
+    "nginx_mutation": false,
+    "deployment": false,
+    "service_restart": false,
+    "git_push": false
+  }
+}

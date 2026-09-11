@@ -2,7 +2,19 @@ import json
 import urllib.request
 import urllib.error
 
-RPC_URL = "https://api.devnet.solana.com"
+from pathlib import Path
+import json
+
+CONFIG_PATH = (
+    Path(__file__).resolve().parents[1]
+    / "config"
+    / "mios.json"
+)
+
+with CONFIG_PATH.open(encoding="utf-8") as f:
+    _CONFIG = json.load(f)
+
+RPC_URL = _CONFIG["rpc"]
 
 
 class RPCError(Exception):

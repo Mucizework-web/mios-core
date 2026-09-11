@@ -1,0 +1,258 @@
+{
+  "generated_at": "2026-08-26T22:39:43.376262+00:00",
+  "agent": "MIOS_AGENT_12_KNOWLEDGE_GRAPH",
+  "mode": "READ_ONLY_GRAPH_SYNTHESIS",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "operating_system": "MIOS",
+    "role": "ecosystem_relationship_graph"
+  },
+  "inputs": {
+    "registry": "mios-unified-registry-v1.json",
+    "knowledge": "mios-knowledge-model-v1.json",
+    "telemetry": "mios-telemetry-model-v1.json",
+    "security": "mios-security-governance-v1.json"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "MUCIZEWORK",
+        "type": "ecosystem",
+        "state": "CANONICAL"
+      },
+      {
+        "id": "MIOS",
+        "type": "operating_system",
+        "state": "CANONICAL"
+      },
+      {
+        "id": "MIGE_OS",
+        "type": "operating_system",
+        "state": "REGISTERED"
+      },
+      {
+        "id": "MUCIZEGPT",
+        "type": "product",
+        "state": "REGISTERED"
+      },
+      {
+        "id": "SPEAKANDGO",
+        "type": "product",
+        "state": "REGISTERED"
+      },
+      {
+        "id": "MUCIZEXIS",
+        "type": "product",
+        "state": "REGISTERED"
+      },
+      {
+        "id": "DIJITAL_PARSEL",
+        "type": "product",
+        "state": "REGISTERED"
+      },
+      {
+        "id": "DRIVERLOAD",
+        "type": "product",
+        "state": "REGISTERED"
+      },
+      {
+        "id": "CHAT_MIOS",
+        "type": "interface",
+        "state": "REGISTERED"
+      },
+      {
+        "id": "DOMAIN_REGISTRY",
+        "type": "registry",
+        "state": "CANONICAL"
+      },
+      {
+        "id": "AGENT_REGISTRY",
+        "type": "registry",
+        "state": "CANONICAL"
+      },
+      {
+        "id": "KNOWLEDGE_INDEX",
+        "type": "knowledge",
+        "state": "READY"
+      },
+      {
+        "id": "TELEMETRY",
+        "type": "observability",
+        "state": "READY"
+      },
+      {
+        "id": "SECURITY_GOVERNANCE",
+        "type": "security",
+        "state": "ACTIVE"
+      },
+      {
+        "id": "AUTOMATION",
+        "type": "automation",
+        "state": "READY"
+      },
+      {
+        "id": "ORCHESTRATOR",
+        "type": "control_plane",
+        "state": "READY"
+      }
+    ],
+    "edges": [
+      {
+        "from": "MUCIZEWORK",
+        "to": "MIOS",
+        "relation": "OWNS_CORE"
+      },
+      {
+        "from": "MIOS",
+        "to": "MIGE_OS",
+        "relation": "OPERATES"
+      },
+      {
+        "from": "MIOS",
+        "to": "MUCIZEGPT",
+        "relation": "CONNECTS"
+      },
+      {
+        "from": "MIOS",
+        "to": "SPEAKANDGO",
+        "relation": "CONNECTS"
+      },
+      {
+        "from": "MIOS",
+        "to": "MUCIZEXIS",
+        "relation": "CONNECTS"
+      },
+      {
+        "from": "MIOS",
+        "to": "DIJITAL_PARSEL",
+        "relation": "CONNECTS"
+      },
+      {
+        "from": "MIOS",
+        "to": "DRIVERLOAD",
+        "relation": "CONNECTS"
+      },
+      {
+        "from": "MIOS",
+        "to": "CHAT_MIOS",
+        "relation": "EXPOSES_INTERFACE"
+      },
+      {
+        "from": "MIOS",
+        "to": "DOMAIN_REGISTRY",
+        "relation": "USES"
+      },
+      {
+        "from": "MIOS",
+        "to": "AGENT_REGISTRY",
+        "relation": "USES"
+      },
+      {
+        "from": "MIOS",
+        "to": "KNOWLEDGE_INDEX",
+        "relation": "USES"
+      },
+      {
+        "from": "MIOS",
+        "to": "TELEMETRY",
+        "relation": "USES"
+      },
+      {
+        "from": "MIOS",
+        "to": "SECURITY_GOVERNANCE",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "MIOS",
+        "to": "AUTOMATION",
+        "relation": "ENABLES"
+      },
+      {
+        "from": "MIOS",
+        "to": "ORCHESTRATOR",
+        "relation": "CONTROLLED_BY"
+      },
+      {
+        "from": "DOMAIN_REGISTRY",
+        "to": "MUCIZEGPT",
+        "relation": "MAPS"
+      },
+      {
+        "from": "DOMAIN_REGISTRY",
+        "to": "SPEAKANDGO",
+        "relation": "MAPS"
+      },
+      {
+        "from": "DOMAIN_REGISTRY",
+        "to": "MUCIZEXIS",
+        "relation": "MAPS"
+      },
+      {
+        "from": "DOMAIN_REGISTRY",
+        "to": "DIJITAL_PARSEL",
+        "relation": "MAPS"
+      },
+      {
+        "from": "DOMAIN_REGISTRY",
+        "to": "DRIVERLOAD",
+        "relation": "MAPS"
+      },
+      {
+        "from": "ORCHESTRATOR",
+        "to": "AUTOMATION",
+        "relation": "COORDINATES"
+      },
+      {
+        "from": "SECURITY_GOVERNANCE",
+        "to": "AUTOMATION",
+        "relation": "CONSTRAINS"
+      },
+      {
+        "from": "TELEMETRY",
+        "to": "KNOWLEDGE_INDEX",
+        "relation": "FEEDS"
+      },
+      {
+        "from": "KNOWLEDGE_INDEX",
+        "to": "ORCHESTRATOR",
+        "relation": "INFORMS"
+      }
+    ]
+  },
+  "graph_rules": {
+    "canonical_identity_from_registry": true,
+    "unverified_entities_not_canonical": true,
+    "relationships_are_explicit": true,
+    "cross_agent_relationships_allowed": true,
+    "security_constraints_apply_globally": true,
+    "telemetry_updates_state": true,
+    "orchestrator_consumes_graph": true
+  },
+  "operating_model": {
+    "discover": "AUTOMATIC",
+    "index": "AUTOMATIC",
+    "relate": "AUTOMATIC",
+    "verify": "AUTOMATIC",
+    "decision": "ORCHESTRATOR",
+    "mutation": "APPROVAL_GATED"
+  },
+  "target_state": {
+    "ecosystem_graph": "CONTINUOUSLY_RECONCILED",
+    "domain_relationships": "MAPPED",
+    "agent_relationships": "MAPPED",
+    "runtime_relationships": "OBSERVED",
+    "security_relationships": "ENFORCED"
+  },
+  "safety": {
+    "runtime_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "html_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "payment_activation": false,
+    "credentials_modified": false,
+    "git_push": false
+  }
+}

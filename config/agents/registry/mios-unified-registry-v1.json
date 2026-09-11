@@ -1,0 +1,257 @@
+{
+  "generated_at": "2026-08-26T22:38:17.424157+00:00",
+  "registry": "MIOS_UNIFIED_REGISTRY_V1",
+  "mode": "READ_ONLY_REGISTRY_SYNTHESIS",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "operating_system": "MIOS",
+    "role": "canonical_control_registry"
+  },
+  "core": {
+    "name": "MIOS",
+    "type": "operating_system",
+    "runtime_version": "18.5.0-runtime.1",
+    "root": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT"
+  },
+  "ecosystem": {
+    "name": "MucizeWORK",
+    "state": "CANONICAL",
+    "products": [
+      {
+        "name": "MIOS Core",
+        "type": "operating_system",
+        "role": "ecosystem_operating_core",
+        "domains": []
+      },
+      {
+        "name": "MigeOS",
+        "type": "education_operating_system",
+        "role": "education_intelligence_vertical",
+        "domains": []
+      },
+      {
+        "name": "MucizeGPT",
+        "type": "ai_platform",
+        "role": "language_and_agent_platform",
+        "domains": [
+          "mucizegpt.com.tr",
+          "mucizegpt.tr",
+          "mucizegpt.net",
+          "mucizegpt.info",
+          "mucizegpt.online",
+          "mucizegpt.xyz"
+        ]
+      },
+      {
+        "name": "SpeakAndGo",
+        "type": "media_language_platform",
+        "role": "media_language_and_education_network",
+        "domains": [
+          "speakandgo.tv",
+          "speakandgo.com.tr",
+          "speakandgo.tr",
+          "speakandgo.xyz",
+          "speakandgo.online",
+          "speakandgo.site",
+          "speakandgo.biz",
+          "speakandgo.info",
+          "speakandgo.email",
+          "speakandgohaber.email",
+          "speakandgodilkursu.email",
+          "speakandgoe-ticaret.info",
+          "speakandgo-tatil.info",
+          "speakandgo-coreteam.info"
+        ]
+      },
+      {
+        "name": "MucizeXIS",
+        "type": "commerce_platform",
+        "role": "commerce_and_digital_store",
+        "domains": [
+          "mucizexis.shop",
+          "web6xis.com"
+        ]
+      },
+      {
+        "name": "Dijital Parsel",
+        "type": "web3_property_platform",
+        "role": "digital_property_registry",
+        "domains": [
+          "dijitalparsel.online",
+          "dijitalparsel.xyz"
+        ]
+      },
+      {
+        "name": "DriverLoad",
+        "type": "logistics_platform",
+        "role": "logistics_and_transport",
+        "domains": [
+          "driverload.com.tr",
+          "driverload.xyz"
+        ]
+      }
+    ]
+  },
+  "domains": {
+    "canonical_count": 26,
+    "registry_source": "config/ecosystem/canonical_ecosystem.json",
+    "inventory_source": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-operational-inventory-v1.json",
+    "state": "CONSOLIDATED"
+  },
+  "agents": {
+    "physical_count": 7,
+    "physical": [
+      {
+        "file": "config/agents/automation/agent-07.py",
+        "directory": "automation",
+        "status": "PHYSICAL"
+      },
+      {
+        "file": "config/agents/commercial/agent-03.py",
+        "directory": "commercial",
+        "status": "PHYSICAL"
+      },
+      {
+        "file": "config/agents/customer-provisioning/agent-04.py",
+        "directory": "customer-provisioning",
+        "status": "PHYSICAL"
+      },
+      {
+        "file": "config/agents/orchestrator/agent-05.py",
+        "directory": "orchestrator",
+        "status": "PHYSICAL"
+      },
+      {
+        "file": "config/agents/registry/agent-08.py",
+        "directory": "registry",
+        "status": "PHYSICAL"
+      },
+      {
+        "file": "config/agents/runtime-observer/agent-06.py",
+        "directory": "runtime-observer",
+        "status": "PHYSICAL"
+      },
+      {
+        "file": "config/agents/surface-provisioning/agent-02.py",
+        "directory": "surface-provisioning",
+        "status": "PHYSICAL"
+      }
+    ],
+    "logical_registry": [
+      {
+        "id": "AGENT_01",
+        "name": "DOMAIN_INTELLIGENCE",
+        "role": "Domain and surface intelligence"
+      },
+      {
+        "id": "AGENT_02",
+        "name": "SURFACE_PROVISIONING",
+        "role": "Web surface provisioning"
+      },
+      {
+        "id": "AGENT_03",
+        "name": "COMMERCIAL",
+        "role": "Commercial operations"
+      },
+      {
+        "id": "AGENT_04",
+        "name": "CUSTOMER_PROVISIONING",
+        "role": "Customer lifecycle"
+      },
+      {
+        "id": "AGENT_05",
+        "name": "ORCHESTRATOR",
+        "role": "Cross-agent coordination"
+      },
+      {
+        "id": "AGENT_06",
+        "name": "RUNTIME_OBSERVER",
+        "role": "Runtime observation"
+      },
+      {
+        "id": "AGENT_07",
+        "name": "AUTOMATION",
+        "role": "Semi-autonomous task planning"
+      },
+      {
+        "id": "AGENT_08",
+        "name": "UNIFIED_REGISTRY",
+        "role": "Canonical ecosystem registry"
+      }
+    ]
+  },
+  "control_plane": {
+    "orchestrator": "AGENT_05",
+    "automation": "AGENT_07",
+    "registry": "AGENT_08",
+    "runtime_observer": "AGENT_06",
+    "domain_intelligence": "AGENT_01",
+    "surface_provisioning": "AGENT_02",
+    "commercial": "AGENT_03",
+    "customer_provisioning": "AGENT_04"
+  },
+  "state": {
+    "ecosystem": "CANONICAL",
+    "core": "CANONICAL",
+    "domains": "CONSOLIDATED",
+    "agents": "REGISTERED",
+    "runtime": "OBSERVED",
+    "automation": "MODEL_READY",
+    "orchestration": "READY",
+    "production_mutation": "LOCKED"
+  },
+  "operating_cycle": [
+    "DISCOVER",
+    "OBSERVE",
+    "CLASSIFY",
+    "REGISTER",
+    "MAP",
+    "PLAN",
+    "APPROVE",
+    "EXECUTE",
+    "VERIFY",
+    "RECORD",
+    "REPLAN"
+  ],
+  "autonomy_boundary": {
+    "automatic": [
+      "discovery",
+      "observation",
+      "classification",
+      "registry reconciliation",
+      "health checks",
+      "planning",
+      "verification",
+      "evidence generation",
+      "replanning"
+    ],
+    "approval_required": [
+      "DNS mutation",
+      "HTML mutation",
+      "Nginx mutation",
+      "production deployment",
+      "service restart",
+      "payment activation",
+      "customer-data creation",
+      "irreversible changes"
+    ]
+  },
+  "sources": {
+    "ecosystem": "mios-ecosystem-state-v1.json",
+    "orchestration": "mios-orchestration-state-v1.json",
+    "automation": "mios-automation-model-v1.json",
+    "runtime": "runtime-observation-v1.json",
+    "domains": "domain-operational-inventory-v1.json"
+  },
+  "safety": {
+    "runtime_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "html_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "payment_activation": false,
+    "git_push": false
+  }
+}

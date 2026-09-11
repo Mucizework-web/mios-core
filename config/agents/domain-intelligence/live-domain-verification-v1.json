@@ -1,0 +1,518 @@
+{
+  "generated_at": "2026-08-26T22:31:12.706513+00:00",
+  "agent": "MIOS_AGENT_01_DOMAIN_INTELLIGENCE",
+  "mode": "READ_ONLY_LIVE_VERIFICATION",
+  "domain_count": 26,
+  "results": [
+    {
+      "domain": "mucizegpt.com.tr",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.44"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 200,
+        "final_url": "https://mucizegpt.com.tr",
+        "content_type": "text/html",
+        "server": "LiteSpeed",
+        "content_length": 2005,
+        "html_detected": true
+      },
+      "verified_at": "2026-08-26T22:31:08.237758+00:00"
+    },
+    {
+      "domain": "mucizegpt.tr",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:08.402808+00:00"
+    },
+    {
+      "domain": "mucizegpt.net",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:08.527987+00:00"
+    },
+    {
+      "domain": "mucizegpt.info",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:08.611368+00:00"
+    },
+    {
+      "domain": "mucizegpt.online",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:08.702387+00:00"
+    },
+    {
+      "domain": "mucizegpt.xyz",
+      "product": "MucizeGPT",
+      "product_type": "ai_platform",
+      "product_role": "language_and_agent_platform",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:08.758582+00:00"
+    },
+    {
+      "domain": "speakandgo.tv",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.76.111",
+          "172.67.193.96",
+          "2606:4700:3035::6815:4c6f",
+          "2606:4700:3036::ac43:c160"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 200,
+        "final_url": "https://speakandgo.tv",
+        "content_type": "text/html",
+        "server": "cloudflare",
+        "content_length": 11273,
+        "html_detected": true
+      },
+      "verified_at": "2026-08-26T22:31:09.074292+00:00"
+    },
+    {
+      "domain": "speakandgo.com.tr",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.44"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:09.126678+00:00"
+    },
+    {
+      "domain": "speakandgo.tr",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:09.173764+00:00"
+    },
+    {
+      "domain": "speakandgo.xyz",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:09.228114+00:00"
+    },
+    {
+      "domain": "speakandgo.online",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:09.317107+00:00"
+    },
+    {
+      "domain": "speakandgo.site",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:09.408499+00:00"
+    },
+    {
+      "domain": "speakandgo.biz",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:09.499780+00:00"
+    },
+    {
+      "domain": "speakandgo.info",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:09.586536+00:00"
+    },
+    {
+      "domain": "speakandgo.email",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:09.926383+00:00"
+    },
+    {
+      "domain": "speakandgohaber.email",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:10.103367+00:00"
+    },
+    {
+      "domain": "speakandgodilkursu.email",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:10.450493+00:00"
+    },
+    {
+      "domain": "speakandgoe-ticaret.info",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:10.533125+00:00"
+    },
+    {
+      "domain": "speakandgo-tatil.info",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:10.656348+00:00"
+    },
+    {
+      "domain": "speakandgo-coreteam.info",
+      "product": "SpeakAndGo",
+      "product_type": "media_language_platform",
+      "product_role": "media_language_and_education_network",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:10.739312+00:00"
+    },
+    {
+      "domain": "mucizexis.shop",
+      "product": "MucizeXIS",
+      "product_type": "commerce_platform",
+      "product_role": "commerce_and_digital_store",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.91.87",
+          "172.67.214.194",
+          "2606:4700:3031::ac43:d6c2",
+          "2606:4700:3035::6815:5b57"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 200,
+        "final_url": "https://mucizexis.shop",
+        "content_type": "text/html",
+        "server": "cloudflare",
+        "content_length": 32598,
+        "html_detected": true
+      },
+      "verified_at": "2026-08-26T22:31:11.033887+00:00"
+    },
+    {
+      "domain": "web6xis.com",
+      "product": "MucizeXIS",
+      "product_type": "commerce_platform",
+      "product_role": "commerce_and_digital_store",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.46.58",
+          "172.67.168.29",
+          "2606:4700:3030::6815:2e3a",
+          "2606:4700:3031::ac43:a81d"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 404,
+        "error": "HTTP_ERROR"
+      },
+      "verified_at": "2026-08-26T22:31:11.338685+00:00"
+    },
+    {
+      "domain": "dijitalparsel.online",
+      "product": "Dijital Parsel",
+      "product_type": "web3_property_platform",
+      "product_role": "digital_property_registry",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.25.21",
+          "172.67.222.7",
+          "2606:4700:3036::6815:1915",
+          "2606:4700:3036::ac43:de07"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 200,
+        "final_url": "https://dijitalparsel.online",
+        "content_type": "text/html",
+        "server": "cloudflare",
+        "content_length": 32598,
+        "html_detected": true
+      },
+      "verified_at": "2026-08-26T22:31:11.681198+00:00"
+    },
+    {
+      "domain": "dijitalparsel.xyz",
+      "product": "Dijital Parsel",
+      "product_type": "web3_property_platform",
+      "product_role": "digital_property_registry",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.94.201",
+          "172.67.139.187",
+          "2606:4700:3030::6815:5ec9",
+          "2606:4700:3036::ac43:8bbb"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 200,
+        "final_url": "https://dijitalparsel.xyz",
+        "content_type": "text/html",
+        "server": "cloudflare",
+        "content_length": 32598,
+        "html_detected": true
+      },
+      "verified_at": "2026-08-26T22:31:11.925548+00:00"
+    },
+    {
+      "domain": "driverload.com.tr",
+      "product": "DriverLoad",
+      "product_type": "logistics_platform",
+      "product_role": "logistics_and_transport",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:11.972152+00:00"
+    },
+    {
+      "domain": "driverload.xyz",
+      "product": "DriverLoad",
+      "product_type": "logistics_platform",
+      "product_role": "logistics_and_transport",
+      "dns": {
+        "resolved": false,
+        "addresses": [],
+        "error": "gaierror"
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "verified_at": "2026-08-26T22:31:12.706471+00:00"
+    }
+  ],
+  "policy": {
+    "dns_mutation": false,
+    "nginx_mutation": false,
+    "deployment": false,
+    "service_restart": false,
+    "git_push": false,
+    "database_mutation": false
+  }
+}

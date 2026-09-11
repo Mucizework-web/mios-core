@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-08-26T22:33:02.168449+00:00",
+  "agent": "MIOS_AGENT_01_DOMAIN_INTELLIGENCE",
+  "mode": "READ_ONLY_PHYSICAL_ORIGIN_DISCOVERY",
+  "purpose": "Map domains to existing physical origin surfaces without mutation.",
+  "results": [
+    {
+      "domain": "mucizegpt.tr",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "MucizeGPT",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "mucizegpt.net",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "MucizeGPT",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "mucizegpt.info",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "MucizeGPT",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "mucizegpt.online",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "MucizeGPT",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "mucizegpt.xyz",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "MucizeGPT",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgo.com.tr",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgo.tr",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgo.xyz",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgo.online",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgo.site",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgo.biz",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgo.info",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgo.email",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgohaber.email",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgodilkursu.email",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgoe-ticaret.info",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgo-tatil.info",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "speakandgo-coreteam.info",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "SpeakAndGo",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "web6xis.com",
+      "state": "DNS_OK_ORIGIN_SURFACE_404",
+      "product": "MucizeXIS",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "driverload.com.tr",
+      "state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "product": "DriverLoad",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    },
+    {
+      "domain": "driverload.xyz",
+      "state": "DNS_MISSING",
+      "product": "DriverLoad",
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "origin_discovery": "CANDIDATE_ONLY"
+    }
+  ],
+  "safety": {
+    "filesystem_write": "OUTPUT_ONLY",
+    "nginx": "READ_ONLY",
+    "dns": "NOT_MODIFIED",
+    "cloudflare": "NOT_MODIFIED",
+    "html": "NOT_MODIFIED",
+    "deployment": "NOT_PERFORMED",
+    "service_restart": "NOT_PERFORMED",
+    "git_push": "NOT_PERFORMED"
+  }
+}

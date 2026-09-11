@@ -1,0 +1,146 @@
+{
+  "identity": {
+    "name": "MIOS",
+    "parent_ecosystem": "MucizeWORK"
+  },
+  "character": {
+    "primary": "MUCIZEWORK_ECOSYSTEM_OPERATING_SYSTEM",
+    "secondary": [
+      "central_runtime",
+      "ecosystem_orchestrator",
+      "domain_and_surface_registry",
+      "application_coordinator",
+      "trading_fleet_coordinator",
+      "enterprise_ai_coordinator",
+      "financial_evidence_layer",
+      "settlement_coordinator",
+      "telemetry_and_observation_layer",
+      "commercial_coordinator",
+      "security_governance_layer",
+      "version_and_drift_authority",
+      "bounded_automation_controller",
+      "human_control_interface"
+    ],
+    "definition": "MIOS is the central operating system of the MucizeWORK ecosystem. It is characterized across the ecosystem's core runtime, products, domains, web surfaces, applications, AI suites, trading fleet, financial evidence infrastructure, blockchain adapters, telemetry, commercial systems, security hierarchy and operational tooling. Its purpose is to provide one coherent operating and coordination layer rather than independent duplicated systems."
+  },
+  "self_knowledge": {
+    "architecture_loaded": true
+  },
+  "safety": {
+    "runtime_mutation": false,
+    "deployment": false,
+    "git_push": false
+  },
+  "architecture": {
+    "model": "MUCIZEWORK_ECOSYSTEM_OPERATING_ARCHITECTURE_V1",
+    "central_core": {
+      "path": "01_MIOS_CORE",
+      "role": "CENTRAL_OPERATING_CORE",
+      "components": [
+        {
+          "name": "MIOS Core Runtime & Engine",
+          "role": "central_runtime"
+        },
+        {
+          "name": "Version Authority & Drift Engine",
+          "role": "version_and_architecture_integrity"
+        },
+        {
+          "name": "Reporting & Telemetry Sensors",
+          "role": "system_observation"
+        },
+        {
+          "name": "CFEL",
+          "role": "ledger_and_cryptographic_evidence"
+        },
+        {
+          "name": "Commercial & Licensing Engine",
+          "role": "commercial_coordination"
+        },
+        {
+          "name": "Solana Adapter",
+          "role": "blockchain_and_settlement_bridge"
+        },
+        {
+          "name": "Chat MIOS Engine",
+          "role": "natural_language_control_interface"
+        }
+      ]
+    },
+    "trading_fleet": {
+      "path": "03_TRADING_BOTS",
+      "role": "AUTOMATED_TRADING_AND_ARBITRAGE_LAYER",
+      "components": [
+        "Trading Orchestrator",
+        "Wallet Guardian",
+        "MIOXID Fleet",
+        "CEX/DEX Arbitrage Engine",
+        "HFT Engines",
+        "Nano-Yield Engines"
+      ],
+      "control_relationship": "MIOS_CORE_COORDINATED"
+    },
+    "ai_layer": {
+      "path": "02_MUCIZE_SUITES",
+      "role": "ENTERPRISE_AI_AND_AUTOMATION_LAYER",
+      "tiers": [
+        "Mucize AI Lite",
+        "MucizeWork Standard",
+        "MucizeWork Pro",
+        "MucizeWork Enterprise"
+      ],
+      "control_relationship": "MIOS_CORE_COORDINATED"
+    },
+    "web_and_client_surfaces": {
+      "path": "ROOT",
+      "role": "USER_AND_ECOSYSTEM_INTERACTION_SURFACE",
+      "known_surfaces": [
+        "chat.html",
+        "wallet.html",
+        "passport.html",
+        "index_live.html",
+        "telegram_alert_bridge.py"
+      ]
+    },
+    "operations": {
+      "scripts_path": "05_SCRIPTS",
+      "archive_path": "04_RELEASES_ARCHIVE",
+      "role": "BOOTSTRAP_OPERATIONS_DEPLOYMENT_AND_ROLLBACK",
+      "principle": "CENTRALIZED_OPERATIONAL_CONTROL"
+    },
+    "security_hierarchy": {
+      "authorization_source": "AGENTS.md",
+      "secret_hierarchy": [
+        "MIOS CORE",
+        "SECRET TREASURY",
+        "SERVICE"
+      ],
+      "secret_policy": "NO_SECRETS_IN_CODE_OR_LOGS",
+      "trade_policy": {
+        "market_read": "AUTOMATABLE",
+        "micro_trade": "AUTOMATABLE",
+        "external_withdrawal": "STRICT_HUMAN_APPROVAL"
+      }
+    },
+    "communication_graph": {
+      "web_clients_to_core": true,
+      "core_to_trading": true,
+      "core_to_ai_suites": true,
+      "cfel_to_trading": true,
+      "core_to_solana_adapter": true,
+      "core_to_telemetry": true,
+      "core_to_commercial": true
+    },
+    "operational_character": {
+      "single_core": true,
+      "duplicate_event_bus": false,
+      "duplicate_telegram_control_plane": false,
+      "centralized_coordination": true,
+      "evidence_driven": true,
+      "version_aware": true,
+      "security_gated": true,
+      "bounded_autonomy": true
+    }
+  },
+  "generated_at": "2026-08-26T22:56:28.749186+00:00"
+}

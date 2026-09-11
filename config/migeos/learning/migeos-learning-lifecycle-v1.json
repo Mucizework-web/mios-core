@@ -1,0 +1,187 @@
+{
+  "identity": {
+    "os": "MIOS",
+    "education_os": "MigeOS",
+    "platform": "MIOS EDU",
+    "ecosystem": "MucizeWORK"
+  },
+
+  "lifecycle": {
+    "01_identity": {
+      "name": "STUDENT_IDENTITY",
+      "automatic": false
+    },
+
+    "02_characterization": {
+      "name": "LEARNING_CHARACTERIZATION",
+      "purpose": "Determine current knowledge and skill level"
+    },
+
+    "03_skill_graph": {
+      "name": "SKILL_GRAPH",
+      "purpose": "Map prerequisite relationships between skills"
+    },
+
+    "04_learning_path": {
+      "name": "ADAPTIVE_LEARNING_PATH",
+      "purpose": "Select the next appropriate learning activity"
+    },
+
+    "05_lesson": {
+      "name": "LESSON",
+      "purpose": "Deliver structured educational content"
+    },
+
+    "06_practice": {
+      "name": "PRACTICE",
+      "purpose": "Allow the student to practice"
+    },
+
+    "07_simulation": {
+      "name": "SIMULATION",
+      "purpose": "Apply knowledge in an interactive environment"
+    },
+
+    "08_project": {
+      "name": "PROJECT",
+      "purpose": "Create a practical artifact"
+    },
+
+    "09_assessment": {
+      "name": "ASSESSMENT",
+      "purpose": "Measure learning outcome"
+    },
+
+    "10_teacher_review": {
+      "name": "TEACHER_REVIEW",
+      "purpose": "Human academic evaluation"
+    },
+
+    "11_achievement": {
+      "name": "ACHIEVEMENT",
+      "purpose": "Record verified learning achievement"
+    },
+
+    "12_certification": {
+      "name": "CERTIFICATION",
+      "authority": "TEACHER_OR_INSTITUTION",
+      "student_can_issue": false
+    },
+
+    "13_portfolio": {
+      "name": "STUDENT_PORTFOLIO",
+      "purpose": "Store projects and verified achievements"
+    },
+
+    "14_replan": {
+      "name": "NEXT_LEARNING_PATH",
+      "purpose": "Generate the next learning step"
+    }
+  },
+
+  "domains": {
+    "AI": [
+      "AI_LITERACY",
+      "GENERATIVE_AI",
+      "AI_ETHICS"
+    ],
+
+    "SOFTWARE": [
+      "DIGITAL_LITERACY",
+      "ALGORITHMS",
+      "PYTHON",
+      "PROGRAMMING"
+    ],
+
+    "INDUSTRY_4_0": [
+      "PLC",
+      "LADDER",
+      "SCADA",
+      "MES",
+      "ROBOTICS",
+      "IOT",
+      "RFID",
+      "SMART_FACTORY"
+    ],
+
+    "LANGUAGE": [
+      "LANGUAGE_PRACTICE",
+      "SPEAKING",
+      "PRONUNCIATION"
+    ]
+  },
+
+  "roles": {
+    "STUDENT": {
+      "learning": true,
+      "practice": true,
+      "simulation": true,
+      "project": true,
+      "assessment": true,
+      "certificate_issue": false
+    },
+
+    "TEACHER": {
+      "review": true,
+      "assessment": true,
+      "achievement_approval": true,
+      "certificate_issue": true
+    },
+
+    "MIOS": {
+      "observe": true,
+      "characterize": true,
+      "discover_gap": true,
+      "generate_mission": true,
+      "plan": true,
+      "orchestrate": true,
+      "verify": true,
+      "learn": true,
+      "replan": true
+    },
+
+    "MigeOS": {
+      "learning_intelligence": true,
+      "curriculum_intelligence": true,
+      "student_model": true,
+      "skill_graph": true,
+      "adaptive_path": true
+    }
+  },
+
+  "mission_generation": {
+    "enabled": true,
+    "examples": [
+      "REVIEW_PREREQUISITE",
+      "COMPLETE_LESSON",
+      "RUN_SIMULATION",
+      "BUILD_PROJECT",
+      "RETRY_ASSESSMENT",
+      "REQUEST_TEACHER_REVIEW"
+    ]
+  },
+
+  "evidence": {
+    "student_progress": true,
+    "assessment_result": true,
+    "project_result": true,
+    "teacher_review": true,
+    "certificate_record": true
+  },
+
+  "commercial_boundary": {
+    "student_basic_access": "FREE",
+    "school_services": "PAID_OR_SPONSORED",
+    "industrial_training": "PAID",
+    "professional_certification": "PAID",
+    "corporate_sponsorship": "SUPPORTED"
+  },
+
+  "safety": {
+    "student_certificate_issue": false,
+    "student_academic_record_mutation": false,
+    "teacher_authority_required": true,
+    "critical_mutation": "HUMAN_APPROVAL_REQUIRED",
+    "production": "LOCKED"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-08-26T22:25:38.730248+00:00",
+  "agent": "ecosystem-discovery",
+  "root": "/home/yunuskalkan",
+  "files": 38723,
+  "applications": 25045,
+  "services": 43,
+  "panels": 21,
+  "domains": 2049,
+  "status": "DISCOVERY_COMPLETE"
+}

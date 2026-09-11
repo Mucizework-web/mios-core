@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-08-26T22:39:22.848101+00:00",
+  "agent": "MIOS_AGENT_11_TELEMETRY",
+  "mode": "READ_ONLY_TELEMETRY_MODEL",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "operating_system": "MIOS",
+    "role": "ecosystem_observability_and_state_stream"
+  },
+  "inputs": {
+    "registry": "mios-unified-registry-v1.json",
+    "knowledge": "mios-knowledge-model-v1.json",
+    "security": "mios-security-governance-v1.json",
+    "automation": "mios-automation-model-v1.json"
+  },
+  "telemetry_principle": "OBSERVE → EMIT → CORRELATE → VERIFY → RETAIN",
+  "sources": [
+    "agent_events",
+    "domain_health",
+    "surface_health",
+    "runtime_health",
+    "orchestration_state",
+    "automation_state",
+    "commercial_state",
+    "customer_state",
+    "security_events",
+    "evidence_events"
+  ],
+  "event_types": [
+    "STATE_CHANGE",
+    "HEALTH_CHANGE",
+    "TASK_CREATED",
+    "TASK_STARTED",
+    "TASK_COMPLETED",
+    "TASK_FAILED",
+    "APPROVAL_REQUIRED",
+    "SECURITY_BLOCK",
+    "HUMAN_REVIEW",
+    "DEPLOYMENT",
+    "VERIFICATION"
+  ],
+  "event_schema": {
+    "event_id": "unique",
+    "timestamp": "ISO-8601",
+    "source": "agent|runtime|system|external",
+    "agent_id": "optional",
+    "mission_id": "optional",
+    "event_type": "enumerated",
+    "severity": "LOW|MEDIUM|HIGH|CRITICAL",
+    "state_before": "optional",
+    "state_after": "optional",
+    "evidence_ref": "optional",
+    "correlation_id": "optional"
+  },
+  "correlation": {
+    "mission_correlation": true,
+    "agent_correlation": true,
+    "domain_correlation": true,
+    "evidence_correlation": true,
+    "cross_agent_correlation": true
+  },
+  "health_model": {
+    "states": [
+      "UNKNOWN",
+      "HEALTHY",
+      "DEGRADED",
+      "FAILED",
+      "BLOCKED"
+    ],
+    "automatic_observation": true,
+    "automatic_recovery": false
+  },
+  "alerts": {
+    "HIGH": "HUMAN_REVIEW",
+    "CRITICAL": "SECURITY_BLOCK",
+    "FAILED_CRITICAL_COMPONENT": "ESCALATE_ORCHESTRATOR",
+    "STATE_DRIFT": "REPLAN"
+  },
+  "retention": {
+    "event_log": "APPEND_ONLY",
+    "security_events": "IMMUTABLE",
+    "evidence": "APPEND_ONLY",
+    "sensitive_payloads": "MINIMIZED",
+    "raw_credentials": "NEVER_STORE"
+  },
+  "operating_loop": [
+    "COLLECT",
+    "NORMALIZE",
+    "CORRELATE",
+    "CLASSIFY",
+    "ALERT",
+    "VERIFY",
+    "RECORD",
+    "REPLAN"
+  ],
+  "target_state": {
+    "visibility": "CONTINUOUS",
+    "collection": "AUTOMATIC",
+    "correlation": "AUTOMATIC",
+    "alerting": "AUTOMATIC",
+    "security_escalation": "AUTOMATIC",
+    "production_mutation": "NOT_AUTHORIZED"
+  },
+  "safety": {
+    "runtime_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "html_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "payment_activation": false,
+    "credentials_modified": false,
+    "git_push": false
+  }
+}

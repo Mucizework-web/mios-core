@@ -1,0 +1,70 @@
+import json
+import time
+import httpx
+from pathlib import Path
+from cfel.ledger import CFELLedger
+
+RPC = "https://api.mainnet-beta.solana.com"
+EVIDENCE_DIR = Path(__file__).resolve().parents[1] / "evidence"
+
+def rpc(method, params):
+    payload = {"jsonrpc": "2.0", "id": 1, "method": method, "params": params}
+    with httpx.Client(timeout=30) as client:
+        r = client.post(RPC, json=payload)
+        r.raise_for_status()
+        data = r.json()
+        if "error" in data:
+            raise Exception(data["error"])
+        return data["result"]
+
+def wait_finalized(signature: str, max_wait=90):
+    print(f" Finalized bekleniyor: {signature[:20]}...")
+    for i in range(max_wait // 3):
+        statuses = rpc("getSignatureStatuses", [[signature], {"searchTransactionHistory": True}])
+        st = statuses["value"][0] if statuses["value"] else None
+        if st:
+            conf = st.get("confirmationStatus")
+            err = st.get("err")
+            print(f"  [{i+1}] status={conf} err={err}")
+            if err:
+                raise Exception(f"Transaction failed: {err}")
+            if conf == "finalized":
+                return True
+        time.sleep(3)
+    raise Exception("Finalized timeout")
+
+def verify_transaction(signature: str):
+    print(" Bağımsız verification yapılıyor...")
+    tx = rpc("getTransaction", [
+        signature,
+        {"encoding": "json", "maxSupportedTransactionVersion": 0, "commitment": "finalized"}
+    ])
+    if not tx:
+        raise Exception("Transaction not found")
+    
+    meta = tx.get("meta", {})
+    if meta.get("err") is not None:
+        raise Exception(f"meta.err = {meta['err']}")
+    
+    print(" Verification PASSED (meta.err == null)")
+    return tx
+
+def lock_to_cfel(evidence_path: str):
+    ledger = CFELLedger()
+    event = ledger.add_settlement(evidence_path)
+    print(f" CFEL LOCK tamamlandı → {event['id']}")
+    return event
+
+def full_verify_and_lock(signature: str, evidence_path: str):
+    wait_finalized(signature)
+    verify_transaction(signature)
+    lock_to_cfel(evidence_path)
+    print("\n KANIT KAPISI KAPANDI")
+    print(" Finalized + Verified + CFEL Locked")
+
+if __name__ == "__main__":
+    import sys
+    if len(sys.argv) < 3:
+        print("Kullanım: python verify_and_lock.py <signature> <evidence_path>")
+        sys.exit(1)
+    full_verify_and_lock(sys.argv[1], sys.argv[2])

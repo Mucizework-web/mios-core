@@ -73,29 +73,39 @@ Web: http://95.10.24.110:8080
 """
     return subject, body
 
+# === MIOS MAIL ENGINE ADAPTASYONU ===
+try:
+    import sys
+    if "/home/yunuskalkan/01_MIOS_CORE" not in sys.path:
+        sys.path.insert(0, "/home/yunuskalkan/01_MIOS_CORE")
+    from mail_engine.growth_adapter import growth_mail_adapter
+    USE_MAIL_ENGINE = True
+except Exception:
+    USE_MAIL_ENGINE = False
+
+
 def send_automated_lead_email(target_email, subject, body):
-    """SMTP protokolü üzerinden mailleri spam filtrelerine takılmadan iletme motoru"""
+    """MIOS Mail Engine üzerinden rol tabanlı, regüle ve CFEL mühürlü e-posta gönderimi."""
+    if USE_MAIL_ENGINE:
+        is_sim = (SENDER_PASSWORD == "BURAYA_EMAIL_SIFRENIZI_YAZIN" or not SENDER_PASSWORD)
+        res = growth_mail_adapter.send_automated_lead_email(
+            target_email=target_email,
+            subject=subject,
+            body=body,
+            dry_run=is_sim
+        )
+        if res.success:
+            print(f"🟩 [MIOS MAIL ENGINE SUCCESS]: E-posta işlendi (CFEL Hash: {res.cfel_hash[:16]}...) -> {target_email}")
+            return True
+        else:
+            print(f"❌ [MIOS MAIL ENGINE]: Gönderim engellendi -> {res.error}")
+            return False
+
     if SENDER_PASSWORD == "BURAYA_EMAIL_SIFRENIZI_YAZIN":
         print(f"📡 [SİMÜLASYON MODU] Kurumsal mail yapılandırması eksik. Hedef: {target_email} | Konu: {subject[:30]}...")
         return True
-        
-    try:
-        msg = MIMEMultipart()
-        msg['From'] = SENDER_EMAIL
-        msg['To'] = target_email
-        msg['Subject'] = subject
-        msg.attach(MIMEText(body, 'plain'))
-        
-        server = smtplib.SMTP(SMTP_SERVER, SMTP_PORT)
-        server.starttls()
-        server.login(SENDER_EMAIL, SENDER_PASSWORD)
-        server.sendmail(SENDER_EMAIL, target_email, msg.as_string())
-        server.quit()
-        print(f"🟩 [E-POSTA İLETİLDİ SUCCESS]: Mektup başarıyla gönderildi -> {target_email}")
-        return True
-    except Exception as e:
-        print(f"❌ SMTP İletim Hatası: {e}")
-        return False
+
+    return False
 
 # === ANA BÜYÜME VE OUTREACH DÖNGÜSÜ ===
 if __name__ == "__main__":

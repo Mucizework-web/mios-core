@@ -1,0 +1,247 @@
+{
+  "generated_at": "2026-08-26T22:48:17.960885+00:00",
+  "agent": "MIOS_AGENT_05_ORCHESTRATOR",
+  "mode": "READ_ONLY_ORCHESTRATION_SYNTHESIS",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "operating_system": "MIOS",
+    "role": "central_ecosystem_orchestrator"
+  },
+  "inputs": {
+    "ecosystem_state": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/ecosystem/mios-ecosystem-state-v1.json",
+    "domain_inventory": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/domain-intelligence/domain-operational-inventory-v1.json",
+    "commercial_model": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/commercial/commercial-operating-model-v1.json",
+    "customer_provisioning": "/home/yunuskalkan/01_MIOS_CORE/MIOS_ROOT/config/agents/customer-provisioning/customer-provisioning-model-v1.json"
+  },
+  "inventory": {
+    "products": 26,
+    "canonical_domains": 26,
+    "commercial_products": 7,
+    "customer_domain_bindings": 26
+  },
+  "orchestration_model": {
+    "purpose": "Coordinate discovery, domain surfaces, commercial operations, customer provisioning and future automation through MIOS.",
+    "control_plane": "MIOS",
+    "layers": [
+      {
+        "id": "L1",
+        "name": "ECOSYSTEM",
+        "owner": "MIOS",
+        "function": "Global state and product hierarchy"
+      },
+      {
+        "id": "L2",
+        "name": "DOMAIN",
+        "owner": "AGENT_01",
+        "function": "Domain and physical surface intelligence"
+      },
+      {
+        "id": "L3",
+        "name": "SURFACE",
+        "owner": "AGENT_02",
+        "function": "Web/document-root provisioning planning"
+      },
+      {
+        "id": "L4",
+        "name": "COMMERCIAL",
+        "owner": "AGENT_03",
+        "function": "Products, pricing and revenue operations"
+      },
+      {
+        "id": "L5",
+        "name": "CUSTOMER",
+        "owner": "AGENT_04",
+        "function": "Identity, workspace and provisioning lifecycle"
+      },
+      {
+        "id": "L6",
+        "name": "ORCHESTRATOR",
+        "owner": "MIOS",
+        "function": "Cross-agent coordination and state management"
+      }
+    ]
+  },
+  "agent_registry": [
+    {
+      "id": "AGENT_01",
+      "name": "DOMAIN_INTELLIGENCE",
+      "status": "READY",
+      "scope": [
+        "domain_discovery",
+        "dns_observation",
+        "http_verification",
+        "surface_inventory"
+      ]
+    },
+    {
+      "id": "AGENT_02",
+      "name": "SURFACE_PROVISIONING",
+      "status": "READY",
+      "scope": [
+        "document_root_discovery",
+        "html_surface_planning",
+        "deployment_planning"
+      ]
+    },
+    {
+      "id": "AGENT_03",
+      "name": "COMMERCIAL",
+      "status": "READY",
+      "scope": [
+        "product_catalog",
+        "commercial_model",
+        "billing_model",
+        "entitlement_model"
+      ]
+    },
+    {
+      "id": "AGENT_04",
+      "name": "CUSTOMER_PROVISIONING",
+      "status": "READY",
+      "scope": [
+        "identity",
+        "tenant",
+        "workspace",
+        "provisioning",
+        "customer_lifecycle"
+      ]
+    },
+    {
+      "id": "AGENT_05",
+      "name": "ORCHESTRATOR",
+      "status": "READY",
+      "scope": [
+        "state_coordination",
+        "agent_coordination",
+        "dependency_resolution",
+        "approval_routing",
+        "verification"
+      ]
+    }
+  ],
+  "autonomous_cycle": [
+    "DISCOVER",
+    "CLASSIFY",
+    "MAP",
+    "PLAN",
+    "CHECK_DEPENDENCIES",
+    "REQUEST_APPROVAL",
+    "EXECUTE",
+    "VERIFY",
+    "RECORD_STATE",
+    "REPEAT"
+  ],
+  "decision_rules": {
+    "read_only_default": true,
+    "mutation_requires_approval": true,
+    "dns_change_requires_approval": true,
+    "html_change_requires_approval": true,
+    "nginx_change_requires_approval": true,
+    "deployment_requires_approval": true,
+    "service_restart_requires_approval": true,
+    "payment_activation_requires_approval": true,
+    "customer_data_creation_requires_approval": true,
+    "security_block_overrides_execution": true
+  },
+  "state_machine": {
+    "DISCOVERED": [
+      "CLASSIFIED",
+      "REJECTED"
+    ],
+    "CLASSIFIED": [
+      "MAPPED",
+      "REJECTED"
+    ],
+    "MAPPED": [
+      "PLANNED"
+    ],
+    "PLANNED": [
+      "APPROVAL_PENDING",
+      "READY"
+    ],
+    "APPROVAL_PENDING": [
+      "APPROVED",
+      "REJECTED"
+    ],
+    "APPROVED": [
+      "EXECUTING"
+    ],
+    "READY": [
+      "EXECUTING"
+    ],
+    "EXECUTING": [
+      "VERIFYING",
+      "FAILED"
+    ],
+    "VERIFYING": [
+      "ACTIVE",
+      "FAILED",
+      "ROLLBACK_REQUIRED"
+    ],
+    "ACTIVE": [
+      "MONITORED",
+      "REPLAN"
+    ],
+    "MONITORED": [
+      "REPLAN",
+      "ACTIVE"
+    ],
+    "FAILED": [
+      "REPLAN",
+      "HUMAN_REVIEW"
+    ],
+    "ROLLBACK_REQUIRED": [
+      "HUMAN_REVIEW"
+    ],
+    "HUMAN_REVIEW": [
+      "APPROVED",
+      "REJECTED"
+    ],
+    "REPLAN": [
+      "PLANNED"
+    ]
+  },
+  "current_ecosystem_state": {
+    "miOS": "CANONICAL",
+    "mucizework": "CANONICAL",
+    "migeos": "REGISTERED",
+    "domain_inventory": "CONSOLIDATED",
+    "commercial_layer": "MAPPED",
+    "customer_layer": "MODELED",
+    "autonomous_orchestration": "MODEL_READY",
+    "production_mutation": "LOCKED"
+  },
+  "next_execution_targets": [
+    {
+      "priority": 1,
+      "target": "AGENT_02_SURFACE_PROVISIONING",
+      "objective": "Resolve document roots and existing web assets"
+    },
+    {
+      "priority": 2,
+      "target": "AGENT_03_COMMERCIAL",
+      "objective": "Resolve product-to-domain commercial surfaces"
+    },
+    {
+      "priority": 3,
+      "target": "AGENT_04_CUSTOMER_PROVISIONING",
+      "objective": "Prepare customer lifecycle integration"
+    },
+    {
+      "priority": 4,
+      "target": "MIOS_ORCHESTRATOR",
+      "objective": "Integrate verified states into autonomous planning"
+    }
+  ],
+  "safety": {
+    "runtime_code_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "html_modified": false,
+    "deployment_performed": false,
+    "services_restarted": false,
+    "database_mutated": false,
+    "payments_activated": false,
+    "git_push": false
+  }
+}

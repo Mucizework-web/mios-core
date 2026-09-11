@@ -1,0 +1,68 @@
+{
+  "TREASURY_NAME": "MIOS MZC Central Treasury",
+  "HIERARCHY": [
+    "MASTER_RESERVE",
+    "OPERATIONS",
+    "BOT_ALLOCATIONS",
+    "SERVICE_PAYMENTS"
+  ],
+  "TREASURY_MASTER_ADDRESS": "0x7Fe6A93F91512cE664A9f23B81C824a919341f45",
+  "OPERATIONS_ADDRESS": "0x9183B0918c5e934aB6849492163b2767Ac9f821A",
+  "SPENDING_LIMITS": {
+    "MAX_PER_TX_DEFAULT": 1000.0,
+    "MAX_DAILY_DEFAULT": 10000.0,
+    "BOT_MAX_ALLOCATION": 500.0,
+    "BOT_MIN_THRESHOLD": 50.0
+  },
+  "BOT_REGISTRY": {
+    "OKX-MIOXID-1": {
+      "name": "OKX Mioxid BTC Scalper",
+      "wallet": "0x1111111111111111111111111111111111111111",
+      "allocated_mzc": 150.0,
+      "daily_spending_limit": 300.0,
+      "daily_used_mzc": 0.0
+    },
+    "OKX-MIOXID-2": {
+      "name": "OKX Mioxid ETH Scalper",
+      "wallet": "0x2222222222222222222222222222222222222222",
+      "allocated_mzc": 100.0,
+      "daily_spending_limit": 200.0,
+      "daily_used_mzc": 0.0
+    },
+    "OKX-MIOXID-3": {
+      "name": "OKX Mioxid BNB Scalper",
+      "wallet": "0x3333333333333333333333333333333333333333",
+      "allocated_mzc": 80.0,
+      "daily_spending_limit": 150.0,
+      "daily_used_mzc": 0.0
+    },
+    "OKX-MIOXID-4": {
+      "name": "OKX Mioxid SOL Scalper",
+      "wallet": "0x4444444444444444444444444444444444444444",
+      "allocated_mzc": 80.0,
+      "daily_spending_limit": 150.0,
+      "daily_used_mzc": 0.0
+    },
+    "OKX-MIOXID-5": {
+      "name": "OKX Mioxid XRP Scalper",
+      "wallet": "0x5555555555555555555555555555555555555555",
+      "allocated_mzc": 60.0,
+      "daily_spending_limit": 100.0,
+      "daily_used_mzc": 0.0
+    },
+    "OKX-MIOXID-6": {
+      "name": "OKX Mioxid DOGE Scalper",
+      "wallet": "0x6666666666666666666666666666666666666666",
+      "allocated_mzc": 50.0,
+      "daily_spending_limit": 100.0,
+      "daily_used_mzc": 0.0
+    },
+    "TELEGRAM_SIGNAL_BOT": {
+      "name": "MIOS Signal & Alert Daemon",
+      "wallet": "0x7777777777777777777777777777777777777777",
+      "allocated_mzc": 200.0,
+      "daily_spending_limit": 500.0,
+      "daily_used_mzc": 0.0
+    }
+  }
+}

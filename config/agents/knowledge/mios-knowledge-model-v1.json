@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-08-26T22:39:01.778150+00:00",
+  "agent": "MIOS_AGENT_10_KNOWLEDGE",
+  "mode": "READ_ONLY_KNOWLEDGE_SYNTHESIS",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "operating_system": "MIOS",
+    "role": "ecosystem_knowledge_index"
+  },
+  "knowledge_principle": "DISCOVER → INDEX → CLASSIFY → RELATE → VERIFY → SERVE",
+  "sources": {
+    "registry": "mios-unified-registry-v1.json",
+    "security": "mios-security-governance-v1.json",
+    "automation": "mios-automation-model-v1.json",
+    "ecosystem": "mios-ecosystem-state-v1.json"
+  },
+  "knowledge_roots": [
+    "config",
+    "docs",
+    "evidence",
+    "cfel",
+    "artifacts"
+  ],
+  "inventory": {
+    "indexed_files": 49,
+    "categories": {
+      "ecosystem": 5,
+      "agents": 34,
+      "runtime": 0,
+      "evidence": 5,
+      "contracts": 3,
+      "documentation": 0
+    }
+  },
+  "categories": {
+    "ecosystem": [
+      "config/ecosystem/canonical_ecosystem.before-domain-normalization.json",
+      "config/ecosystem/canonical_ecosystem.json",
+      "config/ecosystem/characterization/mios-characterization.json",
+      "config/ecosystem/characterization/mios-runtime-characterization.json",
+      "config/ecosystem/mios-ecosystem-state-v1.json"
+    ],
+    "agents": [
+      "config/agents/automation/agent-07.py",
+      "config/agents/automation/mios-automation-model-v1.json",
+      "config/agents/commercial/agent-03.py",
+      "config/agents/commercial/commercial-operating-model-v1.json",
+      "config/agents/customer-provisioning/agent-04.py",
+      "config/agents/customer-provisioning/customer-provisioning-model-v1.json",
+      "config/agents/domain-intelligence/canonical-domain-file-map-v1.json",
+      "config/agents/domain-intelligence/domain-action-plan-v1.json",
+      "config/agents/domain-intelligence/domain-intelligence-v1.json",
+      "config/agents/domain-intelligence/domain-operational-inventory-v1.json",
+      "config/agents/domain-intelligence/live-domain-verification-v1.json",
+      "config/agents/domain-intelligence/physical-origin-map-v1.json",
+      "config/agents/domain-intelligence/physical-surface-map-v1.json",
+      "config/agents/ecosystem-discovery/README.md",
+      "config/agents/ecosystem-discovery/agent.json",
+      "config/agents/ecosystem-discovery/discover.py",
+      "config/agents/ecosystem-discovery/output/application-discovery.json",
+      "config/agents/ecosystem-discovery/output/discovery-summary.json",
+      "config/agents/ecosystem-discovery/output/domain-discovery.json",
+      "config/agents/ecosystem-discovery/output/ecosystem-inventory.json",
+      "config/agents/ecosystem-discovery/output/service-discovery.json",
+      "config/agents/knowledge/agent-10.py",
+      "config/agents/orchestrator/README.md",
+      "config/agents/orchestrator/agent-05.py",
+      "config/agents/orchestrator/agent.json",
+      "config/agents/orchestrator/mios-orchestration-state-v1.json",
+      "config/agents/registry/agent-08.py",
+      "config/agents/registry/mios-unified-registry-v1.json",
+      "config/agents/runtime-observer/agent-06.py",
+      "config/agents/runtime-observer/runtime-observation-v1.json",
+      "config/agents/security-governance/agent-09.py",
+      "config/agents/security-governance/mios-security-governance-v1.json",
+      "config/agents/surface-provisioning/agent-02.py",
+      "config/agents/surface-provisioning/surface-provisioning-plan-v1.json"
+    ],
+    "runtime": [],
+    "evidence": [
+      "cfel/ledger.py",
+      "cfel/settlement_record.json",
+      "evidence/cfel.json",
+      "evidence/lock_contract.json",
+      "evidence/record.json"
+    ],
+    "contracts": [
+      "artifacts/MZC_MucizeCoin_ERC20.sol",
+      "artifacts/mzc_erc20_contract.json",
+      "artifacts/mzc_myk_reconstructed.idl.json"
+    ],
+    "documentation": []
+  },
+  "semantic_domains": [
+    "ecosystem_identity",
+    "product_identity",
+    "domain_identity",
+    "runtime_state",
+    "agent_state",
+    "commercial_state",
+    "customer_state",
+    "security_state",
+    "evidence_state",
+    "onchain_state",
+    "automation_state"
+  ],
+  "knowledge_rules": {
+    "source_first": true,
+    "unverified_claims_are_not_canonical": true,
+    "generated_state_is_distinguished_from_source": true,
+    "evidence_is_append_only": true,
+    "sensitive_data_minimized": true,
+    "external_data_is_untrusted_until_verified": true
+  },
+  "agent_relationships": {
+    "AGENT_01": "domain intelligence feeds knowledge index",
+    "AGENT_02": "surface state feeds knowledge index",
+    "AGENT_03": "commercial state feeds knowledge index",
+    "AGENT_04": "customer state feeds knowledge index",
+    "AGENT_05": "orchestrator consumes knowledge state",
+    "AGENT_06": "runtime observations feed knowledge index",
+    "AGENT_07": "automation consumes verified knowledge",
+    "AGENT_08": "registry provides canonical identity",
+    "AGENT_09": "security governs knowledge access",
+    "AGENT_10": "indexes and relates ecosystem knowledge"
+  },
+  "target_behavior": {
+    "automatic_discovery": true,
+    "automatic_indexing": true,
+    "automatic_classification": true,
+    "automatic_relationship_mapping": true,
+    "automatic_verification": true,
+    "production_mutation": false,
+    "knowledge_mutation": "CONTROLLED"
+  },
+  "safety": {
+    "runtime_modified": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "html_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "payment_activation": false,
+    "credentials_modified": false,
+    "git_push": false
+  }
+}

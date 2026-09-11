@@ -1,0 +1,307 @@
+{
+  "generated_at": "2026-08-26T22:25:38.730248+00:00",
+  "mode": "READ_ONLY",
+  "services": [
+    {
+      "path": "/home/yunuskalkan/.pm2/pids/mios-depot-daemon-3.pid",
+      "name": "mios-depot-daemon-3.pid",
+      "extension": ".pid",
+      "size": 6,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/.pm2/logs/mios-depot-daemon-error.log",
+      "name": "mios-depot-daemon-error.log",
+      "extension": ".log",
+      "size": 0,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/.pm2/logs/mios-depot-daemon-out.log",
+      "name": "mios-depot-daemon-out.log",
+      "extension": ".log",
+      "size": 3188,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/golang.org/x/sys@v0.40.0/windows/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 10503,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/golang.org/x/sys@v0.40.0/windows/svc/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 11120,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/golang.org/x/sys@v0.40.0/windows/svc/example/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 2247,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/golang.org/x/sys@v0.40.0/windows/svc/mgr/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 4161,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/golang.org/x/sys@v0.40.0/windows/svc/debug/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 1028,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.26.3.linux-amd64/src/cmd/vendor/golang.org/x/sys/windows/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 10503,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.26.3.linux-amd64/src/database/sql/example_service_test.go",
+      "name": "example_service_test.go",
+      "extension": ".go",
+      "size": 4094,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/service_config_test.go",
+      "name": "service_config_test.go",
+      "extension": ".go",
+      "size": 12413,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/service_config.go",
+      "name": "service_config.go",
+      "extension": ".go",
+      "size": 11089,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/serviceconfig/serviceconfig.go",
+      "name": "serviceconfig.go",
+      "extension": ".go",
+      "size": 1259,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/orca/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 5918,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/orca/service_test.go",
+      "name": "service_test.go",
+      "extension": ".go",
+      "size": 6330,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/interop/grpc_testing/benchmark_service_grpc.pb.go",
+      "name": "benchmark_service_grpc.pb.go",
+      "extension": ".go",
+      "size": 14564,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/interop/grpc_testing/worker_service_grpc.pb.go",
+      "name": "worker_service_grpc.pb.go",
+      "extension": ".go",
+      "size": 11715,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/interop/grpc_testing/benchmark_service.pb.go",
+      "name": "benchmark_service.pb.go",
+      "extension": ".go",
+      "size": 4635,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/interop/grpc_testing/report_qps_scenario_service_grpc.pb.go",
+      "name": "report_qps_scenario_service_grpc.pb.go",
+      "extension": ".go",
+      "size": 5838,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/interop/grpc_testing/worker_service.pb.go",
+      "name": "worker_service.pb.go",
+      "extension": ".go",
+      "size": 4359,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/interop/grpc_testing/report_qps_scenario_service.pb.go",
+      "name": "report_qps_scenario_service.pb.go",
+      "extension": ".go",
+      "size": 3559,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/channelz/service/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 3617,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/channelz/service/service_test.go",
+      "name": "service_test.go",
+      "extension": ".go",
+      "size": 29262,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/channelz/service/service_sktopt_test.go",
+      "name": "service_sktopt_test.go",
+      "extension": ".go",
+      "size": 3105,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/credentials/alts/internal/handshaker/service/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 2611,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/credentials/alts/internal/handshaker/service/service_test.go",
+      "name": "service_test.go",
+      "extension": ".go",
+      "size": 2398,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/internal/serviceconfig/serviceconfig_test.go",
+      "name": "serviceconfig_test.go",
+      "extension": ".go",
+      "size": 4487,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/internal/serviceconfig/serviceconfig.go",
+      "name": "serviceconfig.go",
+      "extension": ".go",
+      "size": 6508,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/internal/xds/resolver/watch_service_test.go",
+      "name": "watch_service_test.go",
+      "extension": ".go",
+      "size": 8335,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/internal/xds/resolver/serviceconfig_test.go",
+      "name": "serviceconfig_test.go",
+      "extension": ".go",
+      "size": 5934,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/internal/xds/resolver/serviceconfig.go",
+      "name": "serviceconfig.go",
+      "extension": ".go",
+      "size": 13652,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/profiling/service/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 4764,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/profiling/proto/service.proto",
+      "name": "service.proto",
+      "extension": ".proto",
+      "size": 3683,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/profiling/proto/service_grpc.pb.go",
+      "name": "service_grpc.pb.go",
+      "extension": ".go",
+      "size": 7041,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/google.golang.org/grpc@v1.80.0/profiling/proto/service.pb.go",
+      "name": "service.pb.go",
+      "extension": ".go",
+      "size": 15227,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/github.com/google/s2a-go@v0.1.9/internal/fakehandshaker/service/s2a_service_test.go",
+      "name": "s2a_service_test.go",
+      "extension": ".go",
+      "size": 11787,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/github.com/google/s2a-go@v0.1.9/internal/fakehandshaker/service/s2a_service.go",
+      "name": "s2a_service.go",
+      "extension": ".go",
+      "size": 9636,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/github.com/google/s2a-go@v0.1.9/internal/handshaker/service/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 2136,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/github.com/google/s2a-go@v0.1.9/internal/handshaker/service/service_test.go",
+      "name": "service_test.go",
+      "extension": ".go",
+      "size": 3059,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/github.com/blendle/zapdriver@v1.3.1/service.go",
+      "name": "service.go",
+      "extension": ".go",
+      "size": 1030,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/go/pkg/mod/github.com/blendle/zapdriver@v1.3.1/service_test.go",
+      "name": "service_test.go",
+      "extension": ".go",
+      "size": 416,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/.gemini/antigravity-cli/brain/e778ad03-bfce-4c47-9ac6-fa4ccd9ca4b8/micro_yield_service.py.metadata.json",
+      "name": "micro_yield_service.py.metadata.json",
+      "extension": ".json",
+      "size": 237,
+      "classification": "SERVICE"
+    },
+    {
+      "path": "/home/yunuskalkan/.gemini/antigravity-cli/brain/e778ad03-bfce-4c47-9ac6-fa4ccd9ca4b8/micro_yield_service.py",
+      "name": "micro_yield_service.py",
+      "extension": ".py",
+      "size": 6371,
+      "classification": "SERVICE"
+    }
+  ]
+}

@@ -1,0 +1,651 @@
+{
+  "generated_at": "2026-08-26T22:33:27.050567+00:00",
+  "agent": "MIOS_AGENT_01_DOMAIN_INTELLIGENCE",
+  "mode": "READ_ONLY_OPERATIONAL_INVENTORY",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "core": "MIOS"
+  },
+  "source_chain": [
+    "config/ecosystem/mios-ecosystem-state-v1.json",
+    "config/agents/domain-intelligence/live-domain-verification-v1.json",
+    "config/agents/domain-intelligence/domain-action-plan-v1.json",
+    "config/agents/domain-intelligence/physical-origin-map-v1.json"
+  ],
+  "summary": {
+    "canonical_domains": 26,
+    "live": 5,
+    "dns_missing": 1,
+    "http_404": 1,
+    "https_unverified": 19,
+    "nginx_candidates": 0,
+    "document_root_candidates": 0
+  },
+  "domains": [
+    {
+      "domain": "dijitalparsel.online",
+      "product": "Dijital Parsel",
+      "physical_state": "LIVE",
+      "priority": "P3",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.25.21",
+          "172.67.222.7",
+          "2606:4700:3036::6815:1915",
+          "2606:4700:3036::ac43:de07"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 200,
+        "final_url": "https://dijitalparsel.online",
+        "content_type": "text/html",
+        "server": "cloudflare",
+        "content_length": 32598,
+        "html_detected": true
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "NO_MUTATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "dijitalparsel.xyz",
+      "product": "Dijital Parsel",
+      "physical_state": "LIVE",
+      "priority": "P3",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.94.201",
+          "172.67.139.187",
+          "2606:4700:3030::6815:5ec9",
+          "2606:4700:3036::ac43:8bbb"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 200,
+        "final_url": "https://dijitalparsel.xyz",
+        "content_type": "text/html",
+        "server": "cloudflare",
+        "content_length": 32598,
+        "html_detected": true
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "NO_MUTATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "driverload.com.tr",
+      "product": "DriverLoad",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "driverload.xyz",
+      "product": "DriverLoad",
+      "physical_state": "DNS_MISSING",
+      "priority": "P1",
+      "dns": {
+        "resolved": false,
+        "addresses": [],
+        "error": "gaierror"
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "DNS_CONFIGURATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.com.tr",
+      "product": "MucizeGPT",
+      "physical_state": "LIVE",
+      "priority": "P3",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.44"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 200,
+        "final_url": "https://mucizegpt.com.tr",
+        "content_type": "text/html",
+        "server": "LiteSpeed",
+        "content_length": 2005,
+        "html_detected": true
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "NO_MUTATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.info",
+      "product": "MucizeGPT",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.net",
+      "product": "MucizeGPT",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.online",
+      "product": "MucizeGPT",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.tr",
+      "product": "MucizeGPT",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizegpt.xyz",
+      "product": "MucizeGPT",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "mucizexis.shop",
+      "product": "MucizeXIS",
+      "physical_state": "LIVE",
+      "priority": "P3",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.91.87",
+          "172.67.214.194",
+          "2606:4700:3031::ac43:d6c2",
+          "2606:4700:3035::6815:5b57"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 200,
+        "final_url": "https://mucizexis.shop",
+        "content_type": "text/html",
+        "server": "cloudflare",
+        "content_length": 32598,
+        "html_detected": true
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "NO_MUTATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo-coreteam.info",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo-tatil.info",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.biz",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.com.tr",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.44"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.email",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.info",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.online",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.site",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.tr",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.tv",
+      "product": "SpeakAndGo",
+      "physical_state": "LIVE",
+      "priority": "P3",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.76.111",
+          "172.67.193.96",
+          "2606:4700:3035::6815:4c6f",
+          "2606:4700:3036::ac43:c160"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 200,
+        "final_url": "https://speakandgo.tv",
+        "content_type": "text/html",
+        "server": "cloudflare",
+        "content_length": 11273,
+        "html_detected": true
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "NO_MUTATION_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgo.xyz",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgodilkursu.email",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgoe-ticaret.info",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "speakandgohaber.email",
+      "product": "SpeakAndGo",
+      "physical_state": "DNS_PRESENT_HTTPS_UNVERIFIED",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "31.186.11.254"
+        ]
+      },
+      "https": {
+        "reachable": false,
+        "status": null,
+        "error": "URLError"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    },
+    {
+      "domain": "web6xis.com",
+      "product": "MucizeXIS",
+      "physical_state": "DNS_OK_ORIGIN_SURFACE_404",
+      "priority": "P1",
+      "dns": {
+        "resolved": true,
+        "addresses": [
+          "104.21.46.58",
+          "172.67.168.29",
+          "2606:4700:3030::6815:2e3a",
+          "2606:4700:3031::ac43:a81d"
+        ]
+      },
+      "https": {
+        "reachable": true,
+        "status": 404,
+        "error": "HTTP_ERROR"
+      },
+      "nginx_candidates": [],
+      "document_root_candidates": [],
+      "recommended_action": "ORIGIN_AND_DOCUMENT_ROOT_DISCOVERY_REQUIRED",
+      "mutation_allowed": false,
+      "requires_approval": true
+    }
+  ],
+  "next_control_layer": {
+    "name": "MIOS_AGENT_02_SURFACE_PROVISIONING",
+    "purpose": "Prepare approved HTML, application, API and panel deployment plans.",
+    "must_not": [
+      "mutate DNS automatically",
+      "overwrite existing production HTML blindly",
+      "change Nginx without approval",
+      "restart services without approval",
+      "publish secrets"
+    ]
+  },
+  "mutation_policy": {
+    "dns": "APPROVAL_REQUIRED",
+    "document_root": "APPROVAL_REQUIRED",
+    "html": "APPROVAL_REQUIRED",
+    "nginx": "APPROVAL_REQUIRED",
+    "service_restart": "APPROVAL_REQUIRED",
+    "deployment": "APPROVAL_REQUIRED"
+  }
+}

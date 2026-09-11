@@ -1,0 +1,25 @@
+{
+  "TOKEN_ID": "MZC",
+  "NAME": "Mucize Coin",
+  "SYMBOL": "MZC",
+  "STANDARD": "ERC-20",
+  "NETWORK": "Polygon",
+  "CHAIN_ID": 137,
+  "NATIVE_GAS_CURRENCY": "POL",
+  "CONTRACT": "0xf06A8832d048a6d500CDDb2aE4100C3Bc79e34AC",
+  "DECIMALS": 18,
+  "TOTAL_SUPPLY_ONCHAIN": 1000000000.0,
+  "ROLE": "MucizeWork Ecosystem Currency",
+  "STATUS": "INTERNAL_ECOSYSTEM",
+  "MARKET_STATUS": "NOT_PUBLICLY_TARGETED",
+  "SINGLE_CURRENCY_POLICY": "ONE ECOSYSTEM, ONE CORE, ONE CURRENCY, ONE MZC",
+  "SOURCE": "VERIFIED_CONTRACT_ARTIFACT",
+  "ABI": "mzc_erc20_contract.json",
+  "SOURCE_ARTIFACT": "MZC_MucizeCoin_ERC20.sol",
+  "RPC_ENDPOINTS": [
+    "https://polygon-bor-rpc.publicnode.com",
+    "https://polygon.gateway.tenderly.co",
+    "https://polygon-mainnet.public.blastapi.io",
+    "https://endpoints.omniatech.io/v1/matic/mainnet/public"
+  ]
+}

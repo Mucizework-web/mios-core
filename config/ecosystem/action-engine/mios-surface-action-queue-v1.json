@@ -1,0 +1,278 @@
+{
+  "schema": "MIOS_SURFACE_ACTION_QUEUE_V1",
+  "generated_at": "2026-08-27T01:01:36.206051+00:00",
+  "authority": {
+    "operating_system": "MIOS",
+    "ecosystem": "MucizeWORK"
+  },
+  "source": "config/ecosystem/organization/mios-surface-state-v1.json",
+  "summary": {
+    "total_domains": 26,
+    "ready": 5,
+    "actionable": 21,
+    "requires_discovery": 20,
+    "requires_dns": 1
+  },
+  "queue": [
+    {
+      "domain": "driverload.com.tr",
+      "product": "DriverLoad",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "driverload.xyz",
+      "product": "DriverLoad",
+      "state": "MISSING",
+      "priority": 1,
+      "objective": "Resolve DNS configuration and verify origin",
+      "action": "DNS_CONFIGURATION_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "mucizegpt.info",
+      "product": "MucizeGPT",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "mucizegpt.net",
+      "product": "MucizeGPT",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "mucizegpt.online",
+      "product": "MucizeGPT",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "mucizegpt.tr",
+      "product": "MucizeGPT",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "mucizegpt.xyz",
+      "product": "MucizeGPT",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgo-coreteam.info",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgo-tatil.info",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgo.biz",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgo.com.tr",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgo.email",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgo.info",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgo.online",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgo.site",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgo.tr",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgo.xyz",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgodilkursu.email",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgoe-ticaret.info",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "speakandgohaber.email",
+      "product": "SpeakAndGo",
+      "state": "UNVERIFIED",
+      "priority": 1,
+      "objective": "Verify TLS, HTTP reachability and origin surface",
+      "action": "ORIGIN_TLS_AND_HTTP_SURFACE_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    },
+    {
+      "domain": "web6xis.com",
+      "product": "MucizeXIS",
+      "state": "INCOMPLETE",
+      "priority": 1,
+      "objective": "Discover origin and document root",
+      "action": "ORIGIN_AND_DOCUMENT_ROOT_DISCOVERY_REQUIRED",
+      "execution": "GATED",
+      "mutation_allowed": false,
+      "approval_required": true
+    }
+  ],
+  "execution_policy": {
+    "observe": "AUTOMATIC",
+    "discover": "AUTOMATIC",
+    "analyze": "AUTOMATIC",
+    "decide": "BOUNDED",
+    "plan": "AUTOMATIC",
+    "execute": "GATED",
+    "verify": "AUTOMATIC",
+    "reconcile": "AUTOMATIC"
+  },
+  "mutation_gates": {
+    "dns": "APPROVAL_REQUIRED",
+    "html": "APPROVAL_REQUIRED",
+    "nginx": "APPROVAL_REQUIRED",
+    "deployment": "APPROVAL_REQUIRED",
+    "service_restart": "APPROVAL_REQUIRED",
+    "privilege_expansion": "HUMAN_REVIEW"
+  },
+  "safety": {
+    "runtime_mutation": false,
+    "dns_mutation": false,
+    "html_mutation": false,
+    "nginx_mutation": false,
+    "deployment": false,
+    "service_restart": false,
+    "database_mutation": false,
+    "financial_execution": false,
+    "git_push": false
+  }
+}

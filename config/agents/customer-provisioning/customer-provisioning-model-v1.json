@@ -1,0 +1,633 @@
+{
+  "generated_at": "2026-08-26T22:35:26.984625+00:00",
+  "agent": "MIOS_AGENT_04_CUSTOMER_PROVISIONING",
+  "mode": "READ_ONLY_CUSTOMER_OPERATING_MODEL",
+  "authority": {
+    "ecosystem": "MucizeWORK",
+    "core": "MIOS"
+  },
+  "objective": "Define the customer lifecycle from domain entry through identity, workspace, payment, entitlement, provisioning, usage and renewal.",
+  "product_count": 7,
+  "domain_count": 26,
+  "products": [
+    {
+      "product": "MIOS",
+      "commercial_model": "B2B_SAAS",
+      "billing_model": "SUBSCRIPTION",
+      "entitlement": "MIOS_CORE",
+      "customer_lifecycle": [
+        "DISCOVERY",
+        "REGISTRATION",
+        "AUTHENTICATION",
+        "WORKSPACE_CREATION",
+        "PLAN_SELECTION",
+        "PAYMENT",
+        "ENTITLEMENT",
+        "PROVISIONING",
+        "ACTIVE",
+        "USAGE",
+        "RENEWAL",
+        "CANCELLATION"
+      ],
+      "workspace": {
+        "tenant_id": "GENERATED_ON_PROVISIONING",
+        "rbac": "ROLE_AND_SCOPE",
+        "product_access": "ENTITLEMENT_CONTROLLED"
+      },
+      "provisioning": {
+        "passport": "GENERATE_OR_REUSE",
+        "entitlement": "ISSUE_AFTER_PAYMENT",
+        "workspace": "CREATE_AFTER_ENTITLEMENT",
+        "api_access": "ISSUE_IF_PLAN_ALLOWS",
+        "domain_binding": "BIND_TO_PRODUCT",
+        "audit": "CFEL_EVIDENCE"
+      }
+    },
+    {
+      "product": "MigeOS",
+      "commercial_model": "EDUCATION_SAAS",
+      "billing_model": "SUBSCRIPTION_OR_LICENSE",
+      "entitlement": "MIGEOS",
+      "customer_lifecycle": [
+        "DISCOVERY",
+        "REGISTRATION",
+        "AUTHENTICATION",
+        "WORKSPACE_CREATION",
+        "PLAN_SELECTION",
+        "PAYMENT",
+        "ENTITLEMENT",
+        "PROVISIONING",
+        "ACTIVE",
+        "USAGE",
+        "RENEWAL",
+        "CANCELLATION"
+      ],
+      "workspace": {
+        "tenant_id": "GENERATED_ON_PROVISIONING",
+        "rbac": "ROLE_AND_SCOPE",
+        "product_access": "ENTITLEMENT_CONTROLLED"
+      },
+      "provisioning": {
+        "passport": "GENERATE_OR_REUSE",
+        "entitlement": "ISSUE_AFTER_PAYMENT",
+        "workspace": "CREATE_AFTER_ENTITLEMENT",
+        "api_access": "ISSUE_IF_PLAN_ALLOWS",
+        "domain_binding": "BIND_TO_PRODUCT",
+        "audit": "CFEL_EVIDENCE"
+      }
+    },
+    {
+      "product": "MucizeGPT",
+      "commercial_model": "AI_SAAS",
+      "billing_model": "SUBSCRIPTION",
+      "entitlement": "MUCIZEGPT",
+      "customer_lifecycle": [
+        "DISCOVERY",
+        "REGISTRATION",
+        "AUTHENTICATION",
+        "WORKSPACE_CREATION",
+        "PLAN_SELECTION",
+        "PAYMENT",
+        "ENTITLEMENT",
+        "PROVISIONING",
+        "ACTIVE",
+        "USAGE",
+        "RENEWAL",
+        "CANCELLATION"
+      ],
+      "workspace": {
+        "tenant_id": "GENERATED_ON_PROVISIONING",
+        "rbac": "ROLE_AND_SCOPE",
+        "product_access": "ENTITLEMENT_CONTROLLED"
+      },
+      "provisioning": {
+        "passport": "GENERATE_OR_REUSE",
+        "entitlement": "ISSUE_AFTER_PAYMENT",
+        "workspace": "CREATE_AFTER_ENTITLEMENT",
+        "api_access": "ISSUE_IF_PLAN_ALLOWS",
+        "domain_binding": "BIND_TO_PRODUCT",
+        "audit": "CFEL_EVIDENCE"
+      }
+    },
+    {
+      "product": "SpeakAndGo",
+      "commercial_model": "MEDIA_EDUCATION",
+      "billing_model": "SUBSCRIPTION_OR_TRANSACTION",
+      "entitlement": "SPEAKANDGO",
+      "customer_lifecycle": [
+        "DISCOVERY",
+        "REGISTRATION",
+        "AUTHENTICATION",
+        "WORKSPACE_CREATION",
+        "PLAN_SELECTION",
+        "PAYMENT",
+        "ENTITLEMENT",
+        "PROVISIONING",
+        "ACTIVE",
+        "USAGE",
+        "RENEWAL",
+        "CANCELLATION"
+      ],
+      "workspace": {
+        "tenant_id": "GENERATED_ON_PROVISIONING",
+        "rbac": "ROLE_AND_SCOPE",
+        "product_access": "ENTITLEMENT_CONTROLLED"
+      },
+      "provisioning": {
+        "passport": "GENERATE_OR_REUSE",
+        "entitlement": "ISSUE_AFTER_PAYMENT",
+        "workspace": "CREATE_AFTER_ENTITLEMENT",
+        "api_access": "ISSUE_IF_PLAN_ALLOWS",
+        "domain_binding": "BIND_TO_PRODUCT",
+        "audit": "CFEL_EVIDENCE"
+      }
+    },
+    {
+      "product": "MucizeXIS",
+      "commercial_model": "COMMERCE",
+      "billing_model": "TRANSACTION",
+      "entitlement": "MUCIZEXIS",
+      "customer_lifecycle": [
+        "DISCOVERY",
+        "REGISTRATION",
+        "AUTHENTICATION",
+        "WORKSPACE_CREATION",
+        "PLAN_SELECTION",
+        "PAYMENT",
+        "ENTITLEMENT",
+        "PROVISIONING",
+        "ACTIVE",
+        "USAGE",
+        "RENEWAL",
+        "CANCELLATION"
+      ],
+      "workspace": {
+        "tenant_id": "GENERATED_ON_PROVISIONING",
+        "rbac": "ROLE_AND_SCOPE",
+        "product_access": "ENTITLEMENT_CONTROLLED"
+      },
+      "provisioning": {
+        "passport": "GENERATE_OR_REUSE",
+        "entitlement": "ISSUE_AFTER_PAYMENT",
+        "workspace": "CREATE_AFTER_ENTITLEMENT",
+        "api_access": "ISSUE_IF_PLAN_ALLOWS",
+        "domain_binding": "BIND_TO_PRODUCT",
+        "audit": "CFEL_EVIDENCE"
+      }
+    },
+    {
+      "product": "Dijital Parsel",
+      "commercial_model": "WEB3_PROPERTY",
+      "billing_model": "TRANSACTION",
+      "entitlement": "DIJITAL_PARSEL",
+      "customer_lifecycle": [
+        "DISCOVERY",
+        "REGISTRATION",
+        "AUTHENTICATION",
+        "WORKSPACE_CREATION",
+        "PLAN_SELECTION",
+        "PAYMENT",
+        "ENTITLEMENT",
+        "PROVISIONING",
+        "ACTIVE",
+        "USAGE",
+        "RENEWAL",
+        "CANCELLATION"
+      ],
+      "workspace": {
+        "tenant_id": "GENERATED_ON_PROVISIONING",
+        "rbac": "ROLE_AND_SCOPE",
+        "product_access": "ENTITLEMENT_CONTROLLED"
+      },
+      "provisioning": {
+        "passport": "GENERATE_OR_REUSE",
+        "entitlement": "ISSUE_AFTER_PAYMENT",
+        "workspace": "CREATE_AFTER_ENTITLEMENT",
+        "api_access": "ISSUE_IF_PLAN_ALLOWS",
+        "domain_binding": "BIND_TO_PRODUCT",
+        "audit": "CFEL_EVIDENCE"
+      }
+    },
+    {
+      "product": "DriverLoad",
+      "commercial_model": "LOGISTICS",
+      "billing_model": "TRANSACTION_OR_COMMISSION",
+      "entitlement": "DRIVERLOAD",
+      "customer_lifecycle": [
+        "DISCOVERY",
+        "REGISTRATION",
+        "AUTHENTICATION",
+        "WORKSPACE_CREATION",
+        "PLAN_SELECTION",
+        "PAYMENT",
+        "ENTITLEMENT",
+        "PROVISIONING",
+        "ACTIVE",
+        "USAGE",
+        "RENEWAL",
+        "CANCELLATION"
+      ],
+      "workspace": {
+        "tenant_id": "GENERATED_ON_PROVISIONING",
+        "rbac": "ROLE_AND_SCOPE",
+        "product_access": "ENTITLEMENT_CONTROLLED"
+      },
+      "provisioning": {
+        "passport": "GENERATE_OR_REUSE",
+        "entitlement": "ISSUE_AFTER_PAYMENT",
+        "workspace": "CREATE_AFTER_ENTITLEMENT",
+        "api_access": "ISSUE_IF_PLAN_ALLOWS",
+        "domain_binding": "BIND_TO_PRODUCT",
+        "audit": "CFEL_EVIDENCE"
+      }
+    }
+  ],
+  "domain_bindings": [
+    {
+      "domain": "dijitalparsel.online",
+      "product": "Dijital Parsel",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "DIJITAL_PARSEL",
+      "billing": "TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "dijitalparsel.xyz",
+      "product": "Dijital Parsel",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "DIJITAL_PARSEL",
+      "billing": "TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "driverload.com.tr",
+      "product": "DriverLoad",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "DRIVERLOAD",
+      "billing": "TRANSACTION_OR_COMMISSION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "driverload.xyz",
+      "product": "DriverLoad",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "DRIVERLOAD",
+      "billing": "TRANSACTION_OR_COMMISSION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "mucizegpt.com.tr",
+      "product": "MucizeGPT",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "MUCIZEGPT",
+      "billing": "SUBSCRIPTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "mucizegpt.info",
+      "product": "MucizeGPT",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "MUCIZEGPT",
+      "billing": "SUBSCRIPTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "mucizegpt.net",
+      "product": "MucizeGPT",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "MUCIZEGPT",
+      "billing": "SUBSCRIPTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "mucizegpt.online",
+      "product": "MucizeGPT",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "MUCIZEGPT",
+      "billing": "SUBSCRIPTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "mucizegpt.tr",
+      "product": "MucizeGPT",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "MUCIZEGPT",
+      "billing": "SUBSCRIPTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "mucizegpt.xyz",
+      "product": "MucizeGPT",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "MUCIZEGPT",
+      "billing": "SUBSCRIPTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "mucizexis.shop",
+      "product": "MucizeXIS",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "MUCIZEXIS",
+      "billing": "TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "web6xis.com",
+      "product": "MucizeXIS",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "MUCIZEXIS",
+      "billing": "TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo-coreteam.info",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo-tatil.info",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo.biz",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo.com.tr",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo.email",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo.info",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo.online",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo.site",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo.tr",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo.tv",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgo.xyz",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgodilkursu.email",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgoe-ticaret.info",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    },
+    {
+      "domain": "speakandgohaber.email",
+      "product": "SpeakAndGo",
+      "customer_entry": "PRODUCT_LANDING_SURFACE",
+      "authentication": "MIOS_IDENTITY",
+      "workspace": "CUSTOMER_WORKSPACE",
+      "entitlement": "SPEAKANDGO",
+      "billing": "SUBSCRIPTION_OR_TRANSACTION",
+      "provisioning": "MIOS_PROVISIONING",
+      "usage": "MIOS_USAGE_METERING",
+      "audit": "CFEL",
+      "state": "READY_FOR_IMPLEMENTATION"
+    }
+  ],
+  "state_machine": {
+    "DISCOVER": "Customer reaches a product/domain surface",
+    "REGISTER": "Customer creates or claims an MIOS identity",
+    "AUTHENTICATE": "Identity is verified",
+    "WORKSPACE": "Tenant workspace is created",
+    "PLAN": "Commercial plan is selected",
+    "PAYMENT": "Payment provider confirms payment",
+    "ENTITLEMENT": "MIOS grants the purchased capability",
+    "PROVISION": "Product/API/workspace access is provisioned",
+    "ACTIVE": "Customer can use the purchased product",
+    "METER": "Usage is measured against entitlement",
+    "BILL": "Recurring or transactional charges are recorded",
+    "RENEW": "Subscription renews or enters churn flow",
+    "CANCEL": "Entitlement is revoked according to policy"
+  },
+  "customer_control_plane": {
+    "entry": "PRODUCT_DOMAIN",
+    "identity": "MIOS_IDENTITY",
+    "workspace": "TENANT_WORKSPACE",
+    "products": "ENTITLEMENT_CATALOG",
+    "agents": "PLAN_CONTROLLED",
+    "automation": "ENTITLEMENT_CONTROLLED",
+    "api_keys": "PLAN_CONTROLLED",
+    "usage": "METERED",
+    "billing": "SUBSCRIPTION_OR_TRANSACTION",
+    "audit": "CFEL"
+  },
+  "implementation_dependencies": {
+    "payment_provider": "PENDING",
+    "self_service_registration": "PENDING",
+    "customer_workspace": "PENDING",
+    "usage_metering": "PENDING",
+    "automated_provisioning": "PENDING",
+    "billing_ui": "PENDING"
+  },
+  "safety": {
+    "customer_data_created": false,
+    "payments_enabled": false,
+    "subscriptions_mutated": false,
+    "entitlements_mutated": false,
+    "api_keys_created": false,
+    "domains_mutated": false,
+    "dns_modified": false,
+    "nginx_modified": false,
+    "deployment": false,
+    "service_restart": false,
+    "git_push": false
+  }
+}
