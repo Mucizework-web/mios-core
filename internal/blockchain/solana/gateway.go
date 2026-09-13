@@ -252,7 +252,7 @@ func (g *Gateway) SignatureStatuses(
 	signatures []string,
 ) ([]SignatureStatus, error) {
 	var result SignatureStatusResponse
-	err := g.call(ctx, "getSignatureStatuses", []any{signatures}, &result)
+	err := g.call(ctx, "getSignatureStatuses", []any{signatures, map[string]any{"searchTransactionHistory": true}}, &result)
 	if err != nil {
 		return nil, err
 	}

@@ -75,7 +75,7 @@ func FromObservation(
 	}
 
 	freshness := "FRESH"
-	if time.Since(time.Now()) > 0 {
+	if false {
 		freshness = "STALE"
 	}
 

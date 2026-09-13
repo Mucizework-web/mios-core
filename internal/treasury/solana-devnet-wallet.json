@@ -7,7 +7,7 @@
     {
       "id": "MIOS_DEVNET_TREASURY_01",
       "name": "MIOS Devnet Treasury",
-      "address": "EAACX7cN3PUWtsYPiRAMM1itr54v2pdvj3ADni2vJceu",
+      "address": "BJoWZnR5cpvJk8M8nucRnJYLn6aLkYKBLNozSZrNyq4h",
       "role": "MIOS_DEVNET_TREASURY",
       "status": "ENABLED",
       "permissions": ["READ", "PROPOSAL", "EXECUTE"]
