@@ -290,6 +290,14 @@ func (g *Gateway) Transaction(
 		Meta *struct {
 			Err any    `json:"err"`
 			Fee uint64 `json:"fee"`
+			InnerInstructions []struct {
+				Index        int `json:"index"`
+				Instructions []struct {
+					Accounts       []int  `json:"accounts"`
+					Data           string `json:"data"`
+					ProgramIDIndex int    `json:"programIdIndex"`
+				} `json:"instructions"`
+			} `json:"innerInstructions"`
 		} `json:"meta"`
 
 		Transaction struct {
@@ -392,6 +400,45 @@ func (g *Gateway) Transaction(
 			lamports, ok := decodeSystemTransferLamports(instruction.Data)
 			if ok {
 				inspection.Lamports += lamports
+			}
+		}
+	}
+
+	if result.Meta != nil {
+		for _, inner := range result.Meta.InnerInstructions {
+			for _, instruction := range inner.Instructions {
+				index := instruction.ProgramIDIndex
+				if index < 0 || index >= len(result.Transaction.Message.AccountKeys) {
+					continue
+				}
+
+				programID, err := decodePubkey(
+					result.Transaction.Message.AccountKeys[index],
+				)
+				if err != nil || programID == "" {
+					continue
+				}
+
+				inspection.Programs = append(
+					inspection.Programs,
+					TransactionProgram{ProgramID: programID},
+				)
+
+				inspection.Instructions = append(
+					inspection.Instructions,
+					TransactionInstruction{
+						ProgramID:    programID,
+						Data:         instruction.Data,
+						AccountIndex: instruction.Accounts,
+					},
+				)
+
+				if programID == systemProgramID && len(instruction.Accounts) >= 2 {
+					lamports, ok := decodeSystemTransferLamports(instruction.Data)
+					if ok {
+						inspection.Lamports += lamports
+					}
+				}
 			}
 		}
 	}
